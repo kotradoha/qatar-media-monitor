@@ -1,5 +1,55 @@
 [
  {
+  "d": "2026-11-29",
+  "ko": "호르무즈 해협서 유조선 기뢰 폭발로 화재 — 금지구역 동쪽서 위반 유조선 기뢰 충돌, 동반 유조선 2척은 회항",
+  "en": "Tanker catches fire after hitting mine in Strait of Hormuz — violating tanker struck naval mine in prohibited zone east of strait, two accompanying tankers turned back",
+  "ar": "ناقلة نفط تشتعل بعد اصطدامها بلغم في مضيق هرمز — ناقلة مخالفة اصطدمت بلغم بحري شرق المضيق في منطقة محظورة، وعادت ناقلتان مرافقتان أدراجهما",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-tanker-catches-fire-after-hitting-mine-enemy-drone-downed"
+   ],
+   [
+    "Mehr News",
+    "https://en.mehrnews.com/news/249755/Yet-another-oil-tanker-strikes-mine-in-Strait-of-Hormuz"
+   ]
+  ],
+  "first_seen": "20261129-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-11-29",
+  "ko": "사우디, 리야드 및 동부주 겨냥 후티 탄도미사일 3발 요격 — 동부주 알아흐사·아브카이크 경보 발령 후 해제",
+  "en": "Saudi-led coalition intercepts 3 Houthi ballistic missiles targeting Riyadh and Eastern Province — alerts issued then lifted in Al Ahsa, Abqaiq",
+  "ar": "التحالف بقيادة السعودية يعترض 3 صواريخ باليستية حوثية تستهدف الرياض والمنطقة الشرقية — تم إصدار تحذيرات ثم رفعها في الأحساء وأبقيق",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Anadolu Ajansı",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2pxUmRMSUVacGVGS0JZeUREV05GME5qUUxLcXpTc3g3QnlvOURCcnlDWWk5Z1JDSDR6TmxrVmtSdTZOTzNmR2FQVGxaUGpTSmUzNjQ2Njhkd2FkdXhPN245OTM5dFJPcTlWblFFblQyRVRhZzlSXzhSaGxHR3paQlg3MU8wSXRwR0lvZjItTGhqTTRNM1lZX0dIQkVWYTIxdHJ4ZDlWbUlvX1FtRmgzV0dDSldzdUk?oc=5"
+   ],
+   [
+    "The Times of Israel",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzlIcjUxelM2elowcGl6QUhwMGNsaUY4dGJuRHVWWjhtSVlqcUNWZ3JtUk9FZzZXOHR4TU5HNDhQQmFEOUpNY3A0YkdHdzM1NHYzVmd4eUIzc3oxNnZ6NEVfdVJwM1ZGaF9rTWdndFB5S3hWSFZZN0lieXpRWnJweUJONVM5eUtaaXFJOC1pM1FuU3pXM21qVVlGX05Wd01JWmtaRnB6c1Y1aHBQSGNJSW1n?oc=5"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-ballistic-missile-fired-towards-riyadh"
+   ]
+  ],
+  "first_seen": "20261129-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-11-28",
   "ko": "이스라엘군, 가자시티 국경없는의사회(MSF) 진료소 '직격' 폭격 — 직원 2명 사망, 이스라엘군은 공격 사실 인정하며 '위장 테러리스트' 주장",
   "en": "Israeli forces carry out 'direct hit' strike on MSF clinic in Gaza City — 2 staff killed; Israeli military confirmed the strike, claiming victims were 'disguised terrorists'",
@@ -85,6 +135,69 @@
    ]
   ],
   "first_seen": "20261128-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-11-28",
+  "ko": "이란군, 호르무즈 해협 상공서 미군 정찰드론 격추 — 이란 방공군이 페르시아만 상공 미군 무인기 격추 발표",
+  "en": "Iranian military shoots down US reconnaissance drone over Strait of Hormuz — Iran's Army Air Defense Force announces downing of US drone over Persian Gulf",
+  "ar": "الجيش الإيراني يسقط طائرة استطلاع أمريكية مسيرة فوق مضيق هرمز — قوات الدفاع الجوي للجيش الإيراني تعلن إسقاط طائرة أمريكية مسيرة فوق الخليج الفارسي",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Mehr News",
+    "https://en.mehrnews.com/news/249753/Iranian-Army-air-defense-shoots-down-US-drone-over-Hormuz"
+   ]
+  ],
+  "first_seen": "20261129-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-11-28",
+  "ko": "WP, 이란이 미군 공격시 머스크 스타링크 위성통신 활용 보도 — 미 국방부·스페이스X 안보 논란 확산",
+  "en": "WP reports Iran used Musk's Starlink satellite system in attacks on US forces — raises security concerns for Pentagon and SpaceX",
+  "ar": "واشنطن بوست تكشف استخدام إيران لنظام ستارلينك التابع لماسك في هجمات على القوات الأمريكية — يثير مخاوف أمنية لدى البنتاغون وسبيس إكس",
+  "q": false,
+  "verified": true,
+  "confidence": "med",
+  "links": [
+   [
+    "https://aapnews.aap.com.au/",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSFNXTmgySjFDc3R1TWswamZxd3pSS3JVWTUwMDE2dFdKZjJYUEVPODBPSXRLTzRaeUstRUJramw4QTFfTl9VOGZBTlA3a3B6RWJqMEpOT29PeUVOWjVYOThBUGFtZGptNkpmVDVmWlNQT1otNHhDcDZXalFzN18yakZicmZoa0hSR1hv?oc=5"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/iran-used-musks-starlink-system-attacks-us-forces-report-says"
+   ],
+   [
+    "The Times of Israel",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zN1lZcllfQm9KRkh2bkptZkxYYVptdDQ1QWMzQUloNF8xV0hDN3dITjVCSi1xdXFJY1lTTXlDZy1BQmJXaXoxbFh0NEI2bWxLMmVBS0ZFMXhUNnJiN1VROTZic3FJUjjSAWxBVV95cUxOWFhOMFlVbndnWUFVTDlwNHQ2Qkl0dkZFRUxlaWh0cFJ6UG1BVnVuekplcWlxUFNKOUZoRW1jZnVWVGlmVm1ValJoT2ZVeUZZcGNhb191LXNOMi1LVXhlZUNCSDhsRjNuQkJKck4?oc=5"
+   ]
+  ],
+  "first_seen": "20261129-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-11-28",
+  "ko": "이스라엘군 가자 공습으로 국경없는의사회(MSF) 직원 2명 사망 — 가자시티 진료소 '직격' 피격",
+  "en": "Israeli strike kills two Doctors Without Borders staff in Gaza — 'direct hit' on MSF clinic in Gaza City",
+  "ar": "ضربة إسرائيلية تقتل موظفين اثنين من أطباء بلا حدود في غزة — 'إصابة مباشرة' لعيادة المنظمة في مدينة غزة",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "The Washington Post",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTDZoTFA0TEZyRUhzODNLZ3lIeUdSMXRCMXhJRjNRb2pVVER1dENTVDJ1bnlIdjRWa05VV2R2bFFtU0NmNzdhY0wtTEdwbDk0OVdUMkEwaldmWkJsLWd2VjlrelExTjYwMFlGMUZRMTRRLUJWeHVlZ2lveDVrZkQydEo5TXFQa1pmYjZXdkVKajhzNHNnOXlIU3ZRMnU0MmRRNjlUeW55ejJwRHVyNzN0TlRMUm5aVWJmRy1n?oc=5"
+   ],
+   [
+    "Tehran Times",
+    "https://www.tehrantimes.com/news/532619/Israel-kills-two-Doctors-Without-Borders-staff-in-Gaza-in-direct"
+   ]
+  ],
+  "first_seen": "20261129-0700",
   "status": "pending"
  },
  {
@@ -1660,119 +1773,6 @@
    ]
   ],
   "first_seen": "20261120-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-19",
-  "ko": "이스라엘군, 가자 중부 '옐로우라인' 넘어 첫 대규모 지상작전 개시 — 확전 신호",
-  "en": "Israeli army launches first major ground offensive beyond 'Yellow Line' in central Gaza — signals escalation",
-  "ar": "الجيش الإسرائيلي يشن أول هجوم بري كبير يتجاوز 'الخط الأصفر' في وسط غزة — إشارة إلى التصعيد",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/video/newsfeed/2026/11/19/jerusalem-daily-israel-launches-ground-offensive-in-gaza-2?traffic_source=rss"
-   ],
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13aXMycTRwZFJkOHotV19qRVFOVHZ3ODREeDBSdXBUUmRBS0FhT1ZZS3MzbXV1WFk3UjNBcFFuRGVMd19CTnN0YmJNQTBDTUhYNkFBQkdMM1p3eFk?oc=5"
-   ],
-   [
-    "Mehr News",
-    "https://en.mehrnews.com/news/249541/Arab-Parliament-condemns-Israeli-operation-in-central-Gaza"
-   ]
-  ],
-  "first_seen": "20261120-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-18",
-  "ko": "미군, 이란 케슈름섬 IRGC 미사일 발사기지 공습—'자위권' 명분, 쿠웨이트·바레인은 이란의 보복 드론·미사일 공격 요격했다고 발표",
-  "en": "US jets strike IRGC missile launch site on Iran's Qeshm Island in 'self-defence', as Kuwait and Bahrain say they intercepted retaliatory Iranian drone/missile attacks",
-  "ar": "طائرات أمريكية تقصف موقع إطلاق صواريخ تابع للحرس الثوري في جزيرة قشم الإيرانية بدافع 'الدفاع عن النفس'، فيما أعلنت الكويت والبحرين اعتراض هجمات إيرانية انتقامية بطائرات مسيرة وصواريخ",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/11/17/kuwait-reports-drone-attacks-as-iran-us-trade-attacks-on-qeshm-and-bahrain?traffic_source=rss"
-   ],
-   [
-    "The National",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObTl5a2Q4YWQ3dVZxaGJtRGJ5RXBUdk9ZQWZLOFh2WTE5VU9CanNUU2hqcDF5T0ZVeF8zZV91LWpjRFNxU3FPWlJvNUtBcHozMDgwTlF2dnBVZWJva2k0WjVzcnRKZDZQLXRFNXhLOFQ2TjJQVTdBWWJfSUg2LWp3dUZCMmtGZUVYWlRYZEYwZTNFbzBOUENFaG5sRWZySjFOYW42aTNlekYwaFpEVUhGUFhJaFRWdGFpVFRPejU4cG9GMHhkSlE4WQ?oc=5"
-   ],
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQU9YS1VxNl91Wllmb1lpejQxNUI0SGJPOEZTVGVIaVhnUW9SVC1jN1hWUGdDWl9ObHFIaDgzemx5WUVVUzdLZTJJU3JnYjh5SXgwSERUby1RWms1dkdzb0kzeHpHV3hpU0kyNGVNcGhHeUlwUjdZSVJQbmpCU2tiMWtGbHVQQ0dFQTN3SUdiS3FKaXVGRThvdUZMc3pIRkVZWkNZbHZmdTg4XzRKQmVIYg?oc=5"
-   ]
-  ],
-  "first_seen": "20261118-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-18",
-  "ko": "호르무즈해협서 세 번째 유조선이 기뢰와 충돌해 폭발—IRGC해군, '무단침입 유조선'이라 주장",
-  "en": "Third trespassing oil tanker explodes after striking naval mine in Strait of Hormuz, IRGC Navy claims",
-  "ar": "انفجار ناقلة نفط ثالثة 'متعدية' بعد اصطدامها بلغم بحري في مضيق هرمز، بحسب زعم البحرية التابعة للحرس الثوري الإيراني",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "PressTV",
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXUyMkVheGhEUHVsaDBMTmptSHF6cjlZcU1xLUpSRFh1ZzFTVmsyc0JxRmlVV3kxRUxUQXgxZXpDVHVDelI2d1pEVWVveFFyMlJBOXpMS3JIdE1DbW1MZ1JIMjNRdnFiWWlzdEFXYUFmY29CY0Y0aTVwTXdPSHo0Z19sZEJPSWlGdTRWenlqYkotVDhJem1pdVdqNkRnVkZaS0p6SUZHczVCSUZneE9TQk9YYV9nOFg2T3B6eHkzNEdlMDR4TEZXRXdlNUhaa1F4Njg4d3JCWng?oc=5"
-   ]
-  ],
-  "first_seen": "20261118-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-18",
-  "ko": "CNN, 이란이 워싱턴 대상 방사능·화학무기(더티밤) 공격 검토 중이라는 美 첩보 보도—루비오 국무장관 '임박한 위협 없다'며 평가절하, 이란은 '조작된 서사'라 반박",
-  "en": "CNN reports US intelligence indicating Iran considered a dirty-bomb/chemical attack on Washington; Secretary Rubio downplays 'no imminent threat', Iran calls it fabricated narrative",
-  "ar": "تقرير CNN يفيد بأن استخبارات أمريكية رصدت احتمال تخطيط إيران لهجوم بقنبلة قذرة أو كيميائية على واشنطن، فيما قلل وزير الخارجية روبيو من الأمر قائلاً لا تهديد وشيك، ونفت إيران الأمر واصفة إياه برواية ملفقة",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "The Washington Post",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSm1mWW1QR2ozUmkzRnJzbnhQeWt2Zm9FakozVUhGa21lMER4Mm51U3E2ZVYtdkZleFVCZVlEV2RUem5ZcXhmM29GSUt1TTgtQWZXaXdyWTJnVG9Rb2lVVEY4Q2QxMEJsd1k2d2pkS0dzNDk3cXNKWlllOEZJYVZFVjh4WHJQVDJwcnVCZzF2cmdUckNza1FOSExIUG1TcmV3Y1FHWWMtMElDeHZ1ZXVlSHZESy1sazVJMmozVElYQWdCVFY1UzdmNXBvalZsZDViLTJHUTEyNUVBYzlJ?oc=5"
-   ],
-   [
-    "The Times of Israel",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3cwNW9ab0FmUEpaenBheFN2ZVFJMG8wVDNqWEFGZ0dYYkRvTTh4eUNORnkxS0p0NFE0TTJQUG1jRktJU0VpM29ramtuY3owbmxOQTFfNDRUUTVEM3piMDNyRUdiQUhPUE1CT203Rmx2b28yQ3dsd0hqZlA1R01RZW5TSUs1cGgwOFhuc1JLd0s3Uk1TVm1aTGFZa3FobTh6QmpmN0NvS1NBMHVOWTlFeHdRcWxXeFcwWUtLUzVHM3J6TzJneHNJT1QyMkJlRlp4UkE?oc=5"
-   ],
-   [
-    "The Jerusalem Post",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jNGs4THRvWmRibWpHYl9fZ3ZheTkyM2QwTTFIYmp6bG0xN2RRaUhjaFRLdTFRdjE0TldDalZCMlRpWUt2OWFlYnk4bU0td3RIb2lYUFlFbnI2eHZTdy13?oc=5"
-   ]
-  ],
-  "first_seen": "20261118-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-18",
-  "ko": "호르무즈 해협서 ADNOC L&S 선박 피격 — 승선원 11명 부상, 1명 실종",
-  "en": "ADNOC L&S vessel attacked in Strait of Hormuz — 11 crew injured, one missing",
-  "ar": "هجوم على سفينة تابعة لـADNOC L&S في مضيق هرمز — إصابة 11 من الطاقم وفقدان شخص واحد",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "The Peninsula Qatar",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0l0Y2VzeUJJcExGbFg4dk1LVVdpYVJ3WEtWN0FINEF3VHR4eVVTdElJWVJmUVBlTWZUWTRmanVTbjdJTC1WeXEtSDlBc1dtS2lTQnNqQ1dDcVBMQXBPVFpVRl9xbUlZQ2hLb3BjVDdBZ0ktbFh3Umk4WjhSV3UyRUZhenA5M3FkU0VMV0VObzhsbFRPR2JSRFlQdWlWckRJczRZVkFBc2ZnVFdQYWUxZ3YtSHVZWEpMeTVzMzNrLWkweFE?oc=5"
-   ],
-   [
-    "The National",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3VacGM4Zk9FdHRLZmZaRTZQYVNXQjYzYkJnc2hwcEJWMl84bDdVdWpTVG5xNmJUWENoZ3FtYWlzQnpWSzE2WWUycFVtMzR3aHMtcUlZZUJlVkdKYWVDdTRuVWQ4eDRObDZCb0Q1cXVaNFk1ZG42N1FnUmltQnFzeXdSZXh0Zm5pUk9kOUVydTNEV1VFU0l3TDFxZC1vUVJCanJxWl9SRUdsbmRGTXd4aWt0SnVHVHBLRHZmWHIxeVlUdHkwTW9SV1Jabw?oc=5"
-   ]
-  ],
-  "first_seen": "20261118-1530",
   "status": "pending"
  }
 ]
