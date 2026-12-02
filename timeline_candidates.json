@@ -1,5 +1,22 @@
 [
  {
+  "d": "2026-12-02",
+  "ko": "美국방부 조사 결과 공개 — 이란 드론, 미군 방공망에 탐지되지 않고 공습해 미군 6명 사망",
+  "en": "US military probe finds Iranian drone evaded detection, killing 6 US troops",
+  "ar": "تحقيق عسكري أمريكي: طائرة إيرانية مسيّرة تفلّت من الرصد وتقتل 6 جنود أمريكيين",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "The Washington Post",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSHh2UlhvbXo4QXI4aGhqX0xTaTREQi1SeDJLeDNOTE8yN0MyWHRyNE00b1pJcWZlQlh1b1BYZEVoLTFLOVdfYV96S1BiUzZXMjJVcHYtem9xOWlxTFVSMTQxZE1YbFN2MHpJUkdRaFp5T0FFeFo3TmxDU3FHZTAtWWRHaVdHV3lXYXRuNnhkNkZiOEVFSHpZYWRJRk5TekNQbDJuaDEyQ1FpLVlpZ1BHNHZ2aElqZHpyTDJIR2xNWElDYjl1MlF5MjRwRUZKbGV4ZXc?oc=5"
+   ]
+  ],
+  "first_seen": "20261202-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-01",
   "ko": "호르무즈 해협서 유조선 3척 기뢰 피격·폭발 — 이란 IRGC, 무단항로 통과 유조선 겨냥 기뢰 폭발 주장, 미국 봉쇄 대응책 조만간 시행 예고",
   "en": "Three tankers hit by mines and explode in Strait of Hormuz — Iran's IRGC says it will soon counter US blockade, claims mines targeted tankers on unauthorized routes",
@@ -43,6 +60,106 @@
    ]
   ],
   "first_seen": "20261201-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-01",
+  "ko": "사우디·카타르 국방협력협정 서명 — 역내 안보·공조 강화 목적, 예멘 후티 분쟁 지속 속 체결",
+  "en": "Saudi Arabia and Qatar sign defence cooperation agreement — aimed at strengthening regional security and joint coordination amid ongoing Houthi conflict",
+  "ar": "السعودية وقطر توقعان اتفاقية تعاون دفاعي — بهدف تعزيز الأمن الإقليمي والتنسيق المشترك وسط استمرار النزاع مع الحوثيين",
+  "q": true,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss"
+   ],
+   [
+    "뉴스1",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10YWJpWUZZYkNRMTVJdHFLX1RjWnUyYlRjYm5iMmUwdzR1MDExdmlqd01BSUsxeGxFWElxZWs0dDNDbU90WjFqRHZjQlBTb0tiTU1xa3B6TWt0enNnT05YVVRB?oc=5"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss"
+   ]
+  ],
+  "first_seen": "20261202-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-01",
+  "ko": "트럼프 \"이란과 종전합의 더는 불필요\" 발언 — 이란은 \"궁지에 몰린 건 미국\" 반박, 갈리바프 \"이란이 원유 수출 못하면 누구도 못해\" 경고",
+  "en": "Trump says no ceasefire deal needed with Iran; Iran retorts US is cornered, Qalibaf warns no one can export oil if Iran can't",
+  "ar": "ترامب: لا حاجة لاتفاق مع إيران؛ طهران ترد بأن واشنطن في موقف ضيق، وقاليباف يحذر من منع الجميع من تصدير النفط إذا مُنعت إيران",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "경향신문",
+    "https://www.khan.co.kr/article/202612021133001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+   ],
+   [
+    "SBS Biz",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBM2JjUzBJTU9feWpxV3lVZVRBVlczbE5USkxhMTByaFIwLWVLN0VCUzlNRU16OUMtbWpoaFg5emNwTU1ja2ttNmxIOC1PbTd4QUxZ0gFYQVVfeXFMTk82a2dpSFRMMkdXZ3IzcXpFTk9EcjYzeUNjclBydXpkRGp5UVozOUV5a1pFZ1AyeGdia0tiV3pDNVpENTk2LXI4U3k4T3pjamJHY3MzSW9Oaw?oc=5"
+   ],
+   [
+    "뉴시스",
+    "https://www.newsis.com/view/NISX20261202_0003891551"
+   ]
+  ],
+  "first_seen": "20261202-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-01",
+  "ko": "베이루트서 헤즈볼라 지지 시위대 차량돌진 사건으로 레바논군 병사 1명 사망",
+  "en": "Lebanese soldier killed in car-ramming incident during Hezbollah supporter protests in Beirut",
+  "ar": "مقتل جندي لبناني في حادث دهس خلال احتجاجات أنصار حزب الله في بيروت",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-pm-condemns-beirut-protests"
+   ],
+   [
+    "Al Arabiya English",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQmxIdlhmWlZrU1VqM0d0RjREVDFLRWZMR1RpNi12RmN2Rkp0M2JldUZ1MjVsTjYybWlJdmhpemRlYzdoN1hCTjloR0pVLWF4XzZRNFQwMFVIcE56MUdxblZPeF9tVWJPSXlEdlFsd3M2dEZONUtWeFVRYW9rdVhUQ2NKTUZZVF9nbjA4aXViamZoMnJFRTNTUkVR0gGfAUFVX3lxTE1FUHJ3dnFFYWZrWGxpZWp5Xy1NMU1RRkdTLWdVTUVmM2pWczk2YjFlX2Q1YkphT2tvSUYwd2o4dlNBcUFwWXcwaG9HanFQZnVDcTZLOFVDZExJY25aMHowdnQzdVZlVWRrNC1USko4ckx5b3ZFcHk0NHpiNXBzTC1ZNFk0WTk2TGNUSVFFWDBPUlQ4VVA1NHE4M0RnOHFTTQ?oc=5"
+   ]
+  ],
+  "first_seen": "20261202-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-01",
+  "ko": "이스라엘 야권, 아이젠코트 주도 연정 협상 타결 임박 — 네타냐후 20년 집권 축출 가시화, 트럼프 \"이란 문제서 같은 견해\"",
+  "en": "Israeli opposition nears coalition deal under Eisenkot, poised to oust Netanyahu after 20 years; Trump says they share view on Iran",
+  "ar": "المعارضة الإسرائيلية تقترب من اتفاق ائتلافي بقيادة آيزنكوت لإنهاء 20 عاماً من حكم نتنياهو؛ ترامب يؤكد توافق الرؤى بشأن إيران",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "The Washington Post",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaFB1RllwaFZFUTdScmFNdUlHWmpQcnkxM0NYdFdBeDk5cFdPWUNQeENJSzl3czlWQ1lJbWVVTUt1VG1PLWlHWDRZZFhWdDN1Q0ZfQWVQcTllOWcxWEJ4QWFRWDEtX2NYZzRUZHl0bjFsVUFUZjVtbzFnVERSQkdZNEY0a1lGR21OLTg2R0NIazBZcUlmQUhRVV9rQ001ZXEzeE0tenVrYS1PNFJqWHZOUEozWG5iUk1lUU1IN1dR?oc=5"
+   ],
+   [
+    "Reuters",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUQ3QkVoZ1lRa2FEOVV5MHBkaUJaWGZYUFB5TkVqdVA4VUNQQ2lJZzBtckFGSklFeUVmbFpFdGc5TnBFaGk4YXhyeF9SX0tFdE83azBQUjQzYlFfdkZ5LWNCOHkyU01FdUlxTHZaTzZ0WFZlVVFvLVNzZldnWkJJZkNSMml1cU9yNnN2aFliOWxEQS1GVnExWmVBaUJPbDNIdmt4ZVFELVBuWS1LcjdqeEQ4VTlYU1pYRHZMNA?oc=5"
+   ],
+   [
+    "The National",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZlFIWVVUOXQ1dFYzeDh3LV9wZjM1dzB1dXRYRHk1QkhlRWoxbGhxOC1Kay13TXNKQXNKWVZYTlk3d1JXWHl1RFZ6NUI1N0NjTlNmSXJSeWRYY1d1bkRTYUxZNF9yNDRQejBmaUlYaTZSa3hqTkxzajc0Z0NnV0VHaEUtSy1lLVU4a2J3QnlUMUZYZGRxRjREeFNSdDZXZmtIWEdj?oc=5"
+   ]
+  ],
+  "first_seen": "20261202-0700",
   "status": "pending"
  },
  {
@@ -1680,115 +1797,6 @@
    ]
   ],
   "first_seen": "20261121-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-11-21",
-  "ko": "이란 외무장관 아락치, '이슬라마바드 양해각서' 폐기 선언 — 호르무즈 재개방 위한 '7개 조건'이 새 협상 기준이라고 주장",
-  "en": "Iran FM Araghchi declares Islamabad MoU 'no longer on the table', says Iran's 'Seven Conditions' now basis for Hormuz reopening talks",
-  "ar": "وزير الخارجية الإيراني عراقجي يعلن أن مذكرة تفاهم إسلام آباد لم تعد مطروحة، ويؤكد أن 'الشروط السبعة' الإيرانية هي الأساس الجديد لمفاوضات إعادة فتح هرمز",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "IRNA",
-    "https://en.irna.ir/news/86328309/Iran-s-seven-conditions-basis-for-reopening-Strait-of-Hormuz"
-   ],
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/iran-seeking-good-honorable-and-dignified-agreement-araghchi"
-   ],
-   [
-    "Al Arabiya English",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNno3azdteHl0cFZHMFdCVVlQclBOdk95aWkxeWhLNFBWd3c0QU0tMDhXeDFYMUViS3h6N0VtTjF1TzVaMFlkTklUdlh2SGVjcnV6RkJ6dHlvQllvQUxXZWJuaGZMcnlxcW5oci1mWXZUeWdINWZpN0hycDdiR1FXUUcxNTNVemFubVJlbS1tQ3FTZHIzTTM0U0pKUGlJVXpzM0pua094SkpBbEtYUnlCcW16eWt2U1ctNThwMWlITjlIcnVvSWdoTVhOVWV6QdIB0wFBVV95cUxQNjB0amdBVTFRY0JuaGV0MmRJeXFzcGNiRGRNTzhHYlh0TUlPREt4YXBIaFY0VEFNUkEweXljVnFacERDS2tGWnJZc1daR0xYejVGeDlfSXM1RlVidzBhSm5PdmtxejBIcEIteFRuX2hINldTWTN0VXJSUlNjcDVDcUJXd2lwZE5GRUJxN0dndEFaT1R3YVJUdGdPSjlHZVE4N2NBMW1DMlREd19PWG1nYlJnbFI1X2VzM05jdmNNczJaNk4tZU4zR3Qtd1Nwd0ZLcEVF?oc=5"
-   ]
-  ],
-  "first_seen": "20261121-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-11-21",
-  "ko": "이란, 바레인 민간 산업시설 공습 — 화재 발생, 파키스탄인 포함 2명 부상(1명 중태), 걸프협력국 일제히 규탄",
-  "en": "Iran strikes civilian industrial facility in Bahrain — fire breaks out, 2 injured (1 critical) including a Pakistani, GCC states strongly condemn",
-  "ar": "إيران تقصف منشأة صناعية مدنية في البحرين — اندلاع حريق وإصابة شخصين (أحدهما بحالة حرجة) بينهم باكستاني، ودول الخليج تدين الهجوم بشدة",
-  "q": true,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Qatar news agency",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT1hnQ0MzeDBSbWhndndQV3hydzl0SHl0WEZrYlgtUExNR0p5N3Z6SHRLMDlNWDMzWnFVUWc0R3AyQ0J6YmpnVUFvWldxa3lhUzU3YTItZE5oU3FoeXBWTjVMSlEtSWRENWtmSXhqRXdFTFZ4cXY0b3hFelVrSzhNR1RENzdTanhrSmdxdlVPbE5FOEdzZjJrM3d2VnpSVEZ5dE1CMlYzNFd1YVJJREdjaGpjWDQ0S1h0LS1valZzcE93azEwckNCMA?oc=5"
-   ],
-   [
-    "The Peninsula Qatar",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObDhVUWs0THg2c2dONlhxQ3BBT2pWejlEa0JIWTliNWNFSXVlRjEwZ1BzVTVWUG9rTUhoVnhHUHdJYVAzQ1BvS1RmYnctRXZTeUk5NDJRVE5uQjNaZXZHbHQxZUJVWi1oTDgwOWgzWGZTTTNlZG5WZVZwSmVPRzZKR09ES0J5emYxLVVsc1pkaUNkUmVCWlpLMGEtM09LWDFxQUZrQzYwSXYxYmo5YVBmYllBSWdIdjdPb0hVNWI2TVBLbTV1bXpWYjl2RlBqSHhEWjkw?oc=5"
-   ],
-   [
-    "Qatar news agency",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZEtpcEk1MExLTkJTT3BjZFBvS1FYMlo4bFZYNnBlZjBHMkNDaEhOYkI3WnhvY1BGWDhLT2VPazFGUVlKTUFLQjF6MFUzT2c2MkVRa3NiQUE5Ym1MMFk1Z2FsVTFXd296WXFHU0hPczItY2xreDhwZWk2al9RWS01VWEtcVdQQzJLRHAzY1FESXBpY3M0OXI5Vzg5b3dEekVQaXd4S3FLc1o1YV82dVp1SGpQYw?oc=5"
-   ]
-  ],
-  "first_seen": "20261122-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-11-21",
-  "ko": "이란 irgc, 바레인 미군기지 내 패트리엇 레이더 2기 타격 발표 — 미사일·드론 복합 작전 수행 주장",
-  "en": "Iran's IRGC says it struck two US Patriot radar systems at bases in Bahrain in combined missile-drone operation",
-  "ar": "الحرس الثوري الإيراني يعلن استهداف نظامي رادار باتريوت أميركيين في قاعدتين بالبحرين بعملية مشتركة من الصواريخ والمسيّرات",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "IRNA",
-    "https://en.irna.ir/news/86328844/IRGC-hits-two-US-patriot-radar-systems-in-Bahrain"
-   ],
-   [
-    "Daily Sabah",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZnpQa3NoMDRKbURETmwwOGNNNzlGU1NXRnhnR0YxVWo3M2YzLVgxek44R1ZseGNLRXlsVk90YVdnc1BwNzVhY3U2dDA4RkRwWGliVkJCSVNzWHQ3ZjNXenBMZkc4VVlHU3pkbFJsSGxmT1ZVNWNOTm9pR2c0SzF4VkRER2w2RVFuVVRvUWtIMTVuLTh6WVhyUDJyeTIxcDZsMmRLOWFUZ0UxN0hFM0HSAbMBQVVfeXFMT1hldXR2U1QyYzBNQTluN2xPX0tXamdIdjRJcTVkZ2p2QjNTQ1ZRejdmRDRTTTQtTXZpNUJwT0huWnlHUFRKOUlXakpaYWdhamZwdzBaby1hTTF6ZmtjTkdxc0MwN1VqNEx1eEpBRGx6eHZsX1lkWS1ZZ3d2S1VPUnhPbE9qdWRvT1JnM0pKMkV3T3Q5ak5UYV9ob0VIaEVfWjg2Qzdia2J1QlJtWXFOWmxicVE?oc=5"
-   ]
-  ],
-  "first_seen": "20261122-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-11-20",
-  "ko": "미국, 이란 선박 간 환적(STS) 겨냥—봉쇄 우회 선박 나포·검문 가능 선언",
-  "en": "US targets Iran's ship-to-ship oil transfers — CENTCOM says vessels evading blockade may be stopped, boarded or seized",
-  "ar": "الولايات المتحدة تستهدف عمليات نقل النفط الإيراني بين السفن — القيادة المركزية تعلن إمكانية إيقاف السفن المتحايلة على الحصار وتفتيشها أو مصادرتها",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/11/20/us-targets-irans-ship-to-ship-transfers-can-tehran-break-the-blockade?traffic_source=rss"
-   ],
-   [
-    "Bloomberg.com",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUNtdVJyTEZDb1BTbnhxeWpKdFdhU0YyQ19xTHQxYVNtR1ljZzIzbnYzTWR6eElWSk1QeTRVQ3RqQ05ZYi1VYV95QmdWaWxCeVE5b0dNdk1WbWN4XzVEZFdKOHdXejV0MTdHQkRnc2xyU2I1R2dZTlBySHA5b3Y1dnpNMFQxUVlGeEw3ZmV1ekh4ZDBIQWFRdlJ1NEdBOVBZRjBSa0tMWVZQQjVkM0FuNk53?oc=5"
-   ]
-  ],
-  "first_seen": "20261120-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-11-20",
-  "ko": "미 해상청, 이란 봉쇄로 걸프 해상보험료 급등·선복량 차질 내부메모로 확인",
-  "en": "US Maritime Administration memo confirms Iran blockade is driving up Gulf insurance premiums and straining cargo capacity",
-  "ar": "مذكرة لإدارة الملاحة البحرية الأمريكية تؤكد أن الحصار على إيران يرفع أقساط التأمين في الخليج ويضغط على سعة الشحن",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/economy/2026/11/20/us-maritime-agency-warned-iran-blockade-was-adding-to-rising-gulf-premiums?traffic_source=rss"
-   ]
-  ],
-  "first_seen": "20261120-1530",
   "status": "pending"
  }
 ]
