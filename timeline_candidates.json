@@ -1,5 +1,51 @@
 [
  {
+  "d": "2026-12-03",
+  "ko": "호르무즈해협 전투 여름 이래 최고조 — 미군 손실 증가, IRGC 해군 발표 유조선 2척 기뢰 폭발·화재(단속 회피 항로 이용 중 피격)",
+  "en": "Strait of Hormuz fighting hits highest level since summer — US losses mount; IRGC Navy reports two tankers hit sea mines and caught fire while attempting unauthorized evasive routes",
+  "ar": "معارك مضيق هرمز تصل إلى أعلى مستوى منذ الصيف — خسائر أمريكية متزايدة؛ البحرية الإيرانية تعلن انفجار واحتراق ناقلتين بعد اصطدامهما بألغام بحرية أثناء محاولة سلوك طرق غير مصرح بها",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "The Jerusalem Post",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGdnZlLTRPNHhoa1pueEg3c25aUlNtOHo0TjJNYXFUVlg3b2RMcFVzdzhxdFFFUUY4N1g5WXJyTG5waTFVTmtJbWx2OTU3Z2FmM0V4c3l0UVhFMlk1a3JF?oc=5"
+   ],
+   [
+    "IRNA",
+    "https://en.irna.ir/news/86339537/IRGC-Navy-Tanker-suffers-explosion-after-hitting-sea-mine-in"
+   ],
+   [
+    "Mehr News",
+    "https://en.mehrnews.com/news/249864/Yet-another-oil-tanker-explodes-east-of-Strait-of-Hormuz"
+   ]
+  ],
+  "first_seen": "20261203-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-03",
+  "ko": "후티 미사일 잔해 사우디 리야드 도심 건물 낙하 — 4명 부상",
+  "en": "Houthi missile debris falls on building in central Riyadh, Saudi Arabia — 4 injured",
+  "ar": "سقوط حطام صاروخ حوثي على مبنى في وسط الرياض بالسعودية — إصابة 4 أشخاص",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "뉴스1",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2R1VaYVRHU0RGV0gzMG8zUlB5cVo2dHA2cHRwUXFIMVFiQ3IySTFBdVNpOFdPempGajE5SWlBV1FzUGNGcDR1aDJ5VUVrYlYwUEE5X0s5VTl6WmhxTW13NFpn?oc=5"
+   ],
+   [
+    "연합뉴스",
+    "https://www.yna.co.kr/view/AKR20261203173200079"
+   ]
+  ],
+  "first_seen": "20261203-1530",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-02",
   "ko": "美국방부 조사 결과 공개 — 이란 드론, 미군 방공망에 탐지되지 않고 공습해 미군 6명 사망",
   "en": "US military probe finds Iranian drone evaded detection, killing 6 US troops",
@@ -1764,56 +1810,6 @@
    [
     "Anadolu Ajansı",
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdk5VNk5GVlA5aXBGZ21rWHFrQW1DRGdRMDFzdmQtVkNwUHYwU1RWYlVERGFqSkg2d3ZXY2syWXVHX1BGNUc5VU1ocnUxX19lV05FWTh5VGpwRTc2Sk0zOHkwLUo5LTFlOTRSaFJnTGMxc1lUeHNIV3lzSmRxa3Y0R2lXZWY0VXhDY1licmYtZVhYdFdmNzE1OTFIWmxGTEV5MFJqLUtDRlZfN1BSQVNETTFVeDN6cFhveGtTN3NCcV9JLUZKYl9WRzd6d2JTYkJyRk44Tlpsbw?oc=5"
-   ]
-  ],
-  "first_seen": "20261124-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-23",
-  "ko": "美, 유조선·LNG선 등 최대 50척 사이버공격 포착 — 이란 배후 가능성 조사 착수(WSJ 단독보도)",
-  "en": "US investigates cyberattacks on up to 50 oil/LNG tankers, suspects Iran involvement — exclusive WSJ report",
-  "ar": "الولايات المتحدة تحقق في هجمات إلكترونية على ما يصل إلى 50 ناقلة نفط وغاز، وتشتبه بتورط إيران — بحسب تقرير حصري لوول ستريت جورنال",
-  "q": false,
-  "verified": false,
-  "confidence": "med",
-  "links": [
-   [
-    "The Jerusalem Post",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yNTZuZXNPQlEybjZUTE92MGNoR2JoRWt2SFRiRlJSUks1R1BNU1UwZzZMVkxyelVOaFROcnAzN1NOd0pDMEZXT0hUZmJPVEJCNmxYWXZHbktZN0hxN1RYU0pMN2pZWTRIVkE?oc=5"
-   ],
-   [
-    "Reuters",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVjR1WG9RTVdfSTNnS1RTOWcwVlhpeGMtaUdMZGVIU1I0ZWt1ZlhtQ2F1ODJZOEwxVzB2ZHBYNDIxMkEtdjdMY1Z2X050QjY2VjYwR1VmTDZSbWxiQTNwZ09nZTRHYzdweXEzajYxcnZxTUp3eWdSdEtvX2RMTllnY205N3VoTlJnTEQtOEYySEVHNDZMa0p5bHdPWG9KTUw1Zzg3VnZuVEVGV3czanhjQUJxdDNqTXFvMXlZT1k4bmlQYkJfYXUya0lsbzRoUQ?oc=5"
-   ],
-   [
-    "WSJ",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDNLV040WjYxakp4SFpkLW1ZSWo1M3dJOE8xV3pZTmRDZ0EwclVFclVWQlZpazJiRTJwNWtCdmZGeTZkcmJqQUlWbVo5ME92cFZXSUFFOUkyUmp3SldOYmR5S2xXZUVHR1lSZXgzSEFWdHhkTm5HeEM4NVEyc0djNFNrTW9GTFh5WW1j?oc=5"
-   ]
-  ],
-  "first_seen": "20261124-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-23",
-  "ko": "美 해상봉쇄 장기화로 이란 국경에 화물차 42km 정체 — 넉 달 넘게 지속된 해상봉쇄로 이란 육로 물류대란 발생",
-  "en": "US naval blockade on Iran causes 42km truck queue at border — over four months of blockade triggers land logistics crisis",
-  "ar": "الحصار البحري الأمريكي على إيران يتسبب في طابور شاحنات بطول 42 كم على الحدود — أزمة لوجستية برية بعد أكثر من أربعة أشهر من الحصار",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "m.news.sbs.co.kr",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcUNDaDBhX3pQNFNJU2lCZU9ldTI3YVd4eGUzUGg0TjRWLUQycXpJcEZnemhOUzJaeWtmWXRHcHVhOUZFQ1ROTS1mUVN1a3ZpZWhaaW5aMGxnVWZJVzFhWFVpeHMyV1pORy1xOXN2NnJNdkQ1NUVoclpTLS1GbXgxNEFTNzJVemxuZWRUc1JxQlFqRFF5a0I4bjhKcm84cFl4a0cxWlJjSm1Idk9xMkE?oc=5"
-   ],
-   [
-    "SBS Biz",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qa0dKTDBhZ3hPRHhKU3JiX1BzNW5YSURvTzdneVB4RzRLb1VCUXBEUGQxOGxVXzlJUFA0X1oxcmRnSXJ3ZFQ0aEpSeTZkMjdoOUlJ0gFYQVVfeXFMT29rQy03QVJPbUhLZUo1TXpiTHlsMFl0eEZuSlNoNDRLbmh2WFBEdXZnaWVOalhTelNPMUo1RHRFRjA3MnpqSjc1WkZxQ0F3R041Wk5tazgwdQ?oc=5"
-   ],
-   [
-    "연합뉴스",
-    "https://www.yna.co.kr/view/AKR20261124076900009"
    ]
   ],
   "first_seen": "20261124-0700",
