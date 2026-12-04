@@ -1,5 +1,60 @@
 [
  {
+  "d": "2026-12-04",
+  "ko": "리야드 타워에 후티 요격 미사일 잔해 낙하—4명 부상",
+  "en": "Debris from intercepted Houthi missile hits Riyadh tower — 4 injured",
+  "ar": "سقوط حطام صاروخ حوثي تم اعتراضه على برج في الرياض — إصابة 4 أشخاص",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "The National",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5"
+   ]
+  ],
+  "first_seen": "20261204-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-04",
+  "ko": "미·이란 핵협상 21시간 만에 결렬—밴스 '이란, 핵포기 확약 거부' 발표, 트럼프는 '주말 유럽서 종전 서명식' 예고",
+  "en": "US-Iran nuclear talks collapse after 21 hours — Vance says Iran refused to commit to giving up nukes, while Trump announces imminent ceasefire signing in Europe this weekend",
+  "ar": "انهيار مفاوضات نووية أمريكية إيرانية بعد 21 ساعة — فانس يقول إن إيران رفضت التعهد بالتخلي عن الأسلحة النووية، بينما يعلن ترامب عن توقيع اتفاق وقف إطلاق نار وشيك في أوروبا نهاية الأسبوع",
+  "q": false,
+  "verified": true,
+  "confidence": "med",
+  "links": [
+   [
+    "동아일보",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmJFSDRWMzlsZGNldmJDcEtYdWh3ck9mTmlqanZUdFE2TFlITXdZV0JKTXM4R3NuV25XcEJ3SV8wZnBaMlFmb0VLU3IxTVNkYkUyR2F6VExWbWtzNk5HWDRYNmxYMXVuVGI3aHIwTnNWRFQwVHE4ZWRvY1BCeWJxZ282aWVqemdNMVVVTjZ1bEh6TjlFZm1PUUNYa9IBZkFVX3lxTE1PaXlQV080ZmdvWDY1VHpsVkhnTzdYNDJTYXZoaGZNS2k5M0lFb2o0QkZmMFZHT0Y3a2dha21jYVRCU0pXZ29XQ0FsQTN4S05WT05ZOTJ3Q0k5dmd3V3A0N05McEVmdw?oc=5"
+   ],
+   [
+    "동아일보",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBySkxHdzZCbUlIMHlGZXlkWVBLUmY0TFFwamtYX0F2M2p2X1REenZ1ZGVhV2NFMnZMc1ZJaktxUmRZeWpRNk15RjBOTnctaExrY0t3MmY2WVRSb1hUSHFzeUdJTkJ0U21ZZnlJ0gFmQVVfeXFMTmh1RDB3aWxMbGdoYmZudTVLNWdsbnpVbk1CS3o1RnRWM1FzdW9uaE1FSFZoQ3dZeXRQanFKdklyd201aUxNVXNNZHozdHNHNS1fTlZVYm05UGdYSVdqczd0TWJCeE9B?oc=5"
+   ]
+  ],
+  "first_seen": "20261204-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-04",
+  "ko": "시리아 장교들 피살 이후 걸프 전쟁 확전 가능성 제기—NPR 보도",
+  "en": "Gulf war could expand after Syrian officers killed, NPR reports",
+  "ar": "تقرير لـNPR: حرب الخليج قد تتوسع بعد مقتل ضباط سوريين",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "NPR",
+    "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+   ]
+  ],
+  "first_seen": "20261204-1530",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-03",
   "ko": "호르무즈해협 전투 여름 이래 최고조 — 미군 손실 증가, IRGC 해군 발표 유조선 2척 기뢰 폭발·화재(단속 회피 항로 이용 중 피격)",
   "en": "Strait of Hormuz fighting hits highest level since summer — US losses mount; IRGC Navy reports two tankers hit sea mines and caught fire while attempting unauthorized evasive routes",
@@ -114,6 +169,31 @@
    ]
   ],
   "first_seen": "20261204-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-03",
+  "ko": "호르무즈 해협서 기뢰 충돌로 유조선 3척 폭발·화재—이란 혁명수비대 주장, 독립 검증 불가",
+  "en": "Three tankers explode and catch fire after hitting mines in Strait of Hormuz — IRGC claim, unverified independently",
+  "ar": "انفجار واحتراق 3 ناقلات نفط بعد اصطدامها بألغام في مضيق هرمز — ادعاء الحرس الثوري الإيراني، غير مؤكد بشكل مستقل",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "CNN Arabic",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcFBPOGJVaUY2VFExNzJ6R1BHRDhlWEtvSlBtZEhxNDlJYWhSNTdQSlFTM0FGYzlNbnJraUJjQ0dmYWxsNFRQRU5nUk1ERExscC1LQ3BHZ1NaVnBuak5SMGZ6RkllWE9VLWJPZjNuWkZpOXVENWlpX1BIbHZRYzl1amEycUx3RmlCR0sxVUU0bWh4YlRNRDhRVENsSl9iSnc4NE9QTkFsWFlYSFJpbjdWUnpoenQ?oc=5"
+   ],
+   [
+    "뉴시스",
+    "https://www.newsis.com/view/NISX20261204_0003896808"
+   ],
+   [
+    "YTN",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55RFozZWo5N2djOTBtLW82SldFM2pFQndyNnlEdmJxSDBJazFvQjJlQm56Zlg1RVlsUHlGbXFBdVdhRGZha3MwUkNieW1WemZkQ0l3RzFFYmplbWE5N0E?oc=5"
+   ]
+  ],
+  "first_seen": "20261204-1530",
   "status": "pending"
  },
  {
@@ -1717,102 +1797,6 @@
    ]
   ],
   "first_seen": "20261124-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-11-24",
-  "ko": "후티, 리야드 최고층 타워(PIF 본사) 재피격 — 닷새만에 두번째 공격, 11명 부상",
-  "en": "Houthis strike Riyadh's tallest tower (PIF HQ) again — second attack in under a week, 11 injured",
-  "ar": "الحوثيون يستهدفون أطول برج في الرياض (مقر صندوق الاستثمارات العامة) مجددا — ثاني هجوم خلال أقل من أسبوع، وإصابة 11 شخصا",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3JsaU96a05ySk9rVHZIazNjQmt6Z2ZCZF9nRWFSVHVqa0s1LVhhRXhVc1VSMjNfWHhQTVZyZU9GZEtsZHRRVU5yVGVUYmVwZkRDNC1iSmYyWDc0UTdhV2pOenhuWDFkQ0ZWWkhwcTFoN2tsU3JjcllUWWJkcDBvUHU4MTAzSi0zX05oM0NLQVpua1VFNmJfcWE3cmh1al82V29SdDhCSkc4d9IBrwFBVV95cUxPQ1M5eHo1Rk9NaE5DM2hNbGF1akUxczVaekNKRWRUN3JxZ0ZJd05TYno2b2o2bVU0ZWJxWE5GWE5kT19lRHR6Z3k0TVpkaXFuY2dBMXNmaFE2YWpubno0VGZFUFlEbEJqY2NKODVWX09BVUpEUGZTXzRrY3RZWi1YUFdtaUN2amFOSm1sNXJRRzA3TW84Sk0wcUJYN1NCSEpKbV9ZZk8zNUtZSzJVdjFV?oc=5"
-   ],
-   [
-    "Gulf Times",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS0Foc01GbDRQV1h0YWNrUkgzR0d3OHBVel9McTRvUlJMNHZMaXJac0NaS1llaXdFWU9hd3ZzNG4teWdLME1YejQwRzhabkFPTE5HdVNIS0RrRXc0ZGRMMkxQTWFWb2lPWklIczVPSDV6cDBDZ2doUXFiUVgtd3hjMGRtZ090Tkc4Q3VSUnBNUkxFUTlDblRr0gGcAUFVX3lxTFBGMGJEUHhUQjlWSUlOSTV3WkJnT0FRZkRpMjFaMS1zSnNKV0ZYQUF6eWNJRkkyUXBHMUJfV19KWjJRbWkxak9yQUFKbmx2SFNNS2ZnRkVOWE44T3U1YTdIdUVWcDczb1V3X3hId1czWFBBTDhUaTFLNG1nZTVjU2lsNHlETDd5ckg3VkFINHZKS2ZUWVNpNGRXOC1paw?oc=5"
-   ],
-   [
-    "Qatar Tribune",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYmhwT296MV9ZZGFxVkl5dXRBZkVTLUxRdXpTS0J0VHpUOTNhWXRMbk1felpjVmt0WGxrRm9HU1hLNDFsMUg2T1hYcUhwak1PeU1OVXIyX0hBcG5aNVJFektrRWk0QWFJUTNqU2ZwbGVDcl92UmdkMnAzU1pWamNVOGUzTUVFNHVfMTFsRHdpTDMwU3VLVEF4TjRRTkRORm5GV3ZEUUoxcW82cFF4cXE0c05ISW5LWjBfRkE?oc=5"
-   ]
-  ],
-  "first_seen": "20261125-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-24",
-  "ko": "사우디 주도 연합군, 예멘 호데이다항 공습 — 후티 아덴 총공세 임박 속 확전",
-  "en": "Saudi-led coalition strikes Yemen's Hodeidah port amid imminent Houthi offensive on Aden",
-  "ar": "التحالف بقيادة السعودية يقصف ميناء الحديدة اليمني وسط تصعيد مع استعداد الحوثيين لهجوم على عدن",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/liveblog/2026/11/25/iran-war-live-houthis-threaten-saudi-ports-over-coalitions-hodeidah-order?traffic_source=rss"
-   ],
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-claims-attack-yemens-hodeidah-port"
-   ],
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/report-says-saudi-led-coalition-attacked-yemens-hodeidah-port"
-   ]
-  ],
-  "first_seen": "20261125-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-24",
-  "ko": "호르무즈 해협서 화물선 기뢰 피격 후 화재 — 비인가 항로 운항 중 발생, 이란 혁명수비대 발표",
-  "en": "Cargo ship hits mine and catches fire in Strait of Hormuz — occurred while navigating unauthorized route, IRGC says",
-  "ar": "سفينة شحن تصطدم بلغم بحري وتشتعل فيها النيران في مضيق هرمز أثناء إبحارها في طريق غير مصرح به، وفق الحرس الثوري الإيراني",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Mehr News",
-    "https://en.mehrnews.com/news/249674/Cargo-ship-strikes-sea-mine-catches-fire-in-south-of-Hormuz"
-   ],
-   [
-    "Tehran Times",
-    "https://www.tehrantimes.com/news/532508/Fourth-oil-tanker-reportedly-catches-fire-east-of-Hormuz-Strait"
-   ]
-  ],
-  "first_seen": "20261125-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-23",
-  "ko": "트럼프, 이란과 합의 불발 시 새해(2027년) 추가 군사타격 경고",
-  "en": "Trump warns of additional military strikes on Iran in the new year if a deal fails to materialize",
-  "ar": "ترامب يحذر من توجيه ضربات عسكرية إضافية لإيران في العام الجديد في حال فشل الاتفاق",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "CNBC",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YeVVuSzlMa1Vza0JNYXpXbGw2emp5RndTVHplTzB1QllobEw0SW5Dc3VyTFhwMFJnMkpRSEJEZnhPOFFZYWZhckZXaUlKdTZPRzNyOGNzLWp0YUZDOHM4N0xZQWZHVm9zOHRPbXp1a040YUHSAXhBVV95cUxNcG02RV9VeGk3SG90SjhQdWEyTGd3RVdNRmw4YkZreEZmY2JHUU5nVGNBQklaSmFES0ppelA3UmZFVFVUdVF0RzlzdVBtWWF1emF1U3o1N0x4T25VRDVTMS1Od3BWZnhTVERFN0hJd1Bud1hHdkk3MnA?oc=5"
-   ],
-   [
-    "뉴스1",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13cnVuUGlNSlRKbDJ3RTh5dEZxa1QwNnlLaTlJMklpblJ4NE1IcWtlOGpLTllNdlVqWGR0b0VONTBNSTJpM0hFNTdCZlhoT0d1QTdWMlhqaFo?oc=5"
-   ],
-   [
-    "중앙일보",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIbHhTam1yS3JENHRZQmJIQld3N1hDWTFsalNCRXowU2JGb284QUhZOXNfbnVVU3RQRExUU1RIbGlIQTltNVN6YW1ZNHlNcHQwcUM2TENn?oc=5"
-   ]
-  ],
-  "first_seen": "20261123-0700",
   "status": "pending"
  }
 ]
