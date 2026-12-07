@@ -117,6 +117,123 @@
   "status": "pending"
  },
  {
+  "d": "2026-12-06",
+  "ko": "사우디 리야드 알파이살리아 타워·리조트섬 발전소 피격 — 후티 반군, 드론으로 수도 핵심시설 타격 자처",
+  "en": "Houthi drone strikes Riyadh's Al Faisaliah Tower and a power plant on a Saudi resort island — attack on Saudi capital landmark claimed by Houthis",
+  "ar": "هجوم حوثي بطائرة مسيرة على برج الفيصلية في الرياض ومحطة كهرباء في جزيرة منتجعية سعودية",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
+   ],
+   [
+    "The Guardian",
+    "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+   ],
+   [
+    "연합뉴스",
+    "https://www.yna.co.kr/view/AKR20261207079600704"
+   ]
+  ],
+  "first_seen": "20261207-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-06",
+  "ko": "호르무즈해협서 미군 F-16 전투기 추락 — 美, '아군 오인사격'으로 결론",
+  "en": "US F-16 fighter jet downed near Strait of Hormuz — US military concludes it was 'friendly fire' from another US aircraft",
+  "ar": "سقوط مقاتلة أمريكية إف-16 قرب مضيق هرمز — الجيش الأمريكي يؤكد أنه 'نيران صديقة' من طائرة أمريكية أخرى",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss"
+   ],
+   [
+    "Reuters",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5"
+   ]
+  ],
+  "first_seen": "20261207-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-06",
+  "ko": "美 센트컴, 봉쇄 위반 유조선 호르무즈 인근서 무력화 — 이란은 기뢰·대응 주장",
+  "en": "US Centcom disables tanker violating naval blockade in Gulf of Oman near Hormuz — Iran claims mine explosion and failed US escort",
+  "ar": "سنتكوم الأمريكية تعطل ناقلة خالفت الحصار البحري قرب هرمز — إيران تزعم انفجار لغم وفشل الحراسة الأمريكية",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "CNBC",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sS0trY3d4UW5Yd3ZPdTRwck94cVkwY1djMkV1ODF4cGtsMDU4TGNMcllrdFNUdk45UVpydjFYUllxVVVnemFHNFRPTTloRTd4UktvUTU0ajhyVkh2T1pySzVGZk5rS2tFVG8weGdEZ9IBdEFVX3lxTE1iSEZLaTZYZFFLQnFIVFB1aW1lbWZ4VEl6ZUhMOE5NQ28waktKR1Bqc0l4aC1ieUFRUHVfejdhSkc2S3dqUjVhUkQzV2lxMndXTUNwOVg2akNXa1RwNzRKUGRJcEs3QUwya0xpZTY5QV84ellJ?oc=5"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-commercial-tanker-violating-naval-blockade-disabled-gulf"
+   ],
+   [
+    "Tasnim",
+    "https://news.google.com/rss/articles/CBMikwVBVV95cUxQeVN0OXFJRHhmbzh2NENoZ1lGcVBEd0ExMVVidXI4ZEJUX2pDbDhOX3psNEtfbGIyUUhNeFVTVnh6NEp3MDUzT05QZXlacE4xTmt6RGlfT2FBbG1wNmJsdF95aFpRTVl5eThYRDJyX1k4NGw3akJvekJmWEt6X0lmd0Q2dm9laWR0cFpJa3lXb0ZmZXNCRGFheHlkdjY5d241TXdmOFNwSVVrX3V0eW1ETEJZWmhCSGphTU9IeHhfU1ZocC1iMEFjM3Fuc3dIaEVoZ0Z5SndBOE14M2s1UHhLM2l3bFJqREotRWJKYlRJMHZnNzZOSGtCbnY5QnZRNF9faDNRQjhXWWgtV0JXS1NFZlEtYUs5SFFnTHhDdnl5UmxDY2JZUzc2ZW1LZWhvcUtLTHBuemUzWjR0UnU2b040bXNEZHplWVVUQmRpaktMNk5qZ3hqYUZIMlQyYlA4YTFGZUl1NUlkSEFKUEdNZGh0Y01fcWYwVk5WNEdQSjl4MEVPWEFCUDdWR0NPS1RjaVRiVnR2UDF5bDVOcmJFS2NBOEhyd3FPSjZiSzc1am84QnQtYkxvNmVNOUNNX0tIU0FGR2gxMW1MdmlQaFY5cVNIX3dhLXl1cW9YYmxlWnViZGwwdUR2SU01YUZRMVFUNmVkSFBiWTlQTWwyU1RRUmFaZzdRaS1Ma2ctOG9CWTA2TkpycjlpdWltV0hyVVl5R2daQXJLZnBLY1BKMWlaWWRQd0ZOWkN4Z2x1VXlpNG9oelkzUFpNWTlFOHU3SlpIREdNWWJ0ei0wc0ZCUzI2Vkk4eUZscU5wQ0FTaVJkZVZ5Z1BXQl9tcS1hWWZCdU0zSzV0VGozUGdNSnk3QWR0RTd1b25hTdIBmAVBVV95cUxPMlBsOE9EV3EtSThGSDQ2UlZIM0dndEM0azluY0ZVdm1lZWZVSlBwVDlVSVJPMnJwUFFkRHktbEdpWHo5TUw0WWZzbnNCaFFJek9Fb3lTMjI1ckx1ZDdidzl2RnJ6d2gzWjJieHRXVU1VdVUzUDhHZ2FaMkJITldyaGNTZzVsZXk4eldNa3F3ZjExYlF1WWNVM0pDX3RSTTRwR0Y2NG5tN0pUQmZWMzQzVEJUVGt3Y1YtcEpmS2ctbXA4VVJkYVowT0NtemNzVHFZczZLUnNCaXpjS3NzWFdZM1h5RWI0VTI0VE9hRnVNSnk4dHYta2FYcGVpdWIwaWZXWGZVTjNnSkk4Ujd5QkM3NHFySHlVS203Q1VZZGcxMzlRaU92SXpqa0xIczNfd2dQU096RTY0cF8yTWROazY5cUVsdWtsZ1J4aWF3MHdzNVppM1M3NVdzemozOE5OZ3NsQ3Y0RkVSaGN0Z2RsMjdKZ3R3MG0zWE4tcUtrRW10Y2ZaSGxKcVg2VFNDakZkUmdlU1FpR183NGx2aE5VTklRQ1BxSWFlYTYyb3lrNWdZYjZPZEc1MmNDN3NaNml2VlVQeldLVkZmemN2NFBWMnkzMjA4b0hQRkNNY1Bpb2RHX21xUU1kNHN5U2U5Wkw0RmNkVmQwNFJmeXdMMFI4eEptOGpkbE1LSzdGdG5PRC03OHhsZk82R3k5M3IwMURJS2NxRnJ1TDl1WmNyTWlET1ljSUJsd1RZOHpFZ1NHc28zRksxY05vSW80RUZheFhicFRWZkNpOHhadGRIWHo2YTcweXg0bnZhZ1NXSWxUVEIydDlMY1hyZWh6T1d5NUxoQ0dVZWg1V1VWME5vb0RBLVVRWjBBUDB6ZHNu?oc=5"
+   ]
+  ],
+  "first_seen": "20261207-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-06",
+  "ko": "UAE 해역서 인도 슈퍼탱커 등 선박 다수 피격 — 주말간 연쇄 공격",
+  "en": "India-flagged supertanker among several vessels attacked off UAE coast over the weekend",
+  "ar": "ناقلة نفط عملاقة هندية ضمن عدة سفن تعرضت لهجمات قبالة سواحل الإمارات خلال عطلة نهاية الأسبوع",
+  "q": false,
+  "verified": true,
+  "confidence": "med",
+  "links": [
+   [
+    "Reuters",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjdlTHo4X3JFLU5yN1VpaHUzNjJhWWxGbmhWTDZBeXVtUE5kWXNnSkVXeFFGcC1mMS1YLUFXa2EzdnFSMThQN2l5ZzFkOUtYWE9sOHFudmF6VjJsY1JXa3REMDFWb2NERjZuNmVkY3hieGxaN2xmWEdSclFLekxhekxWT3JJVElVNFg2dDRHSHlvSHB2ck84cEVDaEdSa2FpUTloU3gwNW8tNF80cVE?oc=5"
+   ]
+  ],
+  "first_seen": "20261207-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-06",
+  "ko": "이스라엘 가디 아이젠코트, 비상연립정부 구성 선언 — 네타냐후 실각 초읽기, 47석 소수정부로 의회 승인 추진",
+  "en": "Israel's Gadi Eisenkot announces formation of new emergency government, set to unseat Netanyahu — 47-seat minority coalition awaits Knesset approval",
+  "ar": "غادي آيزنكوت يعلن تشكيل حكومة طوارئ جديدة في إسرائيل تمهيدا للإطاحة بنتنياهو — ائتلاف أقلية من 47 مقعدا ينتظر موافقة الكنيست",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbW9FOVFxQ2VMdUdXMDMxbXlIWTMzWm53SEh2UElLblp2c0RsaEZaYzA0R3FHQzJoVUYwSUdfSy1leVNXNjhLb2F1OS1OZGwtVERwRXRZbERuNllNNS1GUUpTcjlkWFZKR3JDZERVYi05c2VNZTVfQkxKbDF2clRBYlo1bV93TXFKeTFreDRwSVBBR1lxSlJPamdIalbSAaIBQVVfeXFMTkowOG5sNkxzQVBtbTNHRmNjblBGQW5jWDl5b2xfV0hQeW5sUGdCV3JtTVNrcTE5ZnR5RW9JWmJYYjlmVE9NZ05rV0xoLUVRcXVWd00tYXZLcGI1dG9waGhyaWlrYm16NGg1ZndvbFZtYV9ieGxkSDFwRE81TG1sTElJN2xYa0cxRENGdzBnRExfR283a0VxUTRaemVuSjZUaDVn?oc=5"
+   ]
+  ],
+  "first_seen": "20261207-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-05",
   "ko": "UAE 앞바다서 유조선 2척 미확인 발사체 피격·화재 — 호르무즈 인근 오만만 해역서 발생, UKMTO 확인",
   "en": "Two tankers struck by unidentified projectiles off UAE coast, catch fire — incident near Gulf of Oman close to Strait of Hormuz, confirmed by UKMTO",
@@ -1688,111 +1805,6 @@
    ]
   ],
   "first_seen": "20261126-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-26",
-  "ko": "쿠웨이트 드론 공격으로 이탈리아인 2명 사망 — 쿠웨이트군, 이란 소행 지목·이란은 부인, '우크라 소행' 주장도 제기",
-  "en": "Drone attack in Kuwait kills 2 Italian nationals — Kuwaiti military blames Iran, Tehran denies and some Iranian officials suggest Ukrainian 'false flag'",
-  "ar": "هجوم بطائرة مسيّرة في الكويت يقتل مواطنَين إيطاليَين — الجيش الكويتي يتهم إيران التي تنفي وتزعم تورط أوكرانيا",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "뉴시스",
-    "https://www.newsis.com/view/NISX20261127_0003885943"
-   ],
-   [
-    "Al Jazeera",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTJLR040dFNoUlFYaVk0RF9CMUp2d1drUlVYVkNXWGQ4MldxM0VFTE52MDMzTHNXVmpFVEZjeGUteHlCY00zWjFNcFVVX1ZWOWhLSE9GeF9tRGE2bWVVd1l4eHVtY3hUc0dnN19rbVZfN0k4cUtZcTRwQlgzbXF5NUZmM242RmU2UGVXR2tGRHM1RUNOMF9qdVZDTjBFZFZDOWp1blozM3lhU1VXcVhR0gG0AUFVX3lxTFBoVDAzRnVkN1JNUEliazROM0hQamFsWVF0a3lxZXBISlcwOFhoWndKNnlDU1JVMzZWVXM1aVVLRm1aQXNNOU45bnZIVHlqcUg2R2hCbHY4bEtHaEFqS2dmY0RmUlpRMG9MRTZoZTYxMDRLLXhaLWtla2dzNWY1b0xzMU15R0dlVkdJTW9EeFNHYkdRN0RwT2llT2ZWUVlKQ3IwS1ZrRWRHSXdwMUdGZGVkcjF0WA?oc=5"
-   ],
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious?traffic_source=rss"
-   ]
-  ],
-  "first_seen": "20261127-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-26",
-  "ko": "사우디 자잔 정유시설 피격 — 네팔 국적자 1명 사망, 다수 부상, 화재 발생·가동 차질",
-  "en": "Attack on Saudi Jazan refinery kills Nepali worker, injures several, sparks fire and disrupts operations",
-  "ar": "هجوم على مصفاة جازان السعودية يقتل عاملاً نيبالياً ويصيب عدة أشخاص ويشعل حريقاً ويعطل العمليات",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss"
-   ]
-  ],
-  "first_seen": "20261127-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-26",
-  "ko": "쿠웨이트 드론 피격 직후 UAE·GCC 사무총장, 이란 공격 규탄 공동 발표",
-  "en": "UAE and GCC Secretary-General condemn Iranian attack on Kuwait following drone strike",
-  "ar": "الإمارات والأمين العام لمجلس التعاون الخليجي يدينان الهجوم الإيراني على الكويت عقب ضربة الطائرة المسيّرة",
-  "q": true,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Qatar news agency",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdmgxcVJnSmwySzZQUm84bVFSZ0EzN2tsekxPb0tOMVgwMW9EZHNFMFl5QmlfS2NwaHN5TVRuVDVScVc2NVRkX1FhNlRoVS1oaEZhVmF1QUN3N3F0MFI0cXJSVDBVV2J2c0h6TmRlV1RTMHFKSTFYYm5JMzJZNjF5eUFrZm5Ob1c4MC1qam93?oc=5"
-   ],
-   [
-    "Qatar news agency",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxORXdEVEdENGNTWVBhNlJJcE1hd0Z1TEx5bnRNWXF2dloyTDVKTVlzRlpGQTllNWxnc0drdVRwazE1OWkycU1VZFlMNTVpbXJRRjNuRnpRSWJ2c21YVkJhZU4xRDdKYWxxV1F1bE53TnNQajhjd2thXzg0VGZVcFhpbmhEcVB2VmI2RlR1U2Y3VDdTY0dSSW5QTl9OMFNEM3FLYy1UQ2JNc3pXblMzRDg2WlFB?oc=5"
-   ],
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/several-countries-slam-suspected-iranian-attack-kuwait"
-   ]
-  ],
-  "first_seen": "20261127-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-26",
-  "ko": "후티 역량 겨냥 연합군 군사작전 발표 — 카타르통신 보도",
-  "en": "Coalition announces military operation against Houthi capabilities, Qatar News Agency reports",
-  "ar": "التحالف يعلن عملية عسكرية ضد قدرات الحوثيين وفق وكالة الأنباء القطرية",
-  "q": false,
-  "verified": true,
-  "confidence": "med",
-  "links": [
-   [
-    "Qatar news agency",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxONVlfQVZHQVlfVGltZ2FwckZrM3REY0RzYmxJOGtLZ256UzVqZl9INnVKUlJCLVh4UHhiZFRDQzI5NEhBenk1aTZLQTBhbllVUU9XNmJnWHlrUl9ndHV2bVJBLXdUY3psUVJoRlBEOXVsU0w0Y1c4Qy1uYkNCOE90S1VPU0lTZDlnZGFFS3V2dGJZa3VmbW9OU2lka2J2QmViTTdxQlYzb2RJUmxTcno5dm9KWEM?oc=5"
-   ]
-  ],
-  "first_seen": "20261127-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-26",
-  "ko": "쿠웨이트 드론 공격으로 이탈리아인 사망 — 이란, 배후설 전면 부인",
-  "en": "Drone attack in Kuwait kills Italian nationals — Iran denies responsibility",
-  "ar": "هجوم بطائرة مسيرة في الكويت يقتل مواطنين إيطاليين — إيران تنفي المسؤولية",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility?traffic_source=rss"
-   ],
-   [
-    "Mehr News",
-    "https://en.mehrnews.com/news/249724/Iran-FM-rejects-role-in-suspicious-drone-attack-in-Kuwait"
-   ]
-  ],
-  "first_seen": "20261127-1530",
   "status": "pending"
  }
 ]
