@@ -1,5 +1,55 @@
 [
  {
+  "d": "2026-12-09",
+  "ko": "예멘 후티 반군, 리야드 킹덤타워 미사일 공격 — 13명 부상, 사우디 일주일새 3번째 랜드마크 피격",
+  "en": "Houthi missile strike hits Riyadh's Kingdom Tower — 13 injured, third attack on a Saudi landmark skyscraper in a week",
+  "ar": "هجوم صاروخي حوثي يضرب برج المملكة في الرياض — إصابة 13 شخصاً، ثالث هجوم على معلم سعودي بارز خلال أسبوع",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss"
+   ],
+   [
+    "The National",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb3hOb3JwWkppOVFyZS1helVTOXlQTXQ3ZVpjRGJkMXFGRHNPRUpnRkY2NW9fSk5pTDJ1LVJjWmtucmhrS1lQSFNXTUNrSVpRSGp3R1hjaGRNc2luX2RwT1pTRHNvYUVHV2Zoa0p2dDdyV2h4RjFQTG5rUmNwdUItX1pJdzRFenJaTW52ZzBHR2FyTmhLd2xTbG1TQjl1R2xZRHNpbE5NQl94dUExUW16N3h5Q2hMQ09MV2ZJ?oc=5"
+   ]
+  ],
+  "first_seen": "20261209-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-09",
+  "ko": "후티 공격으로 사우디 카미스무쉐이트 알아흘리야 가스시설 운영 중단 — 사우디 에너지부 확인, UAE는 공격 규탄",
+  "en": "Saudi Arabia suspends operations at Khamis Mushait's Al Ahliya gas facility after Houthi attack — confirmed by Saudi Energy Ministry, UAE condemns strike",
+  "ar": "السعودية تعلق عمليات منشأة الأهلية للغاز في خميس مشيط بعد هجوم حوثي — وزارة الطاقة السعودية تؤكد الحادثة والإمارات تدين الهجوم",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Qatar news agency",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORklhal9fd3FleFZsNzRXdV80TXNCeFpsbEdkR2ViR0xBeVpRVmQxX0loR1lSR2JIZVItRXlqa3dUejRGcXlCM3NoLS1SdzBJQTRhWWFHRDBrS01wOVpsOEw4TlhaR1RORG1DNXltcFFuQ296ZV80b003Mk1UVy12RHV2UldqR1o1QkJkc240d2pCc3M1bU1MenZxYmM5OGtTamNSZ3BKUVZqOVU0RERuNE9aa0VsbFhDUVN1cmR6bzd2dU10TjhsSHFRcUlMRHd2cTNYaQ?oc=5"
+   ],
+   [
+    "Qatar Tribune",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSXNPbHRMbjc1Unh1OE13WXNRUFNnUUdidXpOOGRUckpkS1hfOExweFdadDBLZ3VBbDBFS19DMTRPclBTN3cxYVVMV1NGUnhxRDBnbm1LRkRxTUdiLTVFX1BaWG1CdWpMMkVSUS03Z2VPRFRrU013NV9PMVJ1TU4zOENlWS1LaU56cmdxRHVkdVlOYWVpTzNVQjNjU3JjOW5Ec3pBM0VYal9pbldJUGpyYTl2SnlhUQ?oc=5"
+   ],
+   [
+    "The National",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXZ1bVlXblF6bWo1cmpCWk8tV25fVWR4Yk81cDR3dlNJdWNsRG9ibHdkWU9hcHhWRUJEbXhUdTh2TzV2NzZHU2hnYUptanZTanBhdmh1U2t5b0gxcmpPYVR6WUNRNVQ0eTl4SmhHSFdmbnhtZGd2YkJpZklMeUkyZXdWSXZYLUs5M0dNNS05MFVURU0?oc=5"
+   ]
+  ],
+  "first_seen": "20261209-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-08",
   "ko": "이란, 카타르 LNG운반선 '움 슬랄' 호르무즈해협서 피격·화재 — 나킬라트 소유 LNG선, 미상 물체 피격 후 화재 발생, 카타르는 '위험한 확전'이라며 이란을 강력 규탄함",
   "en": "Iran attacks Qatari LNG carrier 'Umm Slal' in Strait of Hormuz — Nakilat-owned LNG tanker struck by unidentified object and caught fire; Qatar condemns Iran as 'dangerous escalation'",
@@ -131,6 +181,73 @@
    ]
   ],
   "first_seen": "20261208-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-08",
+  "ko": "카타르 나킬라트 소속 LNG운반선 '움 슬랄', 아라비아만서 피격 — 카타르는 이란 소행이라 주장, LNG 수출로 재차 차질 우려",
+  "en": "Nakilat LNG carrier 'Umm Slal' hit in the Arabian Gulf — Qatar alleges Iran responsible, raising fresh fears of disruption to LNG exports",
+  "ar": "ناقلة الغاز المسال التابعة لناقلات 'أم صلال' تتعرض لضربة في الخليج العربي — قطر تتهم إيران بالمسؤولية وسط مخاوف من تعطل جديد لصادرات الغاز",
+  "q": true,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Qatar Tribune",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFlnX0VRV1FxQ25za21nZnBtZzFzeFpOUkVIQnFObHJkRWdBSW1raFFlRkNORjNvaEZuNkZlb3ZWaFpHRkZfX2JzN0p5NUlaRVNrd0tIRWItSnRJZktubkF3b2o1R2Z4Zk1XMWUzYWxRNFVPLXFvcmhESGlKenhsMXRXYTh6NUhtOEhHdmhxbEU3RkFxVFY4cUJNNG9DSE16VVN1UQ?oc=5"
+   ],
+   [
+    "Al Jazeera",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTW5zVTlSVmlRaFNscGwyczlOX3VZdzc2YnNEallJZV84aEs1UWQtQmF1SV9LQlF1SGx0bUt6UHhhbFByendQQ2tJQnpPZ3BqejRvUnRBUzRCRW9CMFNtQ1I5RlliSDJyZXJHOVlzLW1STlhNQ1JTMndNcWlnMmZPVGNZaS1rRVk2OTAyUzExOHplQ0xBano5dHlqQzd4X1hiRFhtcF9rdmQ4cnp0ejF2SHZn0gG3AUFVX3lxTE1MeDN4X1lhYXo3SUFDZ2FuQlpKalNBdm5MN3NOTDFsZGw4MWlITy1mcWZYcVRCRFRxM1VKTWpRZTBTLXBVZnB2eS1EdVZsQmxtUEVsMm1mdlpLdzE5eFBrSW9UQlh4aS1QdXRUa29DdGwtQ1R3ck9paU03WWViSDg1U1Z6WE5lU2FmdW5qSGFtTnhKYzVxNkhNU01WT0cwUHRMMjRNLXR4Tk1TdGZKNHY4ZlpqREw5cw?oc=5"
+   ],
+   [
+    "이데일리",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ3Z5Ry1aOEkwRlFtNl92bUh5SlFhdWptdjhTWFdyVm5pU2x6ZVQtVFRXSHBobFptelpLU250XzFleGdpVnZrM1ZtQVdLTnN0MUd0Z2g2V2dxUVRnOHBDWVBkQmNqczNUOThWTFpDbWlQNmR4dGdGemIyN0dfdnBOSw?oc=5"
+   ]
+  ],
+  "first_seen": "20261209-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-08",
+  "ko": "호르무즈해협 동쪽 금지구역서 유조선이 기뢰 접촉 후 화재 발생 — 이란 해군 확인",
+  "en": "Oil tanker catches fire after hitting a naval mine in a prohibited zone east of the Strait of Hormuz — confirmed by Iran's Navy",
+  "ar": "ناقلة نفط تشتعل بعد اصطدامها بلغم بحري في منطقة محظورة شرق مضيق هرمز — تؤكد البحرية الإيرانية الحادثة",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Mehr News",
+    "https://en.mehrnews.com/news/249996/Oil-tanker-burns-after-mine-strike-in-Strait-of-Hormuz"
+   ]
+  ],
+  "first_seen": "20261209-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-08",
+  "ko": "미 상원, 트럼프 행정부의 '사우디 원자력협정' 저지 공동결의안 부결(49대50) — 핵확산 우려 속 협정 발효 전망",
+  "en": "US Senate rejects joint resolution to block Trump's Saudi nuclear deal (49-50) — deal set to take effect amid proliferation fears",
+  "ar": "مجلس الشيوخ الأمريكي يرفض قراراً مشتركاً لوقف الاتفاق النووي بين ترامب والسعودية (49-50) — من المتوقع دخول الاتفاق حيز التنفيذ وسط مخاوف من الانتشار النووي",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss"
+   ],
+   [
+    "AP News",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm96YnZqbVR2dTA2STZGYUJhZGxXMk4zU0FOeTExcHBsZ1hWUk9NUlZFNXFnbWlYOGsyQnhJdjVGSmFqaU5MRnJWcjRyNThTSlhFTTFOdjJGUVMtZjV6ajNNYjh5RDJvYnlZT1NhdWJXQlAxZ1JnNUtFb3J0RXVUZlRqVVNNdDJRVWlENWZVOG40SEI1NmZXd0tTQkc?oc=5"
+   ],
+   [
+    "Reuters",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5"
+   ]
+  ],
+  "first_seen": "20261209-0700",
   "status": "pending"
  },
  {
@@ -1700,119 +1817,6 @@
    ]
   ],
   "first_seen": "20261128-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-11-28",
-  "ko": "이란군, 호르무즈 해협 상공서 미군 정찰드론 격추 — 이란 방공군이 페르시아만 상공 미군 무인기 격추 발표",
-  "en": "Iranian military shoots down US reconnaissance drone over Strait of Hormuz — Iran's Army Air Defense Force announces downing of US drone over Persian Gulf",
-  "ar": "الجيش الإيراني يسقط طائرة استطلاع أمريكية مسيرة فوق مضيق هرمز — قوات الدفاع الجوي للجيش الإيراني تعلن إسقاط طائرة أمريكية مسيرة فوق الخليج الفارسي",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Mehr News",
-    "https://en.mehrnews.com/news/249753/Iranian-Army-air-defense-shoots-down-US-drone-over-Hormuz"
-   ]
-  ],
-  "first_seen": "20261129-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-28",
-  "ko": "WP, 이란이 미군 공격시 머스크 스타링크 위성통신 활용 보도 — 미 국방부·스페이스X 안보 논란 확산",
-  "en": "WP reports Iran used Musk's Starlink satellite system in attacks on US forces — raises security concerns for Pentagon and SpaceX",
-  "ar": "واشنطن بوست تكشف استخدام إيران لنظام ستارلينك التابع لماسك في هجمات على القوات الأمريكية — يثير مخاوف أمنية لدى البنتاغون وسبيس إكس",
-  "q": false,
-  "verified": true,
-  "confidence": "med",
-  "links": [
-   [
-    "https://aapnews.aap.com.au/",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSFNXTmgySjFDc3R1TWswamZxd3pSS3JVWTUwMDE2dFdKZjJYUEVPODBPSXRLTzRaeUstRUJramw4QTFfTl9VOGZBTlA3a3B6RWJqMEpOT29PeUVOWjVYOThBUGFtZGptNkpmVDVmWlNQT1otNHhDcDZXalFzN18yakZicmZoa0hSR1hv?oc=5"
-   ],
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/iran-used-musks-starlink-system-attacks-us-forces-report-says"
-   ],
-   [
-    "The Times of Israel",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zN1lZcllfQm9KRkh2bkptZkxYYVptdDQ1QWMzQUloNF8xV0hDN3dITjVCSi1xdXFJY1lTTXlDZy1BQmJXaXoxbFh0NEI2bWxLMmVBS0ZFMXhUNnJiN1VROTZic3FJUjjSAWxBVV95cUxOWFhOMFlVbndnWUFVTDlwNHQ2Qkl0dkZFRUxlaWh0cFJ6UG1BVnVuekplcWlxUFNKOUZoRW1jZnVWVGlmVm1ValJoT2ZVeUZZcGNhb191LXNOMi1LVXhlZUNCSDhsRjNuQkJKck4?oc=5"
-   ]
-  ],
-  "first_seen": "20261129-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-28",
-  "ko": "이스라엘군 가자 공습으로 국경없는의사회(MSF) 직원 2명 사망 — 가자시티 진료소 '직격' 피격",
-  "en": "Israeli strike kills two Doctors Without Borders staff in Gaza — 'direct hit' on MSF clinic in Gaza City",
-  "ar": "ضربة إسرائيلية تقتل موظفين اثنين من أطباء بلا حدود في غزة — 'إصابة مباشرة' لعيادة المنظمة في مدينة غزة",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "The Washington Post",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTDZoTFA0TEZyRUhzODNLZ3lIeUdSMXRCMXhJRjNRb2pVVER1dENTVDJ1bnlIdjRWa05VV2R2bFFtU0NmNzdhY0wtTEdwbDk0OVdUMkEwaldmWkJsLWd2VjlrelExTjYwMFlGMUZRMTRRLUJWeHVlZ2lveDVrZkQydEo5TXFQa1pmYjZXdkVKajhzNHNnOXlIU3ZRMnU0MmRRNjlUeW55ejJwRHVyNzN0TlRMUm5aVWJmRy1n?oc=5"
-   ],
-   [
-    "Tehran Times",
-    "https://www.tehrantimes.com/news/532619/Israel-kills-two-Doctors-Without-Borders-staff-in-Gaza-in-direct"
-   ]
-  ],
-  "first_seen": "20261129-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-11-27",
-  "ko": "이란 IRGC, 호르무즈해협 인근서 유조선 기뢰 피격·폭발 발표",
-  "en": "Iran's IRGC says tanker hits mine and explodes near Strait of Hormuz",
-  "ar": "الحرس الثوري الإيراني يعلن اصطدام ناقلة بلغم وانفجارها قرب مضيق هرمز",
-  "q": false,
-  "verified": false,
-  "confidence": "med",
-  "links": [
-   [
-    "The Times of Israel",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaFd5LVdBaW01Sjk2R1lDSEZpZVJHTGhWQ2V0NjJFSUNLMDU3Q0ZpbXJ4YjU2NkMyRktsYUlXZzFJVFhWNTUzRWhxNklKd3QzUTZqMEs1VTVNcE5seEl6YkJYMFNQc1FhcVk5Y3BvOGItUDlDU252N1h1OTY1U2FJc3A1SFdqQ0hBU0IzTWpIaXE3TV9Mcm1OTlRQNVNZYjg1LVE?oc=5"
-   ],
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUVPUTlEQ05fLVA1MTNqa2tOejlucTkwaWZjZGxjWm9taWNneG12aFhKLXJqeEQ4QkdSWTYwcTBSX1VhcmlYclBkZXVOZnI3UFh1QThLeHJMbTBfU01Ia2FnTnRJb1NBcjg2c0pPeXRpNG1vejBUd2JoTGU2U2xTakp3UV9weHEzQy00RFZKS0M2bmUtMlpTWWUyWjF5NG1jZFloeUVnMEJrNWk1TVg4OXgydTYxLUFRZjBF?oc=5"
-   ],
-   [
-    "Reuters",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE84bXBLUG5nRzNfZjdueldwZ2FvX3JFWEgyMG1rNVpwM0gwRGdPV2VfWlZMMGJET09mNS00M2lIZVloTkMtdjZldGNRam9vNDlwdW1kc0tlTF94TmxTeFJPSzFjR0U2THMxbmdSYnJqdHZsa3NrYlBSeHBlWQ?oc=5"
-   ]
-  ],
-  "first_seen": "20261127-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-11-27",
-  "ko": "국제유가, 중동 에너지시설·해상 공격 여파로 3주 만에 하락세 마침표",
-  "en": "Oil prices end three-week decline amid Middle East energy and shipping attacks",
-  "ar": "أسعار النفط تنهي تراجعها المستمر منذ ثلاثة أسابيع وسط هجمات على منشآت الطاقة والشحن في الشرق الأوسط",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "WSJ",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNElnc21mUVJWTGEwdHJtLW92M2loQ2dEUW1majlOZzhqMThGeTdYUHJiS2xfSEFIY3JQbnhZdUJjV3VtVG9HYUdYY2JaU2M0bmhIU25aQkNPa2tmSlR1N0VGUlNQekJlMEtHS1hYQWZZYmh4WXFRYndQTzNNdlFkMm1oU3NiS3VhaWw0NVFObVktazlrR0dLamM4Uy1wNkkydmFSS1hOa0pIMmdjUHR4dzc0VkZ6SjRqa3RPXw?oc=5"
-   ],
-   [
-    "서울신문",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wNmR4a29Ld0FpYTNNZmtUdjZpX09NYnJubDdiUWdTek9KWnV4NTVMS3lXNlN3Yk42T1ltY20zcmkyU2pkSzNteUZGWkNEVFFDaWpvNUZhRndGazRKMjR6S2l0ZUQ0LXdiS2R2R0dqWQ?oc=5"
-   ],
-   [
-    "서울경제",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBTXA5TXU3b1k5MDQxWEcxUlZfTUtzRVh0Q25nWE0zNmJPZV9HYXVSUDBrSWlHYy14OWtwUTFlSmFiYk84WW9mWWttUkVTR0poaWfSAVNBVV95cUxOOU5JWVdCZXVaYWxKdXdoOFJ5OTk4SjFuWmVEalN1dkZ2VlpMa0J3Tm81b2N6UVc1djFIZVBnUXRiMi0xNGF6V1BKWXZYTTBsMEtmTQ?oc=5"
-   ]
-  ],
-  "first_seen": "20261127-1530",
   "status": "pending"
  }
 ]
