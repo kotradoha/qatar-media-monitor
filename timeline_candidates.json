@@ -1,5 +1,55 @@
 [
  {
+  "d": "2026-12-10",
+  "ko": "이스라엘 크네세트, 네타냐후 실각시키고 아이젠코트 신정부 신임투표 가결 — 네타냐후 축출, 전 참모총장 가디 아이젠코트가 8인 안보내각과 함께 총리 취임 예정",
+  "en": "Israeli Knesset votes to oust Netanyahu and install Gadi Eisenkot-led government — former IDF chief of staff takes over with 8-member security cabinet",
+  "ar": "الكنيست الإسرائيلي يصوت لإقالة نتنياهو وتنصيب حكومة بقيادة غادي آيزنكوت — رئيس الأركان السابق يتولى الحكم مع حكومة أمنية من 8 أعضاء",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUE0yLVhhY0JIU2RJalRGdXhDQ1dUZ25hdDM4LUxQcUJZaHBtaG9JTkpjQ2JMUzhvU0IxNjJVTFVYeEkzcS1WYzRlMnJJNDJzRktsWGFsRWNNRXFQcS1WSWJob21wTmhwSlVRZGhrTDFzbldWRms5NV9iSzdyRnhRVHBaZk5ORG5lU0poVHR4VlREaTjSAZgBQVVfeXFMTWN5NXg4cGNMQmJOZktaSU5pekZmdGg1YW1rcURhNkt0bF9raDVEUVJSRDVJUWRfS3Y4QUc0eHllTGwwT0NhZWp6dTZoZG1DUWNDTWUzWjB2V3F6bkduM1ViN0dXZzFmVkpoMHdNQ3Mzcm1waXVwbXRoZHBJYkYwOE5UbXowc29MMWdpdjN0a3Vvb1V1NVY2QnM?oc=5"
+   ],
+   [
+    "NPR",
+    "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
+   ],
+   [
+    "Anadolu Ajansı",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXo2aWNDem05Zi0wc1hKWE5RdnVrVTNnd3k3M0E5Z243R1RWeWhDcDBWY3RnQ09kcUY3UDZLdndrQkJBc2ZPRERpR2ZGRkxGd2VVSzJsNDUxWThZd09OQWNxQVR2dWwzeUVJNFhIVE9BUWM0eTdTUnkwc2p5QWhlYnpLNndDaTNyUGcxNEg3cWZOSUQzR2ExS2RtRE5yMDdQNEM1WWtZZk54Y29VV013RWhBNWdMTmo2TVdfSQ?oc=5"
+   ]
+  ],
+  "first_seen": "20261210-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-10",
+  "ko": "미 중부사령관, 개전 13일 전 백악관에 이란전 후폭풍 경고했다는 문건 공개 — '명확한 목표·전후계획 없으면 더 나쁜 이란 정권 등장' 우려 제기",
+  "en": "Report reveals US CENTCOM commander warned White House of risks 13 days before Iran war began — cautioned that lack of clear goals/post-war plan could produce 'worse Iran'",
+  "ar": "تقرير يكشف أن قائد القيادة المركزية الأمريكية حذر البيت الأبيض من مخاطر قبل 13 يوماً من بدء حرب إيران — حذر من ظهور 'إيران أسوأ' دون أهداف وخطة لما بعد الحرب",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Anadolu Ajansı",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcUFZVWZ0bTZHaUdNUjlTUWdwWWVtUFFEMWlvaDhKNkR2cG1mSndKQzRfam9udUI3OElSb04tMl9Ybm5naFpiT1BYQVcxYzRaM2pMeFNibElGQVhZY1RyY21fSFd5b1Bqc1BUWHhaZlI5YmlHdHBxRWJhd09xWGdOY2xodC0ySTR5NWtRaUNiR3RJc0x1eVM3WVhKLWUtRUJIMW5Sc0JxbE9Bemlvb2d6OXZsMDR6M1ZsMzIyMkRUMjcxMUE?oc=5"
+   ],
+   [
+    "JTBC",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fODdXOVhrREM0NUxSQkVVem0zWU15V1pON045XzVrdDZCM2haWlNld3RsbzBzMzRzNzdiNlk4OER4X0JVQTVBMHVRbVV2UTZrdVE?oc=5"
+   ],
+   [
+    "뉴시스",
+    "https://www.newsis.com/view/NISX20261210_0003903612"
+   ]
+  ],
+  "first_seen": "20261210-1530",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-09",
   "ko": "예멘 후티 반군, 리야드 킹덤타워 미사일 공격 — 13명 부상, 사우디 일주일새 3번째 랜드마크 피격",
   "en": "Houthi missile strike hits Riyadh's Kingdom Tower — 13 injured, third attack on a Saudi landmark skyscraper in a week",
@@ -1748,56 +1798,6 @@
    [
     "Tasnim",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeHBYUW9zcUc2ejAyWUZOdm40YUxOaXJwUGhOeTdmSS1xTWRBVlUydURVaVhvYnliNV9HdXJMXzBTRjJOV3d0VUdXelItLXN2MTl1SEZZb25DdTdzLVFvbEZJTW9tZXBiSF9NT1JsZjhPbUV5d1VjT2VXMTFjT29NcEJ6dGh1LVIyUjA5Uk9HdEpmdmJXQjZHdl9lczNkZzF2aWdOdTJYU1PSAa4BQVVfeXFMTzlRNFgzanBWZGE1ajFJTDVXczdndVp3RHdvYlkyRUlxcm5WZkJfYVBhRXp1YnY1WnNneWRwcmxEUnZOMmVIOHczd2U3ajhhSGJsWmttZFVWOURmX3hFUl8xekFyRERySnFPWU1FWjNla2IyOFkyZWZpWTlBNFVCSUJnUVE0NVdsLWRsVlpzamxoOXNCdHZXN2hNRmRROW5NM0pBZlRGOFF5cXlwQXNn?oc=5"
-   ]
-  ],
-  "first_seen": "20261129-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-11-29",
-  "ko": "파키스탄, 후티 공세에 사우디로 병력 파견 발표 — 홍해 항구 겨냥 공방 격화 속 방위협력 틀 안에서 배치",
-  "en": "Pakistan announces troop deployment to Saudi Arabia amid Houthi offensive — deployment under existing defense cooperation framework as Red Sea port strikes escalate",
-  "ar": "باكستان تعلن إرسال قوات إلى السعودية وسط هجمات الحوثيين — النشر يتم ضمن إطار التعاون الدفاعي القائم مع تصاعد الضربات على موانئ البحر الأحمر",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Qatar news agency",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOejZuQ0hIMDdEcXo0anRwODg0MUlfZ1FaWWJnQUJ4ZkxhNkhEVU0ydl8zQ21WX1p5a3hiam9aZ3NmeTljaFpzbUFnU2dOUkM1VFUtXzdtUzNKVWVDVnA0WDhEZUhOSHlEdFY4NVdkVGNRS19WQURkM0NibUdoaFRDWWRHcFFJdmFQOHh3STFB?oc=5"
-   ],
-   [
-    "Gulf Times",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSnpsbF82TEpmRV9kaDNzQnNsa1FRSnZuSnF3WUlYSjZTOUVfbkJtVUtqVUd1SGNadFR4LWljZUVOZlVLeWo4djMxT2txNE5IYk9weUNGbXQyeHJYUHAxdnBadldtMFBTVnFDWGF5Rm5CdGdZa2RtaWo4dFRPRFNFMVpnVlREbXEzWmdhUE52Qm15Z1pLUE5xZ0VnWmt2aldadHY0ZzluUDdIZmR0SnNXRE5kbTLSAboBQVVfeXFMUGF3Tkp4dGVwZ0owYmR0TVIyQkI5ZUs1U3F0bHZDYmdiVVlMSFVfZHZxZFhmQWVXVUVyNnA5OEpHN1QxNGZsMW91THI5bXRmTGFaN2xOM253ekhVazJHbFhXODV6Wl94WkhnQTUta1g4SkJsUnJCZTZYUWxUNDVyR1FzUWFLZHp2VG5oVmlpeUFSMVh3TXpiSXJOZU9sZlhIM0VaYS0tNHN4OS1xLW1aWUJadDBsVlBZSUx3?oc=5"
-   ],
-   [
-    "Qatar news agency",
-    "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPWklKaFo5RmtDendCMUdidTVGZktYUm5lSGd0QV9rOFZQeFRPRTNMSlVpcEgtcUUwQlgzR2lUdDkyRHhpSFJwZ2xwY1hjQkpnRGZMMExXMGNudFA0MVBSd2MtbTBQRWdrOXZ4c0ZLVFM4WEhpT1MxVmlrTzVkX056elNwWTl3VjU5RmFpRDlLVlIybE1VTk04a0x4M281LW1oOV9mUzdkeEdQV2xrVVJJRVFUc0w3TURwNlJ2VU5sX3hZZ012b09WaklFczFvWlRWbVBlQmtwblVxdnhNeXhvQkVSQnVlV0VQeTlXbHEyWll6NndfZTNIS3hfRXpnYzZ2bXV6aER6LVE2MU93cU51RVdoVVktZkpQdFFOREQzZGxPT2lSUGFvTFBreE5kS2pUM3dSeVhEcHVqQjFva0FPUDNhZHU3NWhwY0hXZ1BEbEdiSkNTVmpxbnBZd1QwV3c?oc=5"
-   ]
-  ],
-  "first_seen": "20261129-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-11-29",
-  "ko": "후티, 사우디 아덴 공격 예고하며 '제다 보복' 위협 — 사우디 주도 연합군은 아덴을 '레드라인'으로 규정하고 군사 대응 돌입",
-  "en": "Houthis threaten retaliation on Jeddah and Saudi ports — Saudi-led coalition calls Aden a 'red line' and launches military response",
-  "ar": "الحوثيون يهددون بالرد على جدة والموانئ السعودية — التحالف بقيادة السعودية يعتبر عدن 'خطاً أحمر' ويطلق رداً عسكرياً",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
-   ],
-   [
-    "Al Arabiya English",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalBNWEVOdFNVT0dUYlNoNVFkWHNCYmpTdG5LXzl5ai1maENiQlI0SHBxRU42RlZxeW1JMkdtUmNOOTJxMThpdHJwYl93U0o5b2s5OGprZ1A2cnhndXk0T2ZKUy1XWGdpSEZtaVdTdWRRNFM0a3dadFZwTllHOTVZcURicnBLYlpUb3V3T1BpRmNrLVRfTlE0TThjcnZ1Q1I2NVNKcFM4VERKdThRZGdTVmFGaVnSAbQBQVVfeXFMTmpQTVhFTnRTVU9HVGJTaDVRZFhzQmJqU3RuS185eWotZmhDYkJSNEhwcUVONkZWcXltSTJHbVJjTjkycTE4aXRycGJfd1NKOW9rOThqa2dQNnJ4Z3V5NE9mSlMtV1hnaUhGbWlXU3VkUTRTNGt3WnRWcE5ZRzk1WXFEYnJwS2JaVG91d09QaUZjay1UX05RNE04Y3J2dUNSNjVTSnBTOFRESnU4UWRnU1ZhRmlZ?oc=5"
-   ],
-   [
-    "Reuters",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5"
    ]
   ],
   "first_seen": "20261129-1530",
