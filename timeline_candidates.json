@@ -1,5 +1,60 @@
 [
  {
+  "d": "2026-12-13",
+  "ko": "네타냐후 전 총리 퇴진·아이젠코트 신정부 출범 영향으로 국제유가 4개월만 최저 수준 급락—브렌트유 선물 전 거래일 대비 6.0% 하락, 중동 긴장완화 기대감 확산",
+  "en": "Oil prices hit 4-month low after Netanyahu's ouster and Eisenkot's new government take office — Brent futures fall 6.0% from previous close amid hopes of easing Middle East tensions",
+  "ar": "أسعار النفط تهبط إلى أدنى مستوى في 4 أشهر بعد رحيل نتنياهو وتولي حكومة أيزنكوت — عقود خام برنت الآجلة تنخفض 6.0% مقارنة بالجلسة السابقة وسط آمال بتخفيف التوترات في الشرق الأوسط",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "동아일보",
+    "https://www.donga.com/news/Economy/article/all/20261213/135189994/1"
+   ],
+   [
+    "데일리연합",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ubHM5V0NNVF9VWHJDOEhjQ2tWSXo0b2ZQdHlrQ1FVX1dBbkNqbklpOEctUktmSDZFZERac3BVTmJjOXZjaXFwaUN3N3lzM3p1S0dkMnhHVXVkWm8?oc=5"
+   ]
+  ],
+  "first_seen": "20261213-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-13",
+  "ko": "이란, 이스라엘 항만 기항 선박에 대해 호르무즈 해협 통항 봉쇄 조치 발표",
+  "en": "Iran announces blockade of Strait of Hormuz transit for vessels that called at Israeli ports",
+  "ar": "إيران تعلن حظر عبور مضيق هرمز للسفن التي ترسو في الموانئ الإسرائيلية",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "해양한국",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9leDdGN2x0SEFMV0w5LXdZQVVjbnRfY0tWdWNGY1pHVDJkTkY4ZkR6M3gxa2IwTzhkaTg0Mi0tYU0zNjBJQXA3eFpoYll0ZE9QTUp6NXpReTNDTWR5MjVLXzNkQkgzbldETjR3ZWxxaXBTVGhMQ3BvY01R?oc=5"
+   ]
+  ],
+  "first_seen": "20261213-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-13",
+  "ko": "트럼프 행정부, 사우디아라비아와의 원자력 협정 발효를 '이스라엘과의 수교 선행' 조건으로 보류 발표",
+  "en": "Trump administration delays implementation of US-Saudi nuclear agreement, conditioning it on Saudi normalization with Israel first",
+  "ar": "إدارة ترامب تؤجل تفعيل الاتفاق النووي مع السعودية مشترطة التطبيع مع إسرائيل أولاً",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "한겨레",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRWhQbjJ2a01hUUFiMzBUMWNIa1lnWE1acEZ6eGJDYTFtaVJQb2kyWnphVEJhUHRMWWFpSUQ3VHdiSGVyaHF0VDF0aThlQUc1NkgySEJCeFY3RlI4Q2pFRERkM29NVXV6SWZVTWp2bGE2YTlqTVh5U1Y1eWVwbVZycnV3?oc=5"
+   ]
+  ],
+  "first_seen": "20261213-1530",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-12",
   "ko": "후티 반군, 사우디 석유 파이프라인·리야드 금융지구·제다항 등 5곳 동시 타격 주장 — 예멘 감옥 폭격에 대한 보복 명분",
   "en": "Houthis claim five simultaneous strikes on Saudi oil pipeline, Riyadh financial district, Jeddah port — cited as retaliation for Yemen prison bombing",
@@ -1723,69 +1778,6 @@
    [
     "Al-Monitor",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0xPM1BwQXFjWlprVlg2VW5xUXJXM2p1MTdGRWY3UlVwemNuSmhIS1hiQUxmYS1NbC1UNW9Nd2twaHlGUXdXVE1RNXRRellQY1hGbVJIakVzc1pvazBRYkFzMUs5SHphd1BRQ1UzZzU3WGFwMWt1SGxYa0NMTlFMVjZOcGVmMnB4ZHJYUkRXUUFveHF4S3AwQ2RrNEJDbkIycExXNENqeFdpUQ?oc=5"
-   ]
-  ],
-  "first_seen": "20261203-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-02",
-  "ko": "미국, 이란 자금세탁 조력 의혹 파키스탄 은행 UAE지점 제재 추진 — '경제적 왕따 작전' 일환",
-  "en": "US moves to sanction Pakistani bank's UAE branch over alleged Iran money-laundering assistance",
-  "ar": "الولايات المتحدة تتحرك لفرض عقوبات على فرع بنك باكستاني في الإمارات بزعم مساعدته في غسيل أموال إيرانية",
-  "q": false,
-  "verified": true,
-  "confidence": "med",
-  "links": [
-   [
-    "뉴스1",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TUnNuNzFidDB4RWNGX2VhYmE5TzVOUnBrd0FMQ2FSYXdyWC1CMEkwYmdCbTFGM185dl93OFotTC1oZ2VvdVhhQllZczU4SjNmNEVEX2lWV0k?oc=5"
-   ],
-   [
-    "Chosunbiz",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPQkdXdnpMb0J4T251NGdveFVpV2EyMDZTTWtQbU5TVV9hQzhiajBlWHdJSjlXNmdtd2RjMUVtS3M5anJVWF91ODhMVmd1aTJkckE4OEVTOUw1RTRBZ2RNRE1MR01SUXdrRkh1WDhMVjdsZFJ0cGtWeWQ5X0VPdEE5ZDhnNmpRWW1OVS1WX3B3c1hUOXdyMWdmbkVQbDRBQdIBsgFBVV95cUxPaTBGRm1aZzhSaEl6ajRNWUJZLTc5djdyUFdZV3ZFdndXTUtPMlBFR0xmT0hvOU1FaEg3RnBkN3NPVkNqM1FnMHhyNGxIUDVzU0RsdmxDRkxUYVljNldwOWtWTUVzNjlieVNnaElSN3l6cGJYMHlEYTZjaGo5czF1aUhxUloyZXJBZFBSMGtQQnc2eFlCMnhJbXpHNmVMSzlXY2hoa1NQRmxvU0FLWGdfY3FB?oc=5"
-   ],
-   [
-    "서울신문",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbUpWdnNzTDlfWjhJMEJJS19zeU1mSUc3RWp5OXF5Q212eGhnNjRxOWJERkoyNlZDbjJyRmhRRDVOMjhfdy1EM3NWY01mWG1tVS00WTdFY1dLVndZczFYTU4zRjNQRXRRWGVMVjBFOVU4UWM2dmVEU0RWdjk1QUJRMFR4Z0F6Zw?oc=5"
-   ]
-  ],
-  "first_seen": "20261203-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-02",
-  "ko": "뉴욕타임스, 미군이 이란 공격으로 공개된 것보다 더 큰 손실 입었다고 보도 — 상업 선박 15척 피해 등",
-  "en": "NYT reports US suffered greater losses from Iran attacks than publicly disclosed — including damage to 15 commercial ships",
-  "ar": "نيويورك تايمز تفيد بأن الولايات المتحدة تكبدت خسائر أكبر من الهجمات الإيرانية مما أُعلن رسميًا — بما في ذلك أضرار لـ15 سفينة تجارية",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/report-us-suffered-more-losses-iran-disclosed"
-   ]
-  ],
-  "first_seen": "20261203-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-02",
-  "ko": "카타르·사우디아라비아, 리야드에서 국방협력협정 서명",
-  "en": "Qatar and Saudi Arabia sign defence cooperation agreement in Riyadh",
-  "ar": "قطر والسعودية توقعان اتفاقية للتعاون في المجال الدفاعي في الرياض",
-  "q": true,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Doha News",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBod0ZSemtnZjJPMldjck84SnAzUy1jVW9XdEcySUxwdzRqQXd5enVGUmdyT2lXemwzYlNUOTB1ZXpFOEZTUUJORnZGazhUTGt1YlpLTUZoS1M3bC1VZlNqT20xVnhHak1abk0zaHpMZF9DNHpHWnVNYk5fQ3RmUQ?oc=5"
-   ],
-   [
-    "CNN Arabic",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSktGOHN5X3FGaWMwbUJlS2c5OUw0OWFBalZ5ckRvam52TjRpQjlLM2dETkpzSmNsRWVIOTFiaW53RUo0dlJkYzJJVFdjSk9UZkhfejlCaGxuLXdmOG02c2w0LVc4aWVlNHc1U2tNM2d0YXVOVk5jcWJibkJtQVFnT0d6cjJCa2tZSFJ3WHltMmZmXzBSWTMwRU9ha1BuRWRFY19IQXhjSk40Z24yeWtnbDFZWVdHR2pLTUk2VDJ4cDVEV3psQmtzMm9iSQ?oc=5"
    ]
   ],
   "first_seen": "20261203-0700",
