@@ -25,6 +25,81 @@
   "status": "pending"
  },
  {
+  "d": "2026-12-14",
+  "ko": "이란, 쿠웨이트 알리 알살렘 공군기지 재차 드론·미사일 공격 — IRGC '미군 통신·드론 통제센터 겨냥' 주장, 쿠웨이트·카타르·GCC 사무총장 규탄 성명",
+  "en": "Iran renews drone/missile strike on Kuwait's Ali Al Salem airbase — IRGC claims it targeted a US communications/drone control center; Kuwait, Qatar and GCC Secretary-General condemn attack",
+  "ar": "إيران تشن هجوماً جديداً بطائرات مسيّرة وصواريخ على قاعدة العديد الجوية بالكويت — الحرس الثوري يزعم استهداف مركز اتصالات وسيطرة طائرات مسيّرة أمريكي، والكويت وقطر والأمين العام لمجلس التعاون الخليجي يدينون الهجوم",
+  "q": true,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-kuwait"
+   ],
+   [
+    "The Peninsula Qatar",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0FMbWdXZ3BBNEJuMW1UVTY0a1QyMUpzV3J4bndTSHk3bnVEQWFyZDR0VEhxYXA2cnEwbllNOXl3MlpVWDRYM1NuaGF5clFONUdCUVlaR1VGSk9GU2NhczhFb3ZXa2JoUFY0Z2JLWmFLcEFNMzNpYm94MHZlalF3TE0zS2hfdm1fSUJjbnNaYjdEaEVaZXM3Z28wSkdQTFpTaTBvU1VlemY?oc=5"
+   ],
+   [
+    "The Peninsula Qatar",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVWRya29QNnB5SUZ4aHdMcmRuV0wyaGVST2NRQkIwWFJFVFN3d2p5MGNid0hyX3JRZk1FWlRxU3JqOU42NFY1cTNFTVFnWDIyenJTTGptMHpoc0FqX1hLSmFSN0xqNTVwc1VMdXZpRnZtLU9xb2F1YldQank4bzd1LWhIcTYtaVpEMmkxUG5IVVE0b2NPOHZVcXY5SUJqOTFUelFFeHBDV0p2YmR4M1dYZi1IdGc?oc=5"
+   ]
+  ],
+  "first_seen": "20261214-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-14",
+  "ko": "호르무즈해협서 유조선 4척 기뢰 충돌로 화재 — 이란 해군 발표, CENTCOM은 부인하며 이란 주장에 반박",
+  "en": "Four tankers ablaze in Strait of Hormuz after hitting naval mines, Iran's navy says — CENTCOM denies the claim, disputing Iranian account",
+  "ar": "اشتعال النيران في أربع ناقلات نفط في مضيق هرمز بعد اصطدامها بألغام بحرية، وفق البحرية الإيرانية — القيادة المركزية الأمريكية تنفي الحادثة وتفند الرواية الإيرانية",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "The Jerusalem Post",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QN0JRODQ2b2poRW85U0V4WTdxdXZvdFhzdDJFYkZ0T1UtcXVfWlpCaGlEZjN1ZkkwcXBvREpHckM4aWwwTnBLMFlRMDR3eXhqUHNKa0stRWdvRHFqOUFKWHFSMDZSX25ZWkE?oc=5"
+   ],
+   [
+    "Al-Monitor",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaTY5aHlLOU12RGtLbW5RczdWbDBzVjZqUzUxVXh4NjVEcl9JbVFuazJxMkhlOHJsTnJ0dHMxcTQ5SVNPMFh4SnNnczlBelF3NWNqamx1c0oxWGs3MkJXa2QzTmVRc2cxZHFlZi1wc0l6bXlsNnBEbUk1VmJPTnV5TVREcGRubEE1cWU4RGFtR1FHU0U3X2N3X282REh1bW9ZM1VGSg?oc=5"
+   ],
+   [
+    "IRNA",
+    "https://en.irna.ir/news/86349646/Another-offending-tanker-catches-fire-in-Strait-of-Hormuz-Iranian"
+   ]
+  ],
+  "first_seen": "20261214-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-14",
+  "ko": "QatarEnergy, 2027년 페트로넷(인도) 대상 LNG 공급 3분의 1 감축 발표 — 불가항력 지속 속 일부 아시아·유럽 구매자에는 2027년 공급 증가 통보",
+  "en": "QatarEnergy announces one-third cut in 2027 LNG supply to India's Petronet amid continued force majeure — while telling some Asian and European buyers supply will increase in 2027",
+  "ar": "طاقة قطر تعلن خفض إمدادات الغاز الطبيعي المسال إلى شركة بتروناط الهندية بمقدار الثلث في 2027 وسط استمرار القوة القاهرة — بينما تبلغ بعض المشترين في آسيا وأوروبا بزيادة الإمدادات في 2027",
+  "q": true,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "CNBC TV18",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZVY2M3Y2YUhWMUx5eVFnU3hzQVdkeUN6SEtoOWFmZG5YNkRRVWxYdmZLNzh2R2NkLUV3VFlFajdYd2hlMTY0Y0NBTmdDNGk0a1dQOThGb2hIVHpLdXRBTm5TZG1QNS1JNlFvVEFIVUt1cV9zV2FDZHVCUjB3NW1WS0RXSmJEa1ItbFZfT2RrSHdKRUo5ZDdGR01PS2xqejk5bWI2aVcyREVWb0JBcDRuaWNHa2lZcGFKUnBvYVU3ZkpUUGtnNjZYMFJmbzRvNVlMOFBZeVdSQnRFWDBQR3RjVVJUd2LSAeoBQVVfeXFMUENDUk1wdG0wUC11QXZ6NTlrYkhWNzIzTkNsSnZ5VDN0VEtEaHlmaXNrQ25PcmJTV0VmZEtNNDNPMm9ra2puVzRRdDd0eFJVTjFWRk4zVFFWUEdOeEUtZXBPeXJWb1FUazk2cDA3UzdXWHRYaGgzdlY1eEVhbkdRN0xXa19MSFBwVG9LUk9ydXl0SEkxbnBFbXVQTU5ZVTVCX0NrWV9sM1Vabmhfa1hRazZXTEdFZ2lzQnRYR0xES1FKSDRjV1pwTno0djVUdHNQaEZibVdOeXI3SEtSVk5NdGJXNURic0Y0SXNn?oc=5"
+   ],
+   [
+    "Reuters",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd25EZUlxX1c4amduRzNYX2Z5b3l0d2RqeFdkNmYxMnVxWDM4OTRDVDViVEtTYWJBaU04eGtQUFpIZjJTdDJYbXhoWnRiVWFaZDl3UmFuN0JFMGlrVmp6V3hkRFV5eEpyNzhOYWVXUE83ZU5makd5WlJGQXczenlXcWtLUlQ4d1A0Si1sTGRlQk8tVWFwOWVScXhKYzN5T3U5LTF1ejlxWnhHOWExcGZxY2psNVFEc3V4OUZvZTlVdXdqR211akVKLXR6c1l0ZzA?oc=5"
+   ],
+   [
+    "Reuters",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjhPOFNxTE1LYnF3cUV5YXNMSUhzWXcyTlVRZmlqZ19IMm9JY2JveG5oRTJZRDdfQXUtQzBVNTFObXZ2dTFkTmlkN0pNZzBnXzhlMGNOOU5HUW05UTB1MHVsWlZWVHU5aDlPU3N2ZjFXeGJWMmpjcHU0RkN2NkwyaVpLSWRLSEp2SHh4WnRDZnBzYUtCOXczaUNoSC1RSERPdHd3?oc=5"
+   ]
+  ],
+  "first_seen": "20261214-1530",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-13",
   "ko": "네타냐후 전 총리 퇴진·아이젠코트 신정부 출범 영향으로 국제유가 4개월만 최저 수준 급락—브렌트유 선물 전 거래일 대비 6.0% 하락, 중동 긴장완화 기대감 확산",
   "en": "Oil prices hit 4-month low after Netanyahu's ouster and Eisenkot's new government take office — Brent futures fall 6.0% from previous close amid hopes of easing Middle East tensions",
@@ -1722,77 +1797,6 @@
    ]
   ],
   "first_seen": "20261202-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-02",
-  "ko": "카타르·사우디, 리야드서 국방협력협정 서명 — 역내 안보우려 고조 속 양국 군사협력·공조 강화 목적",
-  "en": "Qatar and Saudi Arabia sign defense cooperation agreement in Riyadh — aimed at strengthening military ties amid heightened regional security concerns",
-  "ar": "قطر والسعودية توقعان اتفاقية تعاون دفاعي في الرياض — بهدف تعزيز الروابط العسكرية وسط مخاوف أمنية إقليمية متصاعدة",
-  "q": true,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Doha News",
-    "https://dohanews.co/qatar-saudi-arabia-sign-defence-cooperation-agreement-in-riyadh/"
-   ],
-   [
-    "Al Arabiya English",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUTJZZjJMQ2U1TV93dzVrVWZLYlFfc0tISjhlb1BTV3BLek5wSmdmVHdvNl9JNXQ3T2gtVU1TVHlTUkkwb0h2M0hpVEpNOUM1dktqUjFjbVpEblVsUkJwN09DR2VZUkhzVENWczJpMVhoeGIwX1Q5dUtMVVpVcHVCSFdvU3NNM0RUZFduejNwNmlWWkFsaE5lTFRQZXQ3amZSTk9haElHSUhJSGNoR1NfWtIBtgFBVV95cUxOTVFQZ0JKYlpLMll6TDdvSUtnbkRGRjFwdUtsMXRCVXJQZU1wMHlaeXBtMkw1bGRGSlFUam96WWJEX0JZekJEcDhhSDRHTjUtLVJMMU13X0RxcjVWbE9PdGdYUy1yQlhDRXZQM0tCaWRvLWhsVlJBbW40SGdXWlVtOVJXVEJPRUN6dEJjX25NXzdyMHZQX0hfYjFVOHZLVlRFRVJ0dFFBVE1wQl9SMFd6Q0pILU5HQQ?oc=5"
-   ]
-  ],
-  "first_seen": "20261202-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-02",
-  "ko": "UAE, 수단내전 중재 4자협의체 '쿼드' 전격 탈퇴 — 평화해법 이견 이유로 즉각 탈퇴 발표",
-  "en": "UAE announces immediate withdrawal from Sudan Quad mediation group, citing inability to reach consensus on peace solution",
-  "ar": "الإمارات تعلن الانسحاب الفوري من مجموعة الرباعية لوساطة السودان بسبب خلافات حول حل السلام",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "The Peninsula Qatar",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSGdkdEFsalYwSTlpWWE3S3dJVGt4NnJwaThBZ3BOaDNVaDdJeDlsSHB2WldSMzJHQTB2MUZrdTZJMFhYekZzUkhFUkswN2VrWGJNZmFvTlllX2szWlpqQld6ZDhpQWtLUWp4eld4UVJjOEJQVzNtU25KWnI1dkdGNmo1bjIzNUlMV3MxZTFiY3otbE9XcUhyQkN1ckEwRk9WRE41bg?oc=5"
-   ],
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss"
-   ],
-   [
-    "Reuters",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5"
-   ]
-  ],
-  "first_seen": "20261202-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-02",
-  "ko": "美 국무부, 이란 경제고립 압박 100일 평가 — 재무부 '이란 경제 절박 징후' 발표, 루비오 '추가 군사행동 필요 없는 상황'이라 언급",
-  "en": "US Treasury marks 100 days of pressure campaign, says Iran showing signs of economic desperation; Rubio says no need for further military action now",
-  "ar": "الخزانة الأمريكية: 100 يوم من حملة الضغط وإيران تظهر علامات يأس اقتصادي؛ روبيو: لا حاجة حاليًا لتحرك عسكري إضافي",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "The Washington Post",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd01XbU9qTGcxeWJJNE5UaUNHcVN4Nld2ZVA4Nlppc0VqVjRDUHNYN3M2YjYwekVldzFyN0JJTHE1Q3BWazNQSEs1NWl1ZjdJZkVkNDJ1dXRzLVlTZWp4bHJiQkoxQ3AzcHVXaWZreVRaRFptdlVkcjd6cDB5aEJTa0lMRlZnamRBREMtWUxDVnpVR3M4VFBiVmp5WU1rczhjZGZrVDN2ZnVYSVFpMEF1czlDRWNSUHd5cU5JX2Nfc1pBaXN5YnNHLVBhNA?oc=5"
-   ],
-   [
-    "Al Arabiya English",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUZMRG1VM3YyX21ZcXh2Y1RBMnVtcGtCZG9qM2xyMmtXQWdkbEYtVkVyMThGMXFiQXZqYUZnSklfeS1HU2UxSXNORGFaUzZibkVwd25tNWx0bEZzaGNCYm9sWnItZTBPaFdXUmhrZUZ6ajZwdzBCTklIckpId1d1VFBKTElJanREMjV4WGg1V2x2NWNiSmxyOGxObVJJY2pfYk8yeHliMlZoaUs2LUpHR0JmSEVRY2vSAbwBQVVfeXFMUGloWTZldFdkRVYxY3AzWnZvbWFxLWI2UzI1VUo1VEFjNS1EMzVNOGRIZWhIQ2UwV1JiWVVNMmdIN2xKQkYzelZPdmpOb2ZkbzRnZmNwRVZXT1ZtT0RxTHhrSlNNU01qb3FyZVZ2OXR5YW5uUnNmeWhRQkoxN3dQNjMwak03VFNUVnI3OGtfM2U3cFRxR1JyMkd1TlM3RXJvVjJta2J6X3l3a1lPa2JvNHQ0MktRYzlyOE1pZ1g?oc=5"
-   ],
-   [
-    "Al-Monitor",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXpMUHhtQnk0eUVXLThnQml5UXAzNnpza1lmSHZ0Mk5ZOUt4bFUyZ3F5ejBNY1BjRXF2OGNMbFBVanBaQ29jd1ItbndsUHFvUEFsU3dWLS1pVk0wbmZjb0lxN1lSM0VHcGxLaWJoaDZwX25tSGlUcEpuZXZ2YWh3Y0VxOHhmS2tid2g5czhXX2RzdGJuVVhUUUd4V2RmSlcwYjNTZU4tRVQ?oc=5"
-   ]
-  ],
-  "first_seen": "20261202-1530",
   "status": "pending"
  }
 ]
