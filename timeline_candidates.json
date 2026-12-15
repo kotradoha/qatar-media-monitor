@@ -17,6 +17,73 @@
   "status": "pending"
  },
  {
+  "d": "2026-12-15",
+  "ko": "호르무즈해협서 카타르 나킬라트 LNG선 '알카르사' 피격 — 정체불명 발사체 피격·화재 발생, 승선원 전원 무사",
+  "en": "Qatari Nakilat LNG tanker 'Al Kharsaah' hit in Strait of Hormuz — struck by unidentified projectile, fire broke out, all crew safe",
+  "ar": "ناقلة الغاز القطرية 'الخرسعة' التابعة لشركة ناكيلات تتعرض لإصابة في مضيق هرمز — أصيبت بجسم مجهول واندلع حريق، وجميع أفراد الطاقم بخير",
+  "q": true,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Chosunbiz",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWE3TnU2aXIyclBrcGQ3a3BpYkFhdkRJYWhGQ21BbnQ3QjVZcVFmLUJaT2k5eXdQR1hFeHZPZGZEV05DT0xQR1d3UktGaVFSN1VySHZHQzdzeHB1MXpQM3RDakVFd0kyQ0dmYS1raVV5SGJwQ0RRUmVVN094MTFld2FSaXHSAZgBQVVfeXFMT3k1cGNMN2hJQUtUN29qdkR2M2dRalZDRWwtekVodGh6OXp3Q0d3VFFBYVIybU9tcEJJYlBhaGFZaFM4TnBHNnhSQlVNd3FKVERKLUFvRzRhUHAxbFNKZTl2WU1SZXJ1aEtqbnZZUkszWDBfVTBYRnhEamtfTnQ2LWFiSDl2eV9CM1V1cmpTcU9ETkVqNXJFZGI?oc=5"
+   ],
+   [
+    "CNN Arabic",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOenhlanhzYWF6SFRLZFJGQ1NOVk1NejdMb3d0TGI0MEYzWUFac2JuQ05scVdLQ0FBcEhLQThQdGY0Z21CQU93VmN4WHBQenJCeDVOLXd2VG9rSW1tZUFvTFhGNTJZUDdfNUVPOXVBZFRNV3JVRFZROUZqaVJqNnR2QkZVQVdqQlBRaUtkN19MSlBsekRnYk54VlozaTlCQW81YUFOOEpvYw?oc=5"
+   ],
+   [
+    "뉴스1",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BTVlUcTc0TGVyOHQ3Z2hqdDQ3MWZRSVd1RG5wcHhLV2llaF9tYkRaaHdfQWlQT2NrZ2o1X1pJdVpGYndoM2JIVXZ5dTU5Q2VwTk9uSlJ2OTA5dzduTm1QazBB?oc=5"
+   ]
+  ],
+  "first_seen": "20261215-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-15",
+  "ko": "이란 IRGC, 호르무즈해협 인근서 '위반' 유조선 2척이 기뢰에 부딪혀 화재 발생했다고 주장",
+  "en": "Iran's IRGC claims two 'non-compliant' oil tankers caught fire after hitting sea mines near the Strait of Hormuz",
+  "ar": "الحرس الثوري الإيراني يزعم أن ناقلتي نفط 'مخالفتين' اشتعلتا بعد اصطدامهما بألغام بحرية قرب مضيق هرمز",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "YTN",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ULUV4M0FCZ3JtX1pPdTY0cVRlRFY5SHdYLURJLWJxVlFhWUJSM2VtbGJnc1BWd3gwMktSekpnMTR4S2dXT2xaaVVNODh4azg1c2loNnE4Y2JVZllkSmc?oc=5"
+   ],
+   [
+    "BBC",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HZWMwcDRIc1o5WnhtYkF4dUVBSUwweEdaM1ZRbU1ycGN6eEtPWS0zekpnMVVidXh4UWQzcWo1SzR4U3ZRSm1vWFVuUDhzZUNxQnM2alc3M0VGSzF5ZEHSAWNBVV95cUxNeEpqRXRmOUFfZVBtclVMV1g5SkY1MHM0Wkp4Ymw4dlRGSGN3LXJ2UnFpeldVLTZRYzlWQmU5SFc4bl9hT1RQTVA0OGpRQy1tMDhlSFhremxLWXB1QUNIczNuYzQ?oc=5"
+   ],
+   [
+    "KBS 뉴스",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pd0Y4TEllX3ZJVzUyVjIxdDU1UnlJTWtweEVPTDZ1TUU3Smg0NXEwNmlKd0h0M0tkejB0bmpFX0VaTGFPbVRCX1Zpc3YxYXlZdEJOamdaRklYTWs?oc=5"
+   ]
+  ],
+  "first_seen": "20261215-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-15",
+  "ko": "이란, 미 해군 봉쇄에도 원유 수출 지속 중이라고 주장",
+  "en": "Iran claims it continues to sell oil despite US naval blockade",
+  "ar": "إيران تزعم أنها تواصل بيع النفط رغم الحصار البحري الأمريكي",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Al Arabiya English",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcFhCSVo0MmZRaWlNUE84aGlNZXpnMldlZzlBWWFEZjlKSTQ4dlUtbVg2RkpvZ0hYak55ZHRhU1dadlN5T1FVLXN1WWhLMXdSWWNhYXZzTzRlZERXczJJcnpmbFFkS2xMRTdVbDV5X1RNUkF0M2s1VnRjSmVYa1kzNnN1a2c5VnNoZzlfYzltc21ZTUVYc2d3Z0dVVGZ0N20wd0RDQWFtYUh5ekFOV1docUtCQkJIbldtTEHSAb8BQVVfeXFMT3dMUVZPaWFzd25qSURwQVRQM2VzMXJqekR3Q2Z5Sk1TYjVqbkN0bERaQzdtQ28zb0swbllvNTV3Y1lyV0Q3aUV0bXZTVTFZYmVoUTZ1VnQ0WjEyTGJoZFNUWDNWS2pWa0JfODRnTy1qZElXZ0hING83VF9SS0xjMlJ4dEh5eWtEM3ZjLTRZXzItbFczbEE5RnVCRGhlal9PSGw3UTgtaVN6WV9EQkt6bUFrd012cFJEbmxRX2NxaTA?oc=5"
+   ]
+  ],
+  "first_seen": "20261215-1530",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-14",
   "ko": "트럼프, 이란 대공세 가능성·'완전히 끝내버리겠다' 발언 — 국방예산안에 이란 군사행동 제한 조항 있으면 거부권 행사 시사",
   "en": "Trump says US 'may go offensive' against Iran to 'finish it all off', signals possible veto of defense spending bill if it restricts military action on Iran",
@@ -1722,77 +1789,6 @@
    ]
   ],
   "first_seen": "20261207-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-03",
-  "ko": "호르무즈해협 전투 여름 이래 최고조 — 미군 손실 증가, IRGC 해군 발표 유조선 2척 기뢰 폭발·화재(단속 회피 항로 이용 중 피격)",
-  "en": "Strait of Hormuz fighting hits highest level since summer — US losses mount; IRGC Navy reports two tankers hit sea mines and caught fire while attempting unauthorized evasive routes",
-  "ar": "معارك مضيق هرمز تصل إلى أعلى مستوى منذ الصيف — خسائر أمريكية متزايدة؛ البحرية الإيرانية تعلن انفجار واحتراق ناقلتين بعد اصطدامهما بألغام بحرية أثناء محاولة سلوك طرق غير مصرح بها",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "The Jerusalem Post",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGdnZlLTRPNHhoa1pueEg3c25aUlNtOHo0TjJNYXFUVlg3b2RMcFVzdzhxdFFFUUY4N1g5WXJyTG5waTFVTmtJbWx2OTU3Z2FmM0V4c3l0UVhFMlk1a3JF?oc=5"
-   ],
-   [
-    "IRNA",
-    "https://en.irna.ir/news/86339537/IRGC-Navy-Tanker-suffers-explosion-after-hitting-sea-mine-in"
-   ],
-   [
-    "Mehr News",
-    "https://en.mehrnews.com/news/249864/Yet-another-oil-tanker-explodes-east-of-Strait-of-Hormuz"
-   ]
-  ],
-  "first_seen": "20261203-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-03",
-  "ko": "후티 미사일 잔해 사우디 리야드 도심 건물 낙하 — 4명 부상",
-  "en": "Houthi missile debris falls on building in central Riyadh, Saudi Arabia — 4 injured",
-  "ar": "سقوط حطام صاروخ حوثي على مبنى في وسط الرياض بالسعودية — إصابة 4 أشخاص",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "뉴스1",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2R1VaYVRHU0RGV0gzMG8zUlB5cVo2dHA2cHRwUXFIMVFiQ3IySTFBdVNpOFdPempGajE5SWlBV1FzUGNGcDR1aDJ5VUVrYlYwUEE5X0s5VTl6WmhxTW13NFpn?oc=5"
-   ],
-   [
-    "연합뉴스",
-    "https://www.yna.co.kr/view/AKR20261203173200079"
-   ]
-  ],
-  "first_seen": "20261203-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-03",
-  "ko": "후티 반군, 리야드 중심부에 수년 만에 첫 미사일 공격 — 건물 파편에 4명 부상, 사우디 요격 성공 주장",
-  "en": "Houthi rebels strike central Riyadh for first time in years — debris from intercepted missile injures 4, Saudi-led coalition says missile intercepted",
-  "ar": "الحوثيون يستهدفون وسط الرياض لأول مرة منذ سنوات — إصابة 4 أشخاص بشظايا الصاروخ المعترض، التحالف السعودي يؤكد اعتراض الصاروخ",
-  "q": true,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5"
-   ],
-   [
-    "The Peninsula Qatar",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUhldElmVEpWRm5nMFBfd29DSElyZGpPa3NPTmc4d3RtdVZzVmV0S3c4VFk0SWlnZ2lRZUZWMTJDRk5ab25OaW9DR29BT2FtdmU3SWVtMWFOeFZLdk9aMVh3S2gxdG8tUFZCalF4NE41dnloMERzXzNxQzRfNDBnRUFkU0VZaldLOTFRU0FpRDJvTjNvUjlBVTdiWEk1Vk5mYXlGTWRR?oc=5"
-   ],
-   [
-    "Doha News",
-    "https://dohanews.co/qatar-strongly-condemns-houthi-attack-on-riyadh-that-injured-four/"
-   ]
-  ],
-  "first_seen": "20261204-0700",
   "status": "pending"
  }
 ]
