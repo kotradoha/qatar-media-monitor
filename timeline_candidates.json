@@ -1,5 +1,22 @@
 [
  {
+  "d": "2026-12-15",
+  "ko": "카타르, 인도 페트로넷向 LNG 공급 3분의 1 감축 — \"생산시설 피해\" 사유 명시",
+  "en": "Qatar cuts LNG supply to India's Petronet by a third — citing damage to production facilities",
+  "ar": "قطر تخفض إمدادات الغاز المسال لشركة بيترونيت الهندية بمقدار الثلث — مشيرة إلى أضرار في منشآت الإنتاج",
+  "q": true,
+  "verified": true,
+  "confidence": "med",
+  "links": [
+   [
+    "이데일리",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTW1FLUNhUTVadGlUYTVvblFoYnQwT3ZVREJSQ09fVWo2a0J0b0RiX1pLc3NtdFIwbExBLVJiNmJXd2s3b01JbUpZY2g2OXZHQS1MTFU0UFhxMFo1R2o0TkFneEJQZ200cDY0SERmQVo5ZHdPY2FEajhobEFaVll3SA?oc=5"
+   ]
+  ],
+  "first_seen": "20261215-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-14",
   "ko": "트럼프, 이란 대공세 가능성·'완전히 끝내버리겠다' 발언 — 국방예산안에 이란 군사행동 제한 조항 있으면 거부권 행사 시사",
   "en": "Trump says US 'may go offensive' against Iran to 'finish it all off', signals possible veto of defense spending bill if it restricts military action on Iran",
@@ -97,6 +114,73 @@
    ]
   ],
   "first_seen": "20261214-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-14",
+  "ko": "호르무즈해협 기뢰 피격 유조선 8척으로 확산 — 이란군 \"위반 유조선 6·7·8번째도 기뢰 접촉 화재\" 발표",
+  "en": "Mine strikes on tankers near Hormuz rise to 8 — Iran's navy says 6th, 7th, 8th 'violating' tankers caught fire after hitting naval mines",
+  "ar": "ارتفاع عدد الناقلات المتضررة بالألغام قرب هرمز إلى 8 — الجيش الإيراني يعلن اشتعال النيران في الناقلة السادسة والسابعة والثامنة بعد اصطدامها بألغام بحرية",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss"
+   ],
+   [
+    "Anadolu Ajansı",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdmRyTS1QUGVaTkFURTNaWWxWR3E2N05GaVIxTnlmeldmVlA4SDZFc3NIaTVGOTkxMFhrLXd6YldTSUQtZHQ5NXVhVjVhNjRGWTc0R0V0WW1SaFFEZnJSUWlYek9OMXlSdURMZ21aRWw1b3pwenNTM0pralZpMFh2cVVoMV9sTWtRU3o2TFhHLUdONjFVNjk0OWlyQjB1SUF4b1ZHcjNHWFRlNGljSksxWVBNZUd6QQ?oc=5"
+   ],
+   [
+    "Mehr News",
+    "https://en.mehrnews.com/news/250128/6th-non-compliant-tanker-strikes-naval-mine-in-Hormuz"
+   ]
+  ],
+  "first_seen": "20261215-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-14",
+  "ko": "이란 안보수장 레자이, \"미군 공격 발진지 어디든 타격\" 위협 — 해상봉쇄 돌파 명령도 하달",
+  "en": "Iran security chief Rezaei threatens to strike any country used for US attacks — orders navy to break maritime blockade",
+  "ar": "مسؤول الأمن الإيراني رضائي يهدد بضرب أي دولة تُستخدم لشن هجمات أمريكية — ويأمر البحرية بكسر الحصار البحري",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss"
+   ],
+   [
+    "Mehr News",
+    "https://en.mehrnews.com/news/250129/US-must-accept-Iran-s-seven-conditions-before-any-talks"
+   ],
+   [
+    "PressTV",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPME9hWi1MV1V2OC1ZSnNvdzdndHFTR2JsUXl0SjRnMnNHTEF6R0duY1hsOElWRmpVbktEdU9sdkU2aUhBNXpHX0QxeUtuOVBVVDE0VklkYTNxSjNUZEhZS05MNFQ5UkEyRWxaMFpQN1RkbDdSbEZWdE9OcndzamxDRzh3UlZybnlTQlpPbTFidFVwc3FyYUlWUWk2TzlvejVQMmxXVWVQNHJRaUtlNV9JOWRpeGNUZFVuSG5TREE0bk1USGhNY3c4SFFxUk42YXdT?oc=5"
+   ]
+  ],
+  "first_seen": "20261215-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-14",
+  "ko": "UAE 선박 오만 인근서 피격, 인도인 선원 다수 실종 — 호르무즈 인근 해상 공격 확산",
+  "en": "UAE boat attacked near Oman, Indian sailors reported missing — maritime attacks spread near Hormuz",
+  "ar": "هجوم على قارب إماراتي قرب عمان وفقدان بحارة هنود — توسع الهجمات البحرية قرب هرمز",
+  "q": false,
+  "verified": true,
+  "confidence": "med",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmVXNmZNYUEzUHNDb2xtY3VoVEpwSHIyTjNFX0tmOUtkdmlsZFF3UFJtUDU0Vl9DR0libTJnUjl2SjJ2NU5QYl9lRDRiMEtpOWV0UzJCZEN3TW5uRGRab0xjNk16UkRUb2JDVzR1YkZEbzFZa1Jrdk05ZWhscExuNmlqTWdKV19nZk4xQlF0TWtyTUVFclU2c2R3MS1oNDNaZ21WX0hkS2lEOWI1Tl8td1BwY9IBuAFBVV95cUxQVVBTb3c0dzNLU0sxT0p5X3ptZWgxeTJVaGhOQlM5YWdwcW5RN1lieEppV1V6aDRCd2JsWlFLM01UMHRLNlMtaXdEeWZmZDFmREQ4Y1hvVng2WmMzbHZ4UEdSdDFvXzBUdDQ1UGMtY1FsTUVzcm1xYUFaMlFBWnhVNk5hZFE4NHFMRWxscUJDcHk3dU9SSmlRbzlOY21nUXFjYkUyX21GT050V005LUZrQ0hMWmxVSXBp?oc=5"
+   ]
+  ],
+  "first_seen": "20261215-0700",
   "status": "pending"
  },
  {
@@ -1709,94 +1793,6 @@
    ]
   ],
   "first_seen": "20261204-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-03",
-  "ko": "사우디 군사기지서 시리아 해군사령관 등 장교 4명 사망 — 후티 '우리 공격' 주장, 사우디·시리아는 경위 불명 발표",
-  "en": "Four Syrian officers incl. navy commander killed at Saudi military base — Houthi claims responsibility, Saudi/Syria give no clear cause",
-  "ar": "مقتل 4 ضباط سوريين بينهم قائد البحرية في قاعدة عسكرية سعودية — الحوثي يزعم مسؤوليته، والسعودية وسوريا لا توضحان الظروف",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOek9VYk0wbGY0ZE9HWWFHZU53aU5jZlAxZmdaSEw4dWZ6WVdyZnpTZVA5NFppNE9nQTdmcGFNXy16LUxPQ2dac2FJcTdSVjk3RGs2eFRtM1A2bWM2M3pfM3BDZ1Jvb3B5UlZraUJUaW5VNVNSQTNfb1dzNW9VU19SRldTTV9oX3dSOWdCcmRYanhLTWZYUWoxVl8zdnpfWE5aYVJVY0twTUVJSnV20gGyAUFVX3lxTE56SWVUaVBVT3pRWlp4UUlPNVRZa3g3T2tTQnFxYnphTHVWZ05oYzM3VzRZeEo3Y1lKZU0xamswSmZPVGtJaXZPUDljTmhXbmdmZXRQa3hvRVU0YmJsb1g5UWh1NkFMWG5GRG5sUHE5Z28zQVNOQzVWT0xFenZkeVdxOWlUMGp2azNKQ2paLUpRQUgtenFfaXNSemZfa1hJOWlaU2V1eHNLODNhT3ZOdjk3b2c?oc=5"
-   ],
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNDZhMEdwWkpJVXdvcGVoT2NSaVhESTBPYVEyWDAyX2p0Z29ZN3o1d0NNamNqWm11UmI5NGJyS1RTN05YNE5EZ1JLLWZCQ3QyUktoanRKYjZLY0dlTy04SnRkc3hSY0RtWkNuMkR3MDBXMzM3NzBXcDNnd01ScWUtRWdRTDh1cHNpNFUxNHF0RXJ0aGoxLVhPOUEyWndiVVUxOU9rRWw0Q1Z5c05vOVJKdnRWT2duN291SlF1SnNJVFpjSHU1MGc?oc=5"
-   ],
-   [
-    "뉴시스",
-    "https://www.newsis.com/view/NISX20261204_0003895652"
-   ]
-  ],
-  "first_seen": "20261204-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-03",
-  "ko": "UN 해사기구, 올해 호르무즈 일대 상선 공격 150건 집계 발표 — 구테흐스 사무총장 공격 중단 촉구",
-  "en": "UN maritime agency reports 150 commercial vessel attacks in Middle East this year — Guterres calls for end to shipping attacks",
-  "ar": "الوكالة البحرية للأمم المتحدة تسجل 150 هجوماً على السفن التجارية في الشرق الأوسط هذا العام — غوتيريش يدعو لوقف الهجمات",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iZ0hNdVdjbnlFVlJvVGhDeWd0THZIT3NlTW53UmxTbmZEY0NNRDVsNkVCQ1IyZFlZSkNlczlJZTVoR2o4UWVCbThBUzRNLXZKZUhGU1U2d2k1ZUk?oc=5"
-   ],
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/un-maritime-agency-says-150-vessels-middle-east-attacked-year"
-   ]
-  ],
-  "first_seen": "20261204-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-03",
-  "ko": "호르무즈 해협서 기뢰 충돌로 유조선 3척 폭발·화재—이란 혁명수비대 주장, 독립 검증 불가",
-  "en": "Three tankers explode and catch fire after hitting mines in Strait of Hormuz — IRGC claim, unverified independently",
-  "ar": "انفجار واحتراق 3 ناقلات نفط بعد اصطدامها بألغام في مضيق هرمز — ادعاء الحرس الثوري الإيراني، غير مؤكد بشكل مستقل",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "CNN Arabic",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcFBPOGJVaUY2VFExNzJ6R1BHRDhlWEtvSlBtZEhxNDlJYWhSNTdQSlFTM0FGYzlNbnJraUJjQ0dmYWxsNFRQRU5nUk1ERExscC1LQ3BHZ1NaVnBuak5SMGZ6RkllWE9VLWJPZjNuWkZpOXVENWlpX1BIbHZRYzl1amEycUx3RmlCR0sxVUU0bWh4YlRNRDhRVENsSl9iSnc4NE9QTkFsWFlYSFJpbjdWUnpoenQ?oc=5"
-   ],
-   [
-    "뉴시스",
-    "https://www.newsis.com/view/NISX20261204_0003896808"
-   ],
-   [
-    "YTN",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55RFozZWo5N2djOTBtLW82SldFM2pFQndyNnlEdmJxSDBJazFvQjJlQm56Zlg1RVlsUHlGbXFBdVdhRGZha3MwUkNieW1WemZkQ0l3RzFFYmplbWE5N0E?oc=5"
-   ]
-  ],
-  "first_seen": "20261204-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-02",
-  "ko": "美국방부 조사 결과 공개 — 이란 드론, 미군 방공망에 탐지되지 않고 공습해 미군 6명 사망",
-  "en": "US military probe finds Iranian drone evaded detection, killing 6 US troops",
-  "ar": "تحقيق عسكري أمريكي: طائرة إيرانية مسيّرة تفلّت من الرصد وتقتل 6 جنود أمريكيين",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "The Washington Post",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSHh2UlhvbXo4QXI4aGhqX0xTaTREQi1SeDJLeDNOTE8yN0MyWHRyNE00b1pJcWZlQlh1b1BYZEVoLTFLOVdfYV96S1BiUzZXMjJVcHYtem9xOWlxTFVSMTQxZE1YbFN2MHpJUkdRaFp5T0FFeFo3TmxDU3FHZTAtWWRHaVdHV3lXYXRuNnhkNkZiOEVFSHpZYWRJRk5TekNQbDJuaDEyQ1FpLVlpZ1BHNHZ2aElqZHpyTDJIR2xNWElDYjl1MlF5MjRwRUZKbGV4ZXc?oc=5"
-   ]
-  ],
-  "first_seen": "20261202-0700",
   "status": "pending"
  }
 ]
