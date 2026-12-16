@@ -84,6 +84,115 @@
   "status": "pending"
  },
  {
+  "d": "2026-12-15",
+  "ko": "나킬라트 LNG선 '알카르사' 호르무즈해협서 피격 손상 — 카타르 LNG 운송선, 해협 내 탱커 공격으로 피해 입음",
+  "en": "Nakilat LNG carrier Al Kharsaah sustains damage in Strait of Hormuz — Qatari-linked LNG vessel damaged amid tanker attacks in the strait",
+  "ar": "ناقلة الغاز المسال التابعة لناكيلات 'الخرسعة' تتعرض لأضرار في مضيق هرمز — تضرر الناقلة القطرية إثر هجمات على ناقلات في المضيق",
+  "q": true,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Qatar Tribune",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY1puQW1ScXNyV0l3VVNsb084aFFIa0lSR203SFJFbjNabHdwN091YVJ5V3BhUlMwRVlZblBjbUxUeko3SkdaUlRyeWdrQzZ4RDFRdy1XVmp0QndVdjItS0xTc2lkLWVUY3V6Y3FfTTFrelYyUDFZX1hLWHlYS0piZjAyNThzZEhNNlpQNEdqZGdnbkVzeVlrbG9wQUNoeVFZa1RPSlFXcjdVU29iR2R4SWVwOGtXMkdQb0g2dEx3?oc=5"
+   ],
+   [
+    "Gulf Times",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeW9VekdBLXRhWGhYWTBZNFNNVzBETDY3dmt1c0xUTDZrRFZ4ZnBJN0FsZ0NoTDlFOTQ4aEV1akl6NUYxSjF5NzJBaVRWQTJ0UzVHZXh3WW9WdF9hR0t2YXZkeE0xYjhsVmVKOTB1SzFnTVZtV2pEdV9reTM0M09yUDJyMmprbWExZzFRUVB1T3NXQjFzNm1uLU5CeTlWbFpxV3pYU3dwTDFHempkcXNHV9IBtgFBVV95cUxQNUdOcmlMc09rNlgzQU10eDh2SW8zZUMxdXFuakJ6YmFQTzZGZXp3amt1VjkzQUFJMWNDYXJ0Z2tER09FRk1STU9qLVpPRU01Y1RmWG5aOC1OWl92ZlR6cy1jMUF2M0F3RXgwNUZIUlBzekdKZHREb1F3d0FhTkJWV0NDMUJBTGRENldLLTVxWjVZcEcyOG1obnZQRHhrZUNmWWJlX29KM01GZFFScU8zRWlta2J1Zw?oc=5"
+   ]
+  ],
+  "first_seen": "20261216-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-15",
+  "ko": "IRGC 해군, 호르무즈해협서 미군 무인수상정(드론보트) 3번째 나포 — 이란, 미 해상봉쇄 돌파 조치 개시 발표와 동시 진행",
+  "en": "IRGC Navy captures third US unmanned drone boat in Strait of Hormuz — coincides with Iran's announcement of measures to break US naval blockade",
+  "ar": "البحرية التابعة للحرس الثوري الإيراني تحتجز زورقا أميركيا مسيّرا ثالثا في مضيق هرمز — يترافق مع إعلان إيران بدء خطوات لكسر الحصار البحري الأميركي",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Mehr News",
+    "https://en.mehrnews.com/news/250152/IRGC-Navy-captures-third-U-S-drone-boat-in-Hormuz"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/iran-taking-concrete-steps-break-us-blockade-top-security-official-says"
+   ]
+  ],
+  "first_seen": "20261216-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-15",
+  "ko": "미국, 사우디아라비아에 F-35 전투기 최대 48대 판매 합의 — 이스라엘 이어 중동 두 번째 F-35 수출국",
+  "en": "US agrees to sell up to 48 F-35 fighter jets to Saudi Arabia — second Middle East nation after Israel to receive F-35s",
+  "ar": "الولايات المتحدة توافق على بيع ما يصل إلى 48 مقاتلة إف-35 للسعودية — ثاني دولة في الشرق الأوسط بعد إسرائيل تحصل على مقاتلات إف-35",
+  "q": false,
+  "verified": true,
+  "confidence": "med",
+  "links": [
+   [
+    "뉴스1",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlV3c0bGM5c2JsY1JkYjJVTUhOcVR0ZmpwcnJ1UlZiWS15ZFg3RWh0WFllSFNBZzBVS3ZJYkZqU2FoSjMwTkpIVWZ2S2FwTG1KTGFLMkd5b1RfeU1GMXBCNUNB?oc=5"
+   ]
+  ],
+  "first_seen": "20261216-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-15",
+  "ko": "전쟁 발발 후 첫 이란인 대상 미국 추방 항공편 오만行 출발 — 2월 개전 이후 이란 국적자 추방편 첫 사례",
+  "en": "First US deportation flight carrying Iranians since war began heads to Oman — first such flight since February war outbreak",
+  "ar": "أول رحلة ترحيل أميركية تقل إيرانيين منذ بدء الحرب تتجه إلى عمان — أول رحلة من نوعها منذ اندلاع الحرب في فبراير",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "The New York Times",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXlSSzNLUlREdGdPbjNsQ2Y4SXZtZjFVejNadXhyYmdrUExLX2tQTmxKOHVPaE5CRU5qQXN2RUlUVlRyUWFwNFJ3dnVKdmxPamRtNGNQZ1R4UGtLaFpMdDlIX2YtN3FBSVNURVZRTUFzOEp6S0FnQkdQMUhRblN4OW5FZllqV3hVYlczaXZ3?oc=5"
+   ],
+   [
+    "뉴시스",
+    "https://www.newsis.com/view/NISX20261216_0003911072"
+   ]
+  ],
+  "first_seen": "20261216-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-15",
+  "ko": "이라크 총리, 이란 연계 카타이브 헤즈볼라 산하 3개 여단 해산 명령 — 72시간 내 지정 캠프 이동 및 정부 보안기구 보고 지시, 이란 축 핵심 타격 평가",
+  "en": "Iraqi PM orders disbandment of three Kataib Hezbollah-linked brigades — 72-hour deadline to relocate, seen as major blow to Iran's axis",
+  "ar": "رئيس الوزراء العراقي يأمر بحل ثلاثة ألوية مرتبطة بكتائب حزب الله — مهلة 72 ساعة للانتقال، ويُعد ضربة كبيرة لمحور إيران",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss"
+   ],
+   [
+    "Reuters",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0ktSE5vWEtJNFFxN1dwTUFpZXVPLXZBMkkwRnQ3YzBGeTNOQ2tLLVMyeENONms0YUlBSVNyTnpjUWNZWG5XSWRrZG44MGVjUi1tZ2xITUxBd2ZPaC1TbVpmbE9wRWxvRjdXbFdybEZqWlVDNVFPZEZiTE9HQWNGMWJwSC1DM2NDX1lrbGFaTE8wRGd0RmpPLVJPV0VxSFJOd054NUdzU1VpNUpyaTJCcmg1VlB5NkY3NGg0?oc=5"
+   ],
+   [
+    "Al Arabiya English",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYzBKbVpFOVpDNlJrRHNocWJldVd5eWltWjJOaUM4LVBsMUxUUVp4djhrMlVsZ0VYa2xHZ3hyY184S285Sm5hdHB0Vmo4dGNSU2xxVVg4TW1NVVdqLU1HcXpJUlc5S0x1UV9ONW1hRWZZOFM1TnBieG9NXzVZNFlmY3ZXRktIU2JOMElWYmUtRy11VVBmdkZMLUQzVm9Eb2Y2cDNQMFFWR0psNlFyZDBv0gG0AUFVX3lxTFB1YTFXSDFmRGZGbmk3amV2MWtBVUhkWGpubDlwXzZOQVdTYWxCWXhTR05reTV5NVdqMDZPRUZnRjFtSGdPdlB6NVBqdVJCLWU2ZTIzcDVsYS1UNHZxbF9UZms0UzB2NHFpMnZvTXZDYnZGS08tZmVOS1NiaTg4RzBucmNrX3dQX3JPcHo1Uzc1X0VjQTZ2VFhBTF9SWDYwZnJBaERkdndqMjc1cUx3eFpwLXphaw?oc=5"
+   ]
+  ],
+  "first_seen": "20261216-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-14",
   "ko": "트럼프, 이란 대공세 가능성·'완전히 끝내버리겠다' 발언 — 국방예산안에 이란 군사행동 제한 조항 있으면 거부권 행사 시사",
   "en": "Trump says US 'may go offensive' against Iran to 'finish it all off', signals possible veto of defense spending bill if it restricts military action on Iran",
@@ -1688,107 +1797,6 @@
    ]
   ],
   "first_seen": "20261205-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-04",
-  "ko": "호르무즈 해협 동편서 규정 위반 유조선 폭발 — 이란 IRGC, 선박 간 원유 환적 중이던 유조선 폭발 발생 발표",
-  "en": "Tanker explodes east of Strait of Hormuz during ship-to-ship crude transfer — Iran's IRGC says vessel was violating Iranian rules",
-  "ar": "انفجار ناقلة نفط شرقي مضيق هرمز أثناء نقل النفط بين السفن — الحرس الثوري الإيراني يقول إن الناقلة كانت تخالف القواعد الإيرانية",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-carrying-out-ship-ship-transfer-crude-explodes-hormuz-irgc-says"
-   ],
-   [
-    "Tasnim",
-    "https://news.google.com/rss/articles/CBMixgNBVV95cUxQVjVKMTRPSkM4UE05WkpBeElEY3I0UUczUHQwcm9WamZMcEF3LW93MDJFelh0b3FHaEp3bXpCbDZXNm1Jc3dfT0tzbzMzLUVFLTg3aU56YmQtaEpONU4tRmtRTktxSndNV2ZtRlNPMEhocjBaemFGRDdTT3JQRTE5YkprSjdJY082Uk9vT185YWtucHk3X01tcDU2VXZBMFRKcVRkWVozMjJsTHhZN0tIUk5FTUJ3NWV3YVZpQ3g0dXQ5Y1IxaEw0dlhTTHUxVG1fN1RnSUVLSmdicXllWTh4VzRfaUtfTjVjMHpRSUY5ZS1hcmpXc01tNFBGQjdGb2pQdHNscWx3aGRFdUdMT05XajZYbTRGZ0dZMmlFU1NqR2hTYTl6c0JIN1I0YU1yYzNyT2tCQWRPQ3VHVXJEci16Z0hubmNrenNfaXgzeE9ndGhmNlMwSEtkRzlGTzh3NmlsSXRwWFNzbzBGRVBoUy1VQkM5ZjdLRFBOSmQwQ2l2S21BVWh6R2xxZVlRallLb240WGNoYmFkNUUyTGt1UnNpeU5LSEF5SjRDczY5M1c3cjBmVWlhZUo4VzR6VnFpRlNyRkRJVDJR0gHLA0FVX3lxTE9YOFNoSGVSMUNYYkNWNm82M0x0bk9aNHZtN1FtMzhuS3JDUUFKdXVPMkt6N0p6NzVvVFgxQWhhbTRqcXBVZTk4Z3A5SHlWN2NtcHFVZGpOQ2d6QWRwSFdXUjN2RG9TRW1nUXRTb1F6ZTJ3YkdYNjVQZ1NacXZHU0s3T2tEVHBROGRFNDF2M2g4ZUZLd2t6aUlFTHllYWRWc0lfVVlBU3BpWnMwQ21oYUNhZG5JM0FsWEtZeFItY0dST2tiVFRmbW44eWVaYlZkUXJES1YzMDFyWXZGcnU5Z2NTeTZER2lKUEU4aFBsaEh1ZFJ2Mzh2eGJkMkE1VmVzNVJSQ2VmSEVwNHJnMTJmdENqTDI2M1VZZDRIU2hUVTR0ZXpQSWhCajNQdXA5c2pzWFFNS3JqOUdPV2lURzhZX1BQend2ZHhWSi1NeXZRcVpNRHBjOU9uLW5rbFBzczBodXNwM09xME94QzBVazZ1SXI3WWFGWDlUQ3FRcWpxZzU1Smx4OEhUMXhaMGVDX3EtUlBCUFhSY2lfaXhZeHRoWnVGV3RjZHQ2bVhKT2xKOUJFcExSeDc2T3VLeFJ3N256RGF4ZWkyTTRxSmNtUQ?oc=5"
-   ]
-  ],
-  "first_seen": "20261205-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-04",
-  "ko": "UAE 푸자이라 해역서 유조선 미상 발사체 피격 — 선원 다수 부상, UKMTO 확인",
-  "en": "Tanker hit by unknown projectile off Fujairah, UAE — several crew members injured, confirmed by UKMTO",
-  "ar": "ناقلة نفط تتعرض لإطلاق جسم مجهول قبالة الفجيرة بالإمارات — إصابة عدة أفراد من الطاقم، بحسب تأكيد مكتب عمليات التجارة البحرية في المملكة المتحدة",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-uae-coast-crew-injured"
-   ]
-  ],
-  "first_seen": "20261205-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-04",
-  "ko": "사우디 주도 연합, 리야드 겨냥 후티 미사일 요격 발표",
-  "en": "Saudi-led coalition says Houthi missile fired towards Riyadh intercepted",
-  "ar": "التحالف بقيادة السعودية يعلن اعتراض صاروخ حوثي كان يستهدف الرياض",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthi-missile-fired-towards-riyadh-0"
-   ]
-  ],
-  "first_seen": "20261205-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-04",
-  "ko": "美 F-16 전투기, 호르무즈 해협 인근서 추락 — 조종사 구조됨, 이란군 '우군 오인사격' 주장·메흐르통신 '격추' 보도 철회",
-  "en": "US F-16 fighter jet crashes near Strait of Hormuz — pilot rescued; Iran's military claims friendly fire caused crash, Mehr News retracts earlier claim it was shot down",
-  "ar": "تحطم مقاتلة أمريكية من طراز إف-16 قرب مضيق هرمز — إنقاذ الطيار، وزعم الجيش الإيراني وقوع 'نيران صديقة' وتراجع وكالة مهر عن ادعاء إسقاطها",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss"
-   ],
-   [
-    "CNN Arabic",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVpDWk5nNGIxNVFqN0pVNktZSXFkbFFHTDFlcWc5WF9KaG5uVEx4VFBmVWU5SVo0X1dRdDhUdmZuc2ZRa2NIX1p4OWQzQjI4WmQ2ZTlLeGVDRUhWRGxEX0g0MEtPSFFTbTZ4WUNTYkRpVnBwcGluc1QzbHN0U3pPZUtjYnJNMEtKTUdKYnQxNGJBOEpiTksxSmxOQQ?oc=5"
-   ],
-   [
-    "BBC",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZHBoUUF2Qlpzd2lBT0lKQXdzbW90UlBJTzlQclBDbUwwNVNFb2pGZk5MYWg0UWQ4TEV4bHZ4aWYxNEhqeG5RWmN3cXRpVUhTWklWRVlTVEZ3VWs?oc=5"
-   ]
-  ],
-  "first_seen": "20261205-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-04",
-  "ko": "미군 F-16 전투기, 호르무즈 해협 인근 추락 — 미군 조사, 아군기 '표적 오인'으로 격추 결론",
-  "en": "US F-16 fighter jet crashes near Strait of Hormuz — US military probe finds it was downed by friendly fire due to 'misidentification'",
-  "ar": "سقوط مقاتلة أمريكية من طراز F-16 قرب مضيق هرمز — تحقيق الجيش الأمريكي يخلص إلى إسقاطها بنيران صديقة بسبب 'سوء التعرف على الهدف'",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Mehr News",
-    "https://en.mehrnews.com/news/249973/Baghaei-mocks-US-officials-for-shooting-down-own-F-16"
-   ],
-   [
-    "경향신문",
-    "https://www.khan.co.kr/article/202612072026005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
-   ]
-  ],
-  "first_seen": "20261207-1530",
   "status": "pending"
  }
 ]
