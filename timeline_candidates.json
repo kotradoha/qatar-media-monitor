@@ -1,5 +1,110 @@
 [
  {
+  "d": "2026-12-17",
+  "ko": "사우디 연계 유조선 지부티 앞바다서 피격·침몰 — 탑승 26명 중 7명 실종(19명 구조), '릴락'호 발사체 피격 의심",
+  "en": "Saudi-linked tanker struck and sunk off Djibouti coast — 7 of 26 crew missing (19 rescued), tanker 'Lilac' suspected hit by projectile",
+  "ar": "غرق ناقلة نفط مرتبطة بالسعودية قبالة سواحل جيبوتي بعد استهدافها — فقدان 7 من أصل 26 شخصًا على متنها (إنقاذ 19)، يشتبه بإصابة الناقلة 'ليلاك' بقذيفة",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "BBC Middle East",
+    "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "뉴시스",
+    "https://www.newsis.com/view/NISX20261217_0003913884"
+   ]
+  ],
+  "first_seen": "20261217-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-17",
+  "ko": "이란 호르무즈 해협 인근서 유조선 기뢰 피격·화재 발생 — 이란군 '위반 선박이 금지구역 진입 후 기뢰 충돌' 주장",
+  "en": "Tanker hits naval mine and catches fire near Strait of Hormuz — Iranian military claims 'violating vessel entered restricted zone and struck mine'",
+  "ar": "ناقلة نفط تصطدم بلغم بحري وتشتعل فيها النيران قرب مضيق هرمز — الجيش الإيراني يزعم أن 'السفينة المخالفة دخلت منطقة محظورة واصطدمت بلغم'",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Tasnim",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYVRzaWdvc21BY1hfRFJhTGJoRkMxSDZIZlhSUTNSZ0dsMzVxbWZQc0tGeTVJYW5NNEZXS3hVM2UxTzRseGdCS2pFVXpnQkN6dE9ZMXVXLWdvVzBuWmVoa3NfcUx3ZFhRaGxlNVJKTzJKaTJwM3ZWRUhJbFZnRUdHWFA0eDB0dzhNYjdfZGhPczZGd1Z6Ty1ndGJOY01DbDdCVWR3Q1MwX0hmalQ0NmMxOTlsNE9La1lvV1pj0gHAAUFVX3lxTE90VC1oMnNWNGNrTTRkMTlwcGo0eXczY0k0YWlCUzgyQUljZDFKY0JrSEJuenMyUEFWbXA0aWY4MWx2THFNeC11MC1fOThiSVh2Xzl2MkxJMlhXZUVJZ1ljXzVoOU0wYTdHNmxtOFhEWFF0MTN0ZzU3MGpuWEMxRC1nSHljcmV3RmhwRVN4UTFOcFVFRHMyYmt5aHRFQWRsWDFkUG80UU1GT0hwc1gydTF1VDBYbDNkazU0OVBtc1Z0dw?oc=5"
+   ],
+   [
+    "IRNA",
+    "https://en.irna.ir/news/86352563/Tanker-catches-fire-after-hitting-naval-mine-east-of-Strait-of"
+   ],
+   [
+    "Mehr News",
+    "https://en.mehrnews.com/news/250184/Oil-tanker-hits-mine-catches-fire-east-of-Hormuz"
+   ]
+  ],
+  "first_seen": "20261217-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-17",
+  "ko": "시리아 주둔 유엔평화유지군(UNDOF)에 이스라엘군 포격 — 네팔군 4명 사망, 국제적 조사 요구 확산",
+  "en": "Israeli forces shell UN peacekeepers (UNDOF) in Syria — 4 Nepalese soldiers killed, mounting international calls for investigation",
+  "ar": "القوات الإسرائيلية تقصف قوات حفظ السلام الأممية (أندوف) في سوريا — مقتل 4 جنود نيباليين ومطالبات دولية متزايدة بالتحقيق",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Gulf Times",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTDVTMXA4akFQalB1bndrX1VMWVBQUXdmLXVRRTl3Ym1Ta1lxTTFYQ1hTU0xWM09LTTFGMFBCQ3EtckZGTS1IMlRudFV3aWhSaThmSjllY1NoTkVWN2J3dTdOY3F1OGROc0xXMXZlRW1jVjVycGNTSkliVWlSbnNOOURZQ0NmY01tcGtOYW5faFJUM1ZOeXdBNnY3bGtOUzZoWTVzN0Q5d1lPMUxmU2laV2xkQ0NGcGJGUmZZVXdJZDFQMW1adllPNUtteHTSAdIBQVVfeXFMTWF4dUdaSkpxcVBvLTVEY0VvUHREZGNwR0Z4aGROT3FrelRNaE5ZcHdxUG13Q052ODNMS0tzTFhwdVQzR2RDWTVFbENxbVBlNE4zRnlXZWwwNV8xa3FzLVRjYW5PNmx0bmRleVBQZ0FtRjY4QzBjWUdaMHhFVnlxVUJUcko5TUNqN3dSd05lOGhMOHRTNjdsZko3VWRILU9ld0Nwbl9IMHhsT0N6VVF4YXlMbk5vWG1RcGl5TDlxQjR3UTNHSDA0eHlvcmRqZFV2czhn?oc=5"
+   ],
+   [
+    "Reuters",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZYZm5FOVlCNkxCMnMxcnZfWHF3bEpJTnYtWm0tbkN3bFRyUkUtTXZIb0pnRFdEM2pzbklsRlNaYWFkZUl6b243MnpGTmlzeV9QODhuVENLTm5KdWcydHhRZkhIMUlYZFZsVHA5eWJtX1I2VUdVa3hwbWJHOHpSMndQa0dUTllXOFIwQ1dkU193Qk03bUlkZzQ3c0NGQWdjbEQwVWpFemgxYl90U1VCUnpEeUR6WW9hcWpLYjZ6d2Zydw?oc=5"
+   ],
+   [
+    "경향신문",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wVW1lY0tETTEwVXU5WGhKY3p5bUJPZWUyakREeGFJVFZlYXB2bTlGWHNrSExtaThpMkhtZzlxVEN1REFPZWdSLV9KLWdYUUtGZXBhT0pwbkcyZDVXbVZV0gFfQVVfeXFMT2RYU3c1QlJMWjllMkNfSUVEZ0szeXlnOERBc0h3eWh4X0JYcEUyT2lzLUZrNk9mc2pxVjRzSk9Dd3lzUXdxRFBxMGtISzBDQ2hqV2Y1LVl2MWw1ZTZFcUU?oc=5"
+   ]
+  ],
+  "first_seen": "20261217-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-17",
+  "ko": "이란군, 호르무즈 해협 상공서 미군 정찰드론 격추 주장 — 자체 개발 전자전 기술로 MQ-9 격추했다고 발표",
+  "en": "Iran claims downing of US spy drone over Strait of Hormuz — says domestically developed electronic warfare tech brought down MQ-9",
+  "ar": "إيران تزعم إسقاط طائرة تجسس أمريكية فوق مضيق هرمز — تقول إنها استخدمت تقنية حرب إلكترونية محلية لإسقاط طائرة MQ-9",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-downed-us-spy-drone-strait-hormuz"
+   ]
+  ],
+  "first_seen": "20261217-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-17",
+  "ko": "이란군, 케슘섬 인근서 미군 MQM-170 드론 추가 격추 주장",
+  "en": "Iran claims additional downing of US MQM-170 drone near Qeshm Island",
+  "ar": "إيران تزعم إسقاط طائرة أمريكية إضافية من طراز MQM-170 قرب جزيرة قشم",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Mehr News",
+    "https://en.mehrnews.com/news/250186/Iran-downs-U-S-MQM-170-drone-near-Qeshm-Island"
+   ]
+  ],
+  "first_seen": "20261217-1530",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-16",
   "ko": "이란군, 美 해상봉쇄 돌파 위해 美 함정 '선제타격' 가능성 경고 — 이란군 전략연구센터장, 봉쇄 지속시 선제작전 시사",
   "en": "Iranian military warns of possible preemptive strike on US vessels to break maritime blockade — Army strategic studies chief says offensive operations, including preemptive action against US ships, being prepared if blockade continues",
@@ -1704,115 +1809,6 @@
    ]
   ],
   "first_seen": "20261207-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-05",
-  "ko": "UAE 앞바다서 유조선 2척 미확인 발사체 피격·화재 — 호르무즈 인근 오만만 해역서 발생, UKMTO 확인",
-  "en": "Two tankers struck by unidentified projectiles off UAE coast, catch fire — incident near Gulf of Oman close to Strait of Hormuz, confirmed by UKMTO",
-  "ar": "استهداف ناقلتين بمقذوفات مجهولة قبالة ساحل الإمارات واندلاع حرائق فيهما — قرب خليج عمان بالقرب من مضيق هرمز، أكدته هيئة UKMTO",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "The Peninsula Qatar",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdFNXYnRNai1jeEdCdDM0a2V1X2s3SUZKeU5RbGkxYzhoRkhvb1c0eExvODVZNE5HNW9oLTdfbHJQWTNLQmFXX1J4aXk5U0xJWG8wNVNpejZQTEkyaE1pWm5OWE4wSk52bnc3VjM3S29Da1NQdlhwZmJ6aUZlZDBQOGhyX1UyVFdHQUdYeC1VamYwQ0RWRmNwb1dsQ3dhR3BBb1NwdWphXy1lcXlHTFE?oc=5"
-   ],
-   [
-    "Al Arabiya English",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWZjV1owMGQwdHk2dnY5enhveU1tTE1RcHRweWtTYW5wQ3l5QTA3Wl9qWFFPTUo1bmdOc25IakVhYmhNa1N4MVpQcGd4eW1LRjNJdUh2THRjN005OG5xcjlQa2toZXp5aExHMElGQWZwNmNrcDk2bDJjQW9WeVNkWFlSRVVvbFJjUmNKNk1qbXVfc01hbWQ3N2tTVU9qdjFSbzZuUGx3cnZTMDJuUFFNSXF1QVJLeEXSAbcBQVVfeXFMTmlmY1daMDBkMHR5NnZ2OXp4b3lNbUxNUXB0cHlrU2FucEN5eUEwN1pfalhRT01KNW5nTnNuSGpFYWJoTWtTeDFaUHBneHltS0YzSXVIdkx0YzdNOThucXI5UGtraGV6eWhMRzBJRkFmcDZja3A5NmwyY0FvVnlTZFhZUkVVb2xSY1JjSjZNam11X3NNYW1kNzdrU1VPanYxUm82blBsd3J2UzAyblBRTUlxdUFSS3hF?oc=5"
-   ],
-   [
-    "KBS 뉴스",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43TUVjdVR5VU44WTNHdFExdUVRUmYtelNpdlNNTi1PQ0phcGZhZTh3cFJ3cHBVLWU0aFhzQ2xPdGxOY1pWMlJ4QkMxU2IxVUp2SUVTX1A3OHhLaVU?oc=5"
-   ]
-  ],
-  "first_seen": "20261205-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-05",
-  "ko": "카타르 에너지장관, 호르무즈 통항 차질로 수십억달러 손실 발생 및 라스라판 북서부 가스전 확장 지연 발표 — 손상시설 조기 복구 전망도 함께 제시",
-  "en": "Qatar's Energy Minister says Hormuz disruption cost 'billions and billions of dollars' and delayed North Field West expansion — also says damaged facilities will come back online ahead of schedule",
-  "ar": "وزير الطاقة القطري: اضطرابات مضيق هرمز كلّفت قطر 'مليارات الدولارات' وأخّرت توسعة حقل الشمال الغربي — مع توقعات بعودة المنشآت المتضررة للعمل قبل الموعد المحدد",
-  "q": true,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "The Peninsula Qatar",
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZlVkbk9fb0JMZmI3VXJKREYxS3U3UDRkdE9FZ0JaYXBBVE1XWWVQcDhSOGVLNHNZVkQ1aGo5VUd5d2lHaUtybUpETlpNNTA3bVRHUXl1QnV2aWwydnc1WnZBbnJ0cUtTVmhMUUwzS3BER1YtZ2xGeDQtdnRMdFJRbXViZmxMWEI5Ykc0OUxoR0hLTmJ6OVAwZFV0LS1VNlRzcEx1UmZmN25hRHlaLTlrek9EX2Uxd2FMSG5wS0ZyQUM2VFB3QWNN?oc=5"
-   ],
-   [
-    "CNBC",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMEJvN3FNQzZPWkp5QzkyOUtsa3pLbzlzdWpRbWR0YXRMY3VCWWZaX3V0VjVLV0JMN2g5Mjc1alJQSl80cGdydFp0OVhFMjlQWF80dGVNTHFiZDNhSVBZZDhKNm5USXZtUy1wcG11LTRlZS00dTJlTGJJZTJFUUtNQlNlSEo4eUNTVVE4WXl5LU1oSHBXWkw3TmxXLXY4ZXVtcUQw0gGoAUFVX3lxTE1xckEzZDhwZmZpX3NYM0NEbF9YWXQ5SFpiLTIzRlBsYjk2WGlRbDZZTFNENUtfYnA0WnZFUVRtcDZTbmFiR2pEaVp1d1NIMmp3Z3pDMFdKT0N4WkMyS0tPY200OGJQS2I1eGlRcnlrNnYtMHVoUU55WVZzaTFYTjZFVHpNdUZ5VTVxbnlCTVpfNzNaNUppYkJ5SDlsbm5YcWhic2FJXzA3MQ?oc=5"
-   ],
-   [
-    "The National",
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUzJrLU9UQnF5QjZaUXZxRWg5ejNUZm9tMnY1aVRETndmZXZmaVZGdXlnUC1FeDlMc3Vaekd6ZTk3d0tEVlNFd3dIRHJiRDBUMjY4cHBYYldsT0xxVTV2VnFWZ3d0emt5UURqbnFLMk5rbnBEYW51ZGY4aDN6aHc5dWozRGZTN3JoeUhHd244Z01QZXhVTU9jeGFMeEtoRmt6bENOcWhUb2tzN2ppUWI3X2hmX1FtbDN2QjBFMzNXdzdVOEhsTnFOQzk1aEw4TE9TVURWZW5SUWdQejRVVzdpbzhB?oc=5"
-   ]
-  ],
-  "first_seen": "20261205-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-05",
-  "ko": "사우디 파라산 항구 부두, 후티 반군 공격받음 — 사우디 인프라 겨냥 공격 격화 국면",
-  "en": "Saudi Arabia's Farasan Port marine pier comes under Houthi attack — part of escalating strikes on Saudi infrastructure",
-  "ar": "تعرض الرصيف البحري لميناء فرسان السعودي لهجوم حوثي — في ظل تصاعد الهجمات على البنية التحتية السعودية",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "The Peninsula Qatar",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcnJjZkdMaFZWblR2Q1d5SzZNS0FaMXJDNF8xRjNQYVNHakZYc1UxX3VqWkYxQ1FUM1Q3X0o1bmFkZERsNi0yQXNickRxV3ItUkNQUzVoREdGanpONE01TzdWLVA4SU9xWENnYXNRaDNFLU03YnAtVC15RVoyTzdIbmZidWhyaHdBTTRoOTU3UDUxQ2xvRy1XQmNPZFpnQWZxSDN5dmFtWGoxM0laSmxHZTVKbExuZ2R1NHRjU0hra3g3THo5UDFYUXdn?oc=5"
-   ],
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/news/Houthis-strike-Saudi-Red-Sea-port-attacks-kingdom-infrastructure-escalate"
-   ]
-  ],
-  "first_seen": "20261205-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-05",
-  "ko": "사우디 주도 연합군, 리야드 지역 겨냥 미사일·드론 요격 발표",
-  "en": "Saudi-led coalition says it downed a missile and drone headed for Riyadh region",
-  "ar": "التحالف بقيادة السعودية يعلن إسقاط صاروخ وطائرة مسيّرة كانا متجهين نحو منطقة الرياض",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Al Arabiya English",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUnNyLUozdXM3MFNjZkYtZzVJRFgtcVluLVlJbnRkbHhBZU9sV2I1ZWZELTNUWDdlVWhBdTNMdnh3QWFnUUtuNDhNMFU4T1phdXRCUGw2UFgteks0cVJ5Rl92R0pjbFBSVm1sbnMtN1A2aG13ZVBfUzhlcDQ5N1o0VkxBOFYzSmY2V2toY20wYVJzY0czc1J0X3BKYzBpb0ZGdkFjZ3ZMbTlTbEE0ZktybU56YWhQQlpNYVA2etIBwgFBVV95cUxNVVdjVGxnbF9kOWV0azZMTG1QUy04SzZ3S3lQa3BFaWFqVWFGOFFYYUMzT1ljUjVlT0t4UVV3YWlmLWJaMGloZ3ItZGxhdWJXMEp2emJieENodElzOXh1b0pxcDBwZzBQaE9QMWJ2VTlBSkd1NlRGSGg2b0h2XzNVYjBaNUx0ZDA4ek0yMEo4cG8zd1FMcFJEcVFqVXkyYk5Fb3hHNW82T1l3OHkzejJZbWlGX1JCaU1ZZFg5VWM2OWEtQQ?oc=5"
-   ]
-  ],
-  "first_seen": "20261205-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-05",
-  "ko": "이란 IRGC, 호르무즈 해협 인근서 미군 무인수상정 나포 주장 — F-16 추락 의혹과 맞물려 긴장 고조",
-  "en": "Iran's IRGC claims seizure of US unmanned surface vessel near Strait of Hormuz, amid questions over F-16 crash",
-  "ar": "الحرس الثوري الإيراني يزعم الاستيلاء على زورق أمريكي مسيّر قرب مضيق هرمز، وسط تساؤلات حول تحطم مقاتلة إف-16",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-seizure-us-unmanned-vessel-questions-mount-over-f-16-crash"
-   ],
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMi1wNBVV95cUxQMGMybVNnNEUyT0htNVVGQ3AwYW51QXRnOTd5aW96LUFUa01pWERIMUhvakNUVG9PYWtRaUFWeDRaeHFuMUtSamR5WEszalZRNzFENndnM2xfcnhGd3llRUVoRjR1Qk9JOHVnNlVPNzFJTHlwRmVzZGlnVkEzMEJHVGNoOWxOYzR6RVBnMjBwSFdjQ3A4WVkxTkpSaUhmSDdVTkhuLUFQbU1sckg2aURWVUxvLTdWa2lPVGx5U0xFeTJ5YTZHNnVsY3lJdnZ2dGNKNmZKYm1sY0tzRVZNcmt6bVgtVTBoWlBpR0Jvd3Y1LXZtWTZic3hacG9KdkN0R2x5aVhDSHdjdk1sSXFzbUgzX2xkSWd2Rm9MMGdwTDZKdE1fOXZJaGg3ZDFMX1RTdkJ6Mmk4d2Y3Z2h3b2xwemF5RHRZMkNBdndLZ2xLdzdseU9WRmVENmlGSmpsVDQzWHo3YjAtZUtCSHFEb2hoQ19MLXZrME1Ob2x1cEpwb2pTNm8wWmVVVjI1emJTOU8yd00zRHpuUFBwRnBJN3A4eGEtV3VqdERtSk45Y29PMVd1RndtMU9aYnJFVTJkdU5ENVAtT0lIWHo2UFpleEY0QUJwZVFBWXVJWHM?oc=5"
-   ]
-  ],
-  "first_seen": "20261205-1530",
   "status": "pending"
  }
 ]
