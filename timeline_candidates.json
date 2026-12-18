@@ -105,6 +105,48 @@
   "status": "pending"
  },
  {
+  "d": "2026-12-17",
+  "ko": "호르무즈 해협서 하루 유조선 8척 피격 — 개전 이래 단일 최다 기록, 기뢰 충돌로 2척 화재·침로 변경 발생",
+  "en": "Eight oil tankers hit in Hormuz in single day — record daily toll since war began, two vessels caught fire after mine strikes",
+  "ar": "استهداف 8 ناقلات نفط في هرمز خلال يوم واحد — أعلى حصيلة يومية منذ بدء الحرب، واشتعال النيران في ناقلتين بعد اصطدامهما بألغام بحرية",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY0NvTGJjT1NkcWRQYXRvV3hsd3I3VVFJRGhVVUlVM3VSS3RRUnk1OGR1ajNYRl9LY2sycFdTeE1QaHNqdy1OZFR3TmtpckFibFZyT3pqdXRBWG82b2N5akhKeVlRZzRIbThZeXhnR1lRSmFFTXVSMHRfVUcyNkRjMnpXbmliejkxZHhtWDkycDQ2SlRpUk5MQVVwWncyZ08tV1BxbjhuMEhoLTR0YW80bThScUZpdmQ0U1Vv?oc=5"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5"
+   ]
+  ],
+  "first_seen": "20261218-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-17",
+  "ko": "이란군, 케슘섬 인근서 미군 mqm-170 드론 격추 — 전자전 체계로 요격 발표",
+  "en": "Iran's Army shoots down US MQM-170 drone near Qeshm Island — downed using electronic warfare systems",
+  "ar": "الجيش الإيراني يسقط طائرة أمريكية مسيّرة من طراز MQM-170 قرب جزيرة قشم — باستخدام أنظمة الحرب الإلكترونية",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "IRNA",
+    "https://en.irna.ir/news/86352691/Iran-s-Army-shoots-down-enemy-s-MQM-170-drone"
+   ]
+  ],
+  "first_seen": "20261218-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-16",
   "ko": "이란군, 美 해상봉쇄 돌파 위해 美 함정 '선제타격' 가능성 경고 — 이란군 전략연구센터장, 봉쇄 지속시 선제작전 시사",
   "en": "Iranian military warns of possible preemptive strike on US vessels to break maritime blockade — Army strategic studies chief says offensive operations, including preemptive action against US ships, being prepared if blockade continues",
@@ -1764,48 +1806,6 @@
    [
     "Tasnim",
     "https://news.google.com/rss/articles/CBMikwVBVV95cUxQeVN0OXFJRHhmbzh2NENoZ1lGcVBEd0ExMVVidXI4ZEJUX2pDbDhOX3psNEtfbGIyUUhNeFVTVnh6NEp3MDUzT05QZXlacE4xTmt6RGlfT2FBbG1wNmJsdF95aFpRTVl5eThYRDJyX1k4NGw3akJvekJmWEt6X0lmd0Q2dm9laWR0cFpJa3lXb0ZmZXNCRGFheHlkdjY5d241TXdmOFNwSVVrX3V0eW1ETEJZWmhCSGphTU9IeHhfU1ZocC1iMEFjM3Fuc3dIaEVoZ0Z5SndBOE14M2s1UHhLM2l3bFJqREotRWJKYlRJMHZnNzZOSGtCbnY5QnZRNF9faDNRQjhXWWgtV0JXS1NFZlEtYUs5SFFnTHhDdnl5UmxDY2JZUzc2ZW1LZWhvcUtLTHBuemUzWjR0UnU2b040bXNEZHplWVVUQmRpaktMNk5qZ3hqYUZIMlQyYlA4YTFGZUl1NUlkSEFKUEdNZGh0Y01fcWYwVk5WNEdQSjl4MEVPWEFCUDdWR0NPS1RjaVRiVnR2UDF5bDVOcmJFS2NBOEhyd3FPSjZiSzc1am84QnQtYkxvNmVNOUNNX0tIU0FGR2gxMW1MdmlQaFY5cVNIX3dhLXl1cW9YYmxlWnViZGwwdUR2SU01YUZRMVFUNmVkSFBiWTlQTWwyU1RRUmFaZzdRaS1Ma2ctOG9CWTA2TkpycjlpdWltV0hyVVl5R2daQXJLZnBLY1BKMWlaWWRQd0ZOWkN4Z2x1VXlpNG9oelkzUFpNWTlFOHU3SlpIREdNWWJ0ei0wc0ZCUzI2Vkk4eUZscU5wQ0FTaVJkZVZ5Z1BXQl9tcS1hWWZCdU0zSzV0VGozUGdNSnk3QWR0RTd1b25hTdIBmAVBVV95cUxPMlBsOE9EV3EtSThGSDQ2UlZIM0dndEM0azluY0ZVdm1lZWZVSlBwVDlVSVJPMnJwUFFkRHktbEdpWHo5TUw0WWZzbnNCaFFJek9Fb3lTMjI1ckx1ZDdidzl2RnJ6d2gzWjJieHRXVU1VdVUzUDhHZ2FaMkJITldyaGNTZzVsZXk4eldNa3F3ZjExYlF1WWNVM0pDX3RSTTRwR0Y2NG5tN0pUQmZWMzQzVEJUVGt3Y1YtcEpmS2ctbXA4VVJkYVowT0NtemNzVHFZczZLUnNCaXpjS3NzWFdZM1h5RWI0VTI0VE9hRnVNSnk4dHYta2FYcGVpdWIwaWZXWGZVTjNnSkk4Ujd5QkM3NHFySHlVS203Q1VZZGcxMzlRaU92SXpqa0xIczNfd2dQU096RTY0cF8yTWROazY5cUVsdWtsZ1J4aWF3MHdzNVppM1M3NVdzemozOE5OZ3NsQ3Y0RkVSaGN0Z2RsMjdKZ3R3MG0zWE4tcUtrRW10Y2ZaSGxKcVg2VFNDakZkUmdlU1FpR183NGx2aE5VTklRQ1BxSWFlYTYyb3lrNWdZYjZPZEc1MmNDN3NaNml2VlVQeldLVkZmemN2NFBWMnkzMjA4b0hQRkNNY1Bpb2RHX21xUU1kNHN5U2U5Wkw0RmNkVmQwNFJmeXdMMFI4eEptOGpkbE1LSzdGdG5PRC03OHhsZk82R3k5M3IwMURJS2NxRnJ1TDl1WmNyTWlET1ljSUJsd1RZOHpFZ1NHc28zRksxY05vSW80RUZheFhicFRWZkNpOHhadGRIWHo2YTcweXg0bnZhZ1NXSWxUVEIydDlMY1hyZWh6T1d5NUxoQ0dVZWg1V1VWME5vb0RBLVVRWjBBUDB6ZHNu?oc=5"
-   ]
-  ],
-  "first_seen": "20261207-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-06",
-  "ko": "UAE 해역서 인도 슈퍼탱커 등 선박 다수 피격 — 주말간 연쇄 공격",
-  "en": "India-flagged supertanker among several vessels attacked off UAE coast over the weekend",
-  "ar": "ناقلة نفط عملاقة هندية ضمن عدة سفن تعرضت لهجمات قبالة سواحل الإمارات خلال عطلة نهاية الأسبوع",
-  "q": false,
-  "verified": true,
-  "confidence": "med",
-  "links": [
-   [
-    "Reuters",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjdlTHo4X3JFLU5yN1VpaHUzNjJhWWxGbmhWTDZBeXVtUE5kWXNnSkVXeFFGcC1mMS1YLUFXa2EzdnFSMThQN2l5ZzFkOUtYWE9sOHFudmF6VjJsY1JXa3REMDFWb2NERjZuNmVkY3hieGxaN2xmWEdSclFLekxhekxWT3JJVElVNFg2dDRHSHlvSHB2ck84cEVDaEdSa2FpUTloU3gwNW8tNF80cVE?oc=5"
-   ]
-  ],
-  "first_seen": "20261207-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-06",
-  "ko": "이스라엘 가디 아이젠코트, 비상연립정부 구성 선언 — 네타냐후 실각 초읽기, 47석 소수정부로 의회 승인 추진",
-  "en": "Israel's Gadi Eisenkot announces formation of new emergency government, set to unseat Netanyahu — 47-seat minority coalition awaits Knesset approval",
-  "ar": "غادي آيزنكوت يعلن تشكيل حكومة طوارئ جديدة في إسرائيل تمهيدا للإطاحة بنتنياهو — ائتلاف أقلية من 47 مقعدا ينتظر موافقة الكنيست",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss"
-   ],
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss"
-   ],
-   [
-    "Al Jazeera",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbW9FOVFxQ2VMdUdXMDMxbXlIWTMzWm53SEh2UElLblp2c0RsaEZaYzA0R3FHQzJoVUYwSUdfSy1leVNXNjhLb2F1OS1OZGwtVERwRXRZbERuNllNNS1GUUpTcjlkWFZKR3JDZERVYi05c2VNZTVfQkxKbDF2clRBYlo1bV93TXFKeTFreDRwSVBBR1lxSlJPamdIalbSAaIBQVVfeXFMTkowOG5sNkxzQVBtbTNHRmNjblBGQW5jWDl5b2xfV0hQeW5sUGdCV3JtTVNrcTE5ZnR5RW9JWmJYYjlmVE9NZ05rV0xoLUVRcXVWd00tYXZLcGI1dG9waGhyaWlrYm16NGg1ZndvbFZtYV9ieGxkSDFwRE81TG1sTElJN2xYa0cxRENGdzBnRExfR283a0VxUTRaemVuSjZUaDVn?oc=5"
    ]
   ],
   "first_seen": "20261207-0700",
