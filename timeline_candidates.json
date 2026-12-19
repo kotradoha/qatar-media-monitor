@@ -1,5 +1,22 @@
 [
  {
+  "d": "2026-12-19",
+  "ko": "호르무즈해협 피해 집계 갱신 — 개전 이후 선박 200척 이상 피격, 선원 27명 사망(Middle East Eye 집계)",
+  "en": "Hormuz toll updated — over 200 ships hit and 27 seafarers killed since Iran war began, according to Middle East Eye tally",
+  "ar": "تحديث حصيلة هرمز — أكثر من 200 سفينة تعرضت للهجوم ومقتل 27 بحاراً منذ بدء الحرب مع إيران وفق إحصاء ميدل إيست آي",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/least-200-ships-hit-hormuz-27-seafarers-killed-iran-war-started-report"
+   ]
+  ],
+  "first_seen": "20261219-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-18",
   "ko": "이란 동부 자이르쿠흐 금요예배 총격 — 심리질환자 총격으로 2명 사망·10~11명 부상",
   "en": "Shooting at Friday prayers in Zirkuh, eastern Iran — 2 killed, 10-11 wounded by shooter with psychological disorder",
@@ -93,6 +110,119 @@
    ]
   ],
   "first_seen": "20261218-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-18",
+  "ko": "호르무즈해협서 위반 유조선 2척 연속 기뢰 피격·화재 — 이란군, 동쪽 해역서 두 번째 '위반' 유조선이 해상기뢰에 부딪혀 화재 발생(WSJ 보도 '12시간 공포' 사건과 겹침)",
+  "en": "Second 'violating' tanker hits naval mine and catches fire in Strait of Hormuz — Iranian military reports blast east of the strait, following WSJ account of a 12-hour ordeal on a struck tanker",
+  "ar": "ناقلة نفط 'مخالفة' ثانية تصطدم بلغم بحري وتشتعل فيها النيران في مضيق هرمز — الجيش الإيراني يعلن الحادث شرق المضيق، بعد تقرير وول ستريت جورنال عن 12 ساعة رعب على متن ناقلة مستهدفة",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "WSJ",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXFNUDkxdVM2MkdKVDRpR3JWSlVfWlVneXRWUHhoTm96NldBM0NKbVlYb3lDS28yb3hlcDd0YmRsaHNvU19EQXhkelNLdkNwZnhodWFQekdmYW9YRFBnVnlhVVQ2VDhwdnVUNEFVTFlPRk5Kai1RN0FMX05RTDFtNVRVYUJpczB5UE5VZ0t5RFlsMDkyRjNUNVJXT3AwVFctNU9UOGd3?oc=5"
+   ],
+   [
+    "PressTV",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVpTWFh2eWtyYVhndEFYUExlMGFiYjJhS0M1NWkzRGFXVUpsdy1YY1NQYXp0WXJRMzd6dktxeUJtaEp6R2R4VjFPUlNRY2FlZFpGRGFPeUphcTNlS1g3Z3lZZU9sN3lzZmt4aDhwYm5Ua1ZWb3hCbDJ6d1kydUptcGI3LXN5TVJGVENCRXFad3dmdXcxZUZ1bW1VWWRFeUZOU3lpdE91aHg2Q2pqUzhZcmN4M0k3UTVJYlhVNGlxWjBwUzdTOEE?oc=5"
+   ],
+   [
+    "Tasnim",
+    "https://news.google.com/rss/articles/CBMiugRBVV95cUxOQjBFSmtxdUF0UnpSenlyb3QxQWpkVmdUb3pzd3hTQ0xKOXNTZDl1dXR6dkhXbUdCbXZiUTBVSTJEbmFTSThiUXJYNlVySHdTX1FmUWdfLVNadmZCUXE0cFU0WnQwZ3ZBWFZUZmh0R1lUdGZzQkNSY29Ga2s4Nk5ZSHg5TVZ2Mng2YV8tcWEtUXVZMTVYR0NPOGlheTNsVUZrOWNhNHpaWllNOEJBTkJNdjBLeENWSmZ6cFFTUWlDR2hNYjYwQlZBTEZJQzJBU01Ic0hZc3VrUDUtMFUxd1B3cVlzMFp0QUs4VFZCOXhjTTJrSFNrRzhyakgwRTRRcFhKZG9kZmtySU9SMllfWFpLNFVmYUxSTWdMRHhoLW1IeDB6bVM2TGplaVRVRHdCUmx3NmQ4RW9Sb3YzUmtVNWRGaTBpQ2dZSU5oU2tieUR1cVI1OTc2YlhobnJSVWpIRTJGODUzYzhJVEFrdE5XSlFGU3lWck5WOTFyX05oYjR0ZWNtTXZLSGZNb1ItSzAybTFUTnRfdFNQQnF1RlNYU09WdTREUUhxZkduSnhKRW8wSTBVeXUwd29JNGRxU24ya2RITXh6ZzZMM1VIaTBhZnZPM2NnWWs3YjUxYXdxcHZueF9HMFdPYzNVYUxZR3hwRzh3OFYxWi1OU1pOdDdrN2w4aEdqeXhjSXZYSlZQdWh4NW1LUF9ycUFHTVVHbm0xbExDbHF5cXFSeGhvRlEtQnlaRW9wWHZmUEd6U2fSAb8EQVVfeXFMUHJobkpCWTRKVTZKSDZ6cjJHN3ZaSEV5aHlNLWUzZFlxU0hBOUFhVHpuRE5CbzZEbnRKYURYYTNNRXdJYzcwSlNlMmVBU3hUQlh2SWNJNHljOW1LMHVYZmo3M3ZyUUhBV3dLME0tbXlLRkpEMnpSYlcyNVBfcDZ5Yi1kRkh4dk85b1ZuTWppaVJyZk5qWkt6Q3YwZUhVNlEzMTJZYnBMb2l1alVfY0VOOXBBNWhjMnkxOHkycXlkclA5NjJVS21KVTVFaU9VbkVYNWVjd2JLV0lORkQzQkk2bGZ0UWNqSXBIekxFdlotQ3VQSnpfcEloQkhINDVnRVh6V0tIUDJZU3d0T1Q0Y1Y2aS1aRHVEQzFrWXRlOW9aX3lVSmFmeGNNQVRZWFFPWTVUb3BtczFmaFBCUWN3MEt1cHlfcEE2Q21ySVhwSVhZbkVUTTIxQVdSc2ZUdnZ4QmlCWEZzMnpldG5LRW9IS2t0MzdMNTdNOWFwMUF3bTA2WmxRUnM3a250NTdleW1fbTJXQnVkYkQzc1BtanVkSHh1aXd1S18wS1FWclcwWjk5VmcxYWgzei1PdENnZjhSdXh3aDNucVZnbmV6SVJGVGZwOTBJNk5JVWV5Z2Z2ZFplRVBqNmJ3elVoaF84dTRydG9pV0RBdkRCLTQ0a0hnV0tCaE5RUVJaaTVPdjFoRmNNOU1xRWtLNkY1a3lZazJmQWZaMXJjMndPclZ2NFMzTFVnN2M4YXV5cHpOcG1YcmJ1UXc?oc=5"
+   ]
+  ],
+  "first_seen": "20261219-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-18",
+  "ko": "이란, 호르무즈 무단통항 선박 제재 해제 시한 12월31일로 제시 — 연내 위반 시정 조건부 완화 시사",
+  "en": "Iran sets Dec 31 deadline for ships that crossed Hormuz without authorization to rectify violations, hinting at possible sanctions relief",
+  "ar": "إيران تحدد 31 ديسمبر مهلة لتسوية مخالفات السفن العابرة لمضيق هرمز دون تصريح، مع إشارة إلى تخفيف محتمل للعقوبات",
+  "q": false,
+  "verified": true,
+  "confidence": "med",
+  "links": [
+   [
+    "Tasnim",
+    "https://news.google.com/rss/articles/CBMi5gRBVV95cUxQZEQyTTJiQUVwYlpxcUxlaWpVVWpRMlkwUUQtSzRZc3M1eWZWN1BlT0JHNW9KUXRnXzFrUEttSlItb29ROWJqcUVFcFY0TWgyUDc3WmNzUVpaemRpc095U3RkdEowbkhLOUNkNEYxSkRXSWl4ekxmQkFwVVFSc1dKQXhETGcxTDlldTBycHVZOHpnb21xc1ZaLWlNMENSUUZhRTBPNTRFdVkxRWx4NFBnMjJtcTFUM3Ytc3I5RmgyOVlHUDJuM3MtaFBUYkMzcGFxQjMzVXRwSEhwMVRESE4zQ1IzZ1FGY0oyNks5Wm5Fd0g0UWxScTZ1VTJDb0lhSUNTcE9OSmZBdGVNWEM2UmRPNWZmX0ctMmYzcUg2Z0Q1QzQ5Z1ZXdXh5dmVZb000LVRlR3dvdW11ZjRnRi1NWnlScWUzWUVqT19na1FlcHpuNm5QNVBOUFR5V1F2TzlyVU14M25QbThydHZXaFZzWlROT1lhR2pMZ3kweTBnalhYaVE1MnFzZkN1OVdIeXE2QmMyTDltaTF3M0lSTlphUENuZ3hiZzM3OTBWWVA3NUJVMFVqNjdsUXJzdklpYktmNXBPQ1NHbm8tRW5HZHFocFN0MlVLUmtNZzBzRUtVclh0RC1Nc0x3SW9MMHFMUEJhRkRmTVVTeUYtR2xNdmE1dWJFMVBKRWlnZ3F2RU0tMVZxb2oxNC0tSXRYMm9RaFhraEJ1RlRCRU1HM1lQUTV0VlVLbDRxZWFoZGVqQTVlNWptUl9jdUdxeFpVeUpWUWZMMk1EZi1WX0FHancyV212MC1IOVV3RFNEUdIB6wRBVV95cUxNaEQ4d3NPanE2U0lFOWJwTnU4b3ZYbVNBc3Y5d1pvdXBoNkQzWWN5N29jQkhVb3FXdkFoWFhIZkppR2oxenFGb0NkTnA2SWlGZFo3X0VScGY0ajlldGpSM005VHR5M3FxQzVvZDdVLW1pUm4wbWtKb080TzA1bllYN0hvN19qQ0dibWQwT0gxY1ZQcXducUYydjdKbVBBcWRoRXByUWE2ZHJNNDg0ZVRlczJUUVdnUXd3aUpVSXNKOWxuTzNzM3o4cVRReUhYVzl6MTdOVkVub1gxbE9NdkRMbDhsZ21YYnNhU0xsMl9iX014bm12amxGZ2ZBS2pFbVVtdUoycnpfM1Zmem5VbkZjWV9uRzVtMjJlSTJ3U1I5REp0d0Vpd1NuMk1Ydll1WGpmQVRRT1R4Njd0NUJrQUtYYzFHMlRMOTlFbkJmWklrd3hGZkcyRlJuakN4RUQwTmZMN3VMM3R3dUxNQ0xORGtGb3RER0VuWm1CM3BiSDdoTUF6a2RzemFObmVlWkRWQ09SdFZBQ0J2OFZuUkZ1Rk1tcUU0NERtOXdpQWM5Yml1UEFrYzdjS0Vqci1EajNyYlNOOUVCOG95dDBtY1NfR0luTXdGc0YzdWtPZzJsZ2laUkQ3Ukh0dlA2WDlrazRObDZpcXRVQ09sVWE0NFFjLXNKNExzMzJWUlZlZ2xBQnNZcEZtRzhTdmRfdFM0SXZWYTRPQ3BScG04bWtvSzlJaUktajZpUDR6dE9MODhYVlltY05aWl90T1VWMWZ5MjAtR1ZYQl83Q2FXMmVrNUdhV2dLekNnR3JoR0dxMHNZ?oc=5"
+   ],
+   [
+    "YTN",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PWHR5bXFuMFlqcDBQYXotbDBQaHgyZ2g5TW0wTERvR3FIMGotbW55Q0pFTWd1em1pVXBVTFlVRWc4c1JNVktlaFYxN1kzM2pUUWtzSHdpbUR0RkREV1E?oc=5"
+   ],
+   [
+    "파이낸셜뉴스",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QU2tsRldnbm04cFJENVoyOXJEX3hiM3ZQZjJkZ3VvYW9Fdlc4bHprMjZ6SmVyUmVNaTVMSmdXY24zenRldEtKZ09VQTZOcEtucldJU1V4OVU?oc=5"
+   ]
+  ],
+  "first_seen": "20261219-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-18",
+  "ko": "UN안보리, 레바논 유엔평화유지군(UNIFIL) 약 50년 만에 철수 승인",
+  "en": "UN Security Council approves withdrawal of UNIFIL peacekeepers from Lebanon after nearly 50 years",
+  "ar": "مجلس الأمن الدولي يوافق على انسحاب قوات اليونيفيل من لبنان بعد نحو 50 عاماً",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss"
+   ],
+   [
+    "AP News",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1SSDh3dGE3Nm1uTldwejA5eTYteGJUR01rdjJYX19kTTlQbTV5VXNCd3JVbmUwbUthTDZyX3NWYUtZT215RkRlWHFqU0h1RXpjVmdfSWdNdVR2bFZ1V2sxT29mdmp6ako4MnA5VjVQMk9aVFVjakJsNlNwMnFMTnc4cDc4UHpubmNOWlJLakk3UWlWMkltTi0xeklWLWREYkd0WFUwVkNCQ18zemllOG1lOUF2b1Z6OU92Tw?oc=5"
+   ]
+  ],
+  "first_seen": "20261219-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-18",
+  "ko": "사우디·이집트·파키스탄·튀르키예·요르단, 역내 긴장 완화 위한 공조 서약 — 공동성명 발표",
+  "en": "Saudi Arabia, Egypt, Pakistan, Turkiye and Jordan pledge coordination to de-escalate regional tensions in joint statement",
+  "ar": "السعودية ومصر وباكستان وتركيا والأردن تتعهد بالتنسيق لخفض التصعيد الإقليمي في بيان مشترك",
+  "q": false,
+  "verified": true,
+  "confidence": "med",
+  "links": [
+   [
+    "The Peninsula Qatar",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcUFMWklMTWFHZUdPcXRKbHB4aW5SdklrZ1NIdURKRXNPd0lpRVRsYnExS0VyQVpYTTRXei1PUWlYMFQxTW9pSmtFTTYyWUhHRDNaSE9JMVRnZGF4Nmo3dHY0bXh5QmdPeHZzRTZBZlNHQUJxSlpnblZZa2RjYlBKbkFSX3ZMZ21rMjAyTmpCYk5GMWozajVVTGFpV3RBUFRCSnRJVHVlX25GaWk1NTdaeThxaG5aX2xUS3VvOGc0Ry1MTUFiekcwTUlibzhFMW9FM2ZaSWpxM1ljQkxSQ25GX3FB?oc=5"
+   ]
+  ],
+  "first_seen": "20261219-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-18",
+  "ko": "트럼프 행정부, 의회 우회해 이스라엘에 약 70억달러 규모 무기 공급 추진",
+  "en": "Trump administration moves to bypass Congress and advance nearly $7 billion in arms sales to Israel",
+  "ar": "إدارة ترامب تتجاوز الكونغرس لدفع صفقة أسلحة بقيمة 7 مليارات دولار تقريباً لإسرائيل",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/us-representative-accuses-trump-bypassing-congress-over-israel-uae-arms"
+   ],
+   [
+    "Reuters",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5"
+   ],
+   [
+    "The New York Times",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kSERGaXFCbTVGUnp4X1FHVExLVXhkdllIbUY4aFdySlQzZGttVmJsUVdSZl9paUZ1bFFON1Y3MzZnZUJkNnRiYmNwajNpU0hsNXhMZHJDZk5sOE05UXlZSUI1MVFsM3NaU0ZOQlVhb0FKTnR3UFVuY1RQZS1XYTQ?oc=5"
+   ]
+  ],
+  "first_seen": "20261219-0700",
   "status": "pending"
  },
  {
@@ -1663,148 +1793,6 @@
    ]
   ],
   "first_seen": "20261209-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-07",
-  "ko": "후티, 사우디 수도 리야드 알파이살리야 타워·파라산섬 발전소 동시 타격 — 카타르, 공격 강력 규탄",
-  "en": "Houthis strike Riyadh's Al Faisaliah Tower and Farasan Island power plant simultaneously — Qatar strongly condemns attacks",
-  "ar": "الحوثيون يضربون برج الفيصلية في الرياض ومحطة كهرباء في جزيرة فرسان في آن واحد — قطر تدين الهجمات بشدة",
-  "q": true,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Gulf Times",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEdBb0J6NTlSR0pNOEphejhrc2RmY2lnY0xGOUhvNGJOMUNmbVNEZHNDUjdmOUpSSVRUQ3VYYWNWZGl0MXltU2kxYWl6M2FnbmNuMEthQVFkX3dnTGxNUjBPbHNnSE5GNmJOb0RFdVdvN1NqcTRVUDhKb2lVcTI0Ri1hVFhXa29JUzR1dmNsLXQ5alh5aXJmcS1oZHJTOXAxcVHSAacBQVVfeXFMUFgwejdxVldubF9aa1VJM0R5a2lXSUkzbGFwVzhqQXBEUE9HWFczTDFLYkVwd3R4UC1rMWs4NXRzZDNRV3pEaTlZbXc1b1hOdENDcFo1cUthTTQwbzhUVE5sekdEM3d1RmRaV2F4MjRFR3V0OFZ6T2g1WDlMcloxNlVTYmMwQlB1eEJReENtMDNLcVFLTTgyczR6RmIzeWNSTW5hSFl3Tmc?oc=5"
-   ],
-   [
-    "Gulf Times",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZHBObm9HV2lMV2NEbmNDRUdjd0VwT1hBbjFDdDlXUmxhYWZMS3VZZ29PYXVGNmoyVllMSWFrOGQ1VDJlcmJiS3o0clpIMDFCQU9fRHpfdUlOcmhJOGk2cXNhYTB5MFRMZ18zTHhsblJWX1o4WGtqRnVscEZWdmE2cjdiclA1bnFJTEFJd0pFY2UwbEllTHVubHdFdU03a3F1Q0djNnBoQ0RvYUlOT1d6emVDb2FmYk9DbGNOenJpN19NV2VpRm91SEljMnFZeDQyYXJnZFZn0gHbAUFVX3lxTE9saU4yakw1U3BUM2lFTEh2Zm5yWGRCNkFjNlNqZXFLMlJoclRNOXV3eERKUC04LXlEbEp3SWlIWXllcktvV0tTQXFlWW96MkhKbjVnYlcySVFSX1J1UmlkcHhmRzFWOWR1c1UxdWNaaW5UMHFkaUZPZnJ4aG5WMTllYTVzNjJURUV0UnJ6bHA2a3M5ZDRfSElneGpmeGtSRFZRZzhVU3dhTTNiQ0hBQWdESzF2TlVFSWp2SEt2d2c0QVVUMjJEcnlaZEV0LUxKaWItcU4yZWJ0N2FoTQ?oc=5"
-   ],
-   [
-    "The Guardian",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNSaXpGLUw5RnNoWmhUWmZQQmNIRDlzR0M2ZHVnQTB2cUJZb2NHLVlBcHd3MGlMcEJLZS1rV1N0RVJ3XzRXUHdicXBqTFp1QVdyQl9XY3gxV1JDTnkwbzdvVWlIQTNEdmoyQmMxZEpqTjVJcFlEWl9zOGdqcHBwZ00yN3ZXekN3S2NEY1JrME1EclhWNFc5djQtTW5FeUs0NEVONlRtOXJNMXJqb0FCa2U2YXVfaEhINFU5LWVEOTZKSGxHV1lTMjVKMmI?oc=5"
-   ]
-  ],
-  "first_seen": "20261207-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-07",
-  "ko": "이스라엘 야샤르당, 아이젠코트가 미·이스라엘 합동 대이란 공격 지지했다고 주장 — 카츠 국방장관은 '정부 구성 서두른 것'이라 반박",
-  "en": "Israel's Yashar party claims Eisenkot backed joint US-Israel strike on Iran — Defence Minister Katz counters he rushed government formation to prevent it",
-  "ar": "حزب يشار الإسرائيلي يزعم أن آيزنكوت أيد ضربة أمريكية-إسرائيلية مشتركة ضد إيران — وزير الدفاع كاتس يرد بأنه عجّل بتشكيل الحكومة لمنعها",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-backs-joint-us-israeli-attack-iran-his-party-says"
-   ],
-   [
-    "The Guardian",
-    "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
-   ],
-   [
-    "The Times of Israel",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNU5tTHdyM3VuXzA5VXR6d01uWEJkRFNMaldZY053SzF0SWtodjdmZDhwSnppdGdxUmdSbVFsbHQ3ZmJyV0N3S3JSYlVvZnM5SG5xT2JYV0xFMDR3WXZPYlZoeG9VSU9wZV9lYUNNNWp0b0xNQzRmdzlBYzRjSWpxaV9pYlFNejJJWjc5NWFiZUYwNkdnQjRtQTRydU93R0hNd0ZSOHNvWkl4Mlk0WEFSdmpxWUc4RDBTelhlYjVzc2NqTml3UWlDNQ?oc=5"
-   ]
-  ],
-  "first_seen": "20261207-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-06",
-  "ko": "호르무즈해협 동쪽서 유조선 기뢰 충돌 화재 발생 — 이란군 발표, IRGC는 유조선 5척 폭발·화재 주장(미확인)",
-  "en": "Tanker hits mine east of Strait of Hormuz, catches fire — Iranian army; IRGC claims 5 tankers exploded (unverified)",
-  "ar": "ناقلة نفط تصطدم بلغم شرقي مضيق هرمز وتشتعل فيها النيران — بحسب الجيش الإيراني، بينما يزعم الحرس الثوري انفجار 5 ناقلات (غير مؤكد)",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "The National",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRklsTVpDNFNBWDZ3bDFqeVZBVXV2M1NkRi1vcWRKRUQ5VFlyOEgyekxyeWdWLTN3TDdmZDJ1ZktqZC1RYzQ1RDhqUUJzNHJNRGdXRXp5aWY5TWlFWDRSejJKQkhWUHVMb0xsc0NkYlNscUFxMkpVeTE1NlkxTTVrdzBMNzdjeW14dEk0UWIwMjg?oc=5"
-   ],
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMilANBVV95cUxOUFk1SmFPdnVlTEJEZVdVclpnN0ZsVWRPd1lxTzlnYXRRZUV0RHloWUZJU0hucldvbS1TekZ3anJrNFBGX3VpMzdDWXJmdnp2N0lMdmxBV0NSeGZSbVZFcDIyeDBEbnI2UzBPaTZLaHR3bk9oVk9rbW5kWmJlUnFiQXFublI5SUxjc1NUM0hhVmV0N2VEYUFCSlZjSHZBZkxYN2RLalpSSDJEejdqSmxWUVJPOXJXd1B0LXMxSTNEalY3X0RKei1ta3NzMlJQd3ZTNDNPeE14M0lnZldLdlNiWGFfSEN6U0YwU2dxVXBFN1BsMVIzaFVFWEIwTXd5cGwzbXA5QVp6a2h4aFdOMTAxbnNRN0gtckJCNUl1MHJmalpqWWxrZWZEWGgwbWZzWU4wNU43S2U0Wlkzcy16VS1tdk5Da2R2WkNBd2dkZUFFbllCMngtY09zNmkxWjhIM0hZci14Nk8zY1ZEdWRLckhtUnRfOW5GZ1NSYk9Uc3VmWUNqNHo0ekh1MXZIdk0wNmZQVnA5ZQ?oc=5"
-   ],
-   [
-    "The Times of Israel",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeG02LVlXZzB6blNqT0VrMmR4a01tS1BSVG9pSUhxQkdSTzJYQXNjMDN2VXZMMVhuLU01UTdiUDJtYlFhOEJmMk1HclVhdjVnUmE5d0VhZV9NU0llTERta1FTUDJjbXpHN2R5VXdGV3c3RHR4SVdjX3JvelRmVWoxSHZpZWJESURPSy0xWHdBQ2hGcmd4TXVPMnJQTF9RQy1BY1A1NFlOanU?oc=5"
-   ]
-  ],
-  "first_seen": "20261206-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-06",
-  "ko": "이란, 추락한 美 F-16 조종사 구조에 쓰인 美 해상드론 나포 주장 — 호르무즈 상공서 격추 사건 연장선",
-  "en": "Iran claims it seized US sea drone used to rescue downed F-16 pilot — follow-up to Hormuz shootdown incident",
-  "ar": "إيران تعلن احتجاز طائرة مسيّرة بحرية أميركية استخدمت لإنقاذ طيار مقاتلة إف-16 ساقطة فوق هرمز",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss"
-   ]
-  ],
-  "first_seen": "20261206-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-06",
-  "ko": "이스라엘, 가자시티 공습으로 하마스 군사조직 수장 나페즈 사비흐 제거 — IDF 발표, 인근 주거건물 공습으로 7명 사망 추가",
-  "en": "Israel kills Hamas military wing chief Nafez Sabih in Gaza City strike — IDF; separate strike on residential building kills 7",
-  "ar": "إسرائيل تقتل قائد الجناح العسكري لحماس نافذ صبيح في غارة على مدينة غزة — بحسب الجيش الإسرائيلي، ومقتل 7 في غارة أخرى على مبنى سكني",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Gulf Times",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxORlllcnNhZjByOW5PZEYtdE40OWJ2YzB1b2wxZW9PLTdrNXFOa2lQS0RPbjlLUkZwdENWOC1vUERtWWZ1YklORlI5TVVxSndueFJFYUZlM3RUbEFOQW9JcmpWZWthM1ppSm91WC1OSXVtQjBwRHBzLXN2TXdpYVFhRUlHbXpaU2JCQmMxTzRYZTVfQjRKc3AxWExB0gGaAUFVX3lxTE5GWWVyc2FmMHI5bk9kRi10TjQ5YnZjMHVvbDFlb08tN2s1cU5raVBLRE9uOUtSRnB0Q1Y4LW9QRG1ZZnViSU5GUjlNVXFKd254UkVhRmUzdFRsQU5Bb0lyalZla2EzWmlKb3VYLU5JdW1CMHBEcHMtc3ZNd2lhUWFFSUdtelpTYkJCYzFPNFhlNV9CNEpzcDFYTEE?oc=5"
-   ],
-   [
-    "BBC Middle East",
-    "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
-   ],
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2FzMHM3QTA1ay02NzlUUUNoY2VYZkZSelU2a0F4VjYtY3BsVmd5LU5BcmZtSkFwaWg3dVJNNF9ja19yQXo5YWs4cnJBLS0xcHNORnpOV3JiaWVQTHNqT05yOUVTOEdTUjlNd1Nlc2RFU1JIaks1blJ5MzVjUEwta2lITHRCT0x3cEZZaFRBYzhpUzU3MHRNbjFOSmZfN0pmOXc?oc=5"
-   ]
-  ],
-  "first_seen": "20261206-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-06",
-  "ko": "레바논 헤즈볼라 지지 시위 닷새째 지속, 군경 80여 명 부상 — 아운 대통령 자제 촉구",
-  "en": "Pro-Hezbollah protests continue for 5th day in Lebanon, ~80 security personnel injured — President Aoun urges restraint",
-  "ar": "استمرار احتجاجات مؤيدة لحزب الله في لبنان لليوم الخامس وإصابة نحو 80 من قوات الأمن — الرئيس عون يدعو لضبط النفس",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss"
-   ],
-   [
-    "The National",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3BOdjFLeWRaUWxmMGd0S2RBU1h5N29kZzF6a2FkT2NPQUNscHdQYXBoYU90aXV2Z2ZNTGZ3akdmNHFXRmxTS3VKSXRuS2RwQWNHbmI3bk81UFEzX1Z2Z2hqdmVtcnJTMHpiR1hmMHBaWF9aWDNta3Q0ZmVKWkFNcWZXMF83ajhlTU1HcW1BX1ZsUDFZNjBQU2dWTUI1MndiSl9rWGRjOUQ4LXRDZ0NzTGFVOWhlaGZpRHc4N1Fwaldqdk9oNTIwTg?oc=5"
-   ],
-   [
-    "Reuters",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjJvd1VEaHFrTnFhVzg0NUJYYmtVQmtXSVJ4RTR2Ni11S2R0RFpQbExQSmhlQWdUWk1vTDEtQWJxS3laa2JTbXZwcnItbzNFVGIyc2trSTZYVHlNRk1DUGlQaURNQ3EzMHRvVHVpWUJoRVRLUUsxczQ0RmZuRWwzX3Mza1BEU3RRb2JvUkNsNUV6YXBXZmNmQnNSa2tyNlgtb3gyYXdPbjRQTllRVW15Rk9QV0FiMGU0TVdXWE9hcDBoNE1kbXlDTE5jOA?oc=5"
-   ]
-  ],
-  "first_seen": "20261206-1530",
   "status": "pending"
  }
 ]
