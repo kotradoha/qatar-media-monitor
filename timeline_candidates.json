@@ -1,5 +1,68 @@
 [
  {
+  "d": "2026-12-20",
+  "ko": "호르무즈해협서유조선4척폭발 — 이란측'유조선4척폭발'주장, JTBC보도(미확인)",
+  "en": "4 tankers reportedly explode in Strait of Hormuz — Iran claims 4 tankers exploded, per JTBC (unverified)",
+  "ar": "انفجار 4 ناقلات نفط في مضيق هرمز — إيران تزعم انفجار 4 ناقلات، بحسب JTBC (غير مؤكد)",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "JTBC",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YYk5HNVNiTk1yVjIySDNlbmIyakktYnk5Z3dPbzVmeVpCMjA2dDNlbW45cTVSdXZwZ2RrSXVBaXJ1aG5zUTVvMVpobGd6aVd3Y2xndg?oc=5"
+   ]
+  ],
+  "first_seen": "20261220-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-20",
+  "ko": "사우디주도연합, 후티드론이젯다가스시설(카자인)타격 발표 — 후티는사우디홍해항만추가공격경고",
+  "en": "Saudi-led coalition says Houthi drone hit Jeddah gas facility (Khazeen) — Houthis warn of further strikes on Saudi Red Sea ports",
+  "ar": "التحالف بقيادة السعودية يعلن إصابة منشأة غاز في جدة (خزين) بطائرة حوثية مسيرة — الحوثيون يهددون بمزيد من الهجمات على موانئ البحر الأحمر السعودية",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss"
+   ],
+   [
+    "Middle East Eye",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2dqR0tHT2ZrV1FKNmI1RXVhS0lqYjVZdjFxeUVrcjJVOHNPLXBTNzcyVmg3WjdDUWtQZk5pX3dESWxKRWFfMmRfNk55THhpNm52TVZ6SjVQdkx6cFhCN2swaWprVU94ZTBSWThiY0VSbXJfYTJKUFNpSzBWUUxMMXNiUS1wenJsOU80YWt4VjBTSVAtcHc?oc=5"
+   ]
+  ],
+  "first_seen": "20261220-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-20",
+  "ko": "미국, 고위직 겨냥한 이란'더티밤'위협 정보에 경호 강화 — 미언론'주장'보도 기반 미확인",
+  "en": "US tightens security over intelligence on alleged Iran 'dirty bomb' threat targeting senior officials — based on unverified reports",
+  "ar": "الولايات المتحدة تعزز الحماية إثر معلومات استخباراتية عن تهديد إيراني مزعوم بـ'قنبلة قذرة' يستهدف كبار المسؤولين — بناءً على تقارير غير مؤكدة",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "KBS 뉴스",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qYldWRTFJYlYteXZxR21PNGJlTTBSazE2ZjNMYU40d0x6RC16S1prUldlQWlkdnM3cE5PaVFKeDN2WXNpWEswVDUtdWdmTzZEZGVjLTYyb1dtM1E?oc=5"
+   ],
+   [
+    "MBC 뉴스",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE12MnRkOUVYcTBHMUltNzRhdHhoTGhXbFdINzNNX1RodUNXQ1RlOEt2djNXS05aNndNbkZLX3BfUlB6NkItQUJOWHBrSXRmNzFRSmtvVW5FU3NwTnlmamI2NmdCMkU4cW50Rm5aV1huVW80YWQ4dmfSAXZBVV95cUxNRC1ueGJmLW5NQ2dJTTNNenRheWlkbE1IVlQ4T3M0TVpiZklub3FLM1NJdEpUa1NlUmNheFVWbkd4Sy15ejZpdlpWRGQ4NEVuZGF4N3dvUU9WaXJfVEgyS1R0NWluM0ZUa1RlMW1UOTAyM2VBOFZ3?oc=5"
+   ],
+   [
+    "YTN",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxak9CLWVSaWh2S0laajBLY3R4N2F4bkl6d3BRWDc5dlZ2Z0ZmSTZ0U0J4OUp6ampUNkNtNjdlaWdpb0w2ZHpoc3VxMC1zQ0VDWGxkS2dyVHNEVGNBQmc?oc=5"
+   ]
+  ],
+  "first_seen": "20261220-1530",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-19",
   "ko": "호르무즈해협 피해 집계 갱신 — 개전 이후 선박 200척 이상 피격, 선원 27명 사망(Middle East Eye 집계)",
   "en": "Hormuz toll updated — over 200 ships hit and 27 seafarers killed since Iran war began, according to Middle East Eye tally",
@@ -1738,77 +1801,6 @@
    ]
   ],
   "first_seen": "20261210-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-08",
-  "ko": "이란, 카타르 LNG운반선 '움 슬랄' 호르무즈해협서 피격·화재 — 나킬라트 소유 LNG선, 미상 물체 피격 후 화재 발생, 카타르는 '위험한 확전'이라며 이란을 강력 규탄함",
-  "en": "Iran attacks Qatari LNG carrier 'Umm Slal' in Strait of Hormuz — Nakilat-owned LNG tanker struck by unidentified object and caught fire; Qatar condemns Iran as 'dangerous escalation'",
-  "ar": "إيران تستهدف ناقلة الغاز القطرية 'أم صلال' في مضيق هرمز — تعرضت الناقلة المملوكة لشركة ناقلات لإصابة من جسم مجهول واندلع حريق فيها؛ قطر تدين إيران واصفة الهجوم بأنه 'تصعيد خطير'",
-  "q": true,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "The National",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXZ1bVlXblF6bWo1cmpCWk8tV25fVWR4Yk81cDR3dlNJdWNsRG9ibHdkWU9hcHhWRUJEbXhUdTh2TzV2NzZHU2hnYUptanZTanBhdmh1U2t5b0gxcmpPYVR6WUNRNVQ0eTl4SmhHSFdmbnhtZGd2YkJpZklMeUkyZXdWSXZYLUs5M0dNNS05MFVURU0?oc=5"
-   ],
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmJGTzV2UzFiUTNNcDFZM0pNcU14WEYwVlRxLVpZX1lTTnF0d1VpZlpWTm43YlpuVDh5SnVvRGd1TUQ1NjBoaHFMVEtqZXpMS1ZQdDVhQTY2UGl2WlRRbDEwdVVpV2VWdU1GQU1ua1ZrRlU4UG1lZW9zMGRYYjFYN25hWjB3VjR1a2NhYnpoM25CaFp0MlNUbXZqSnFfaGtJ?oc=5"
-   ],
-   [
-    "연합뉴스TV",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yY1FJVU5wTkI3bmlNTlNDa2RDLWFoZzV6YVdqZHNzRjJWZTNsRFUydWZlMDhBak1qbWw3andJcjdYZ1lKb2JyQm9GSEJQVDdlcHRjNjRwX0ZseXlOZlZZUE9YTnhFUXc?oc=5"
-   ]
-  ],
-  "first_seen": "20261208-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-08",
-  "ko": "푸자이라 인근서 유조선 3척 피격 — 걸프 원유 수송 회복에 위협, 호르무즈 통항 리스크 고조됨",
-  "en": "Three tankers hit near Fujairah — attacks threaten Gulf oil recovery, raising Hormuz shipping risk",
-  "ar": "استهداف ثلاث ناقلات قرب الفجيرة — الهجمات تهدد تعافي صادرات النفط الخليجية وترفع مخاطر الملاحة في هرمز",
-  "q": false,
-  "verified": true,
-  "confidence": "med",
-  "links": [
-   [
-    "Bloomberg.com",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVnhtRnRvTm5zQjhXWHh3dzZEd0hnd1lwYTVqU2Q1U3RsSHdTbDRRUkFxUUlxNnlZMV9vYzdqT1JxUWlIRTRVS01TeGV6X21lR3RBdWkydDF5S2N4VDdLSG55OHNmYU5Ndk9iZEdTWm55NGlfbTUzeWIyX3kxZ3NsY1EwQ0NDa3dCMi15V2dvOWdtUTk1WlVKRThQZVhHUlJKbW1vTzJZMVFtQnpaMHc?oc=5"
-   ],
-   [
-    "Bloomberg.com",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLVJabTJYanJyRzduNGcxTnVKcl9faGJoaU5iTl9EREhnUGxHM090TzY1X2xic045MTkwaTdPRTQ3R01MaVZqVVQxclQ1WFlmN0VmZXBsVzRaVGlMclM4R2FPaHN2RVpWSzBEdUNucjExMUFwSTduM3FmYThmWHY2dUttZnhIemRqME1nMjhtWkJGOEFDODRWSWRMc1dTWnlET1JXYVdaaVRUbGZiYnlwZmJB?oc=5"
-   ]
-  ],
-  "first_seen": "20261208-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-08",
-  "ko": "이란, 호르무즈해협 동쪽서 기뢰충돌로 유조선 화재 발생 주장 — 하사브 항 인근서 '위반 유조선'이 기뢰 충돌 후 화재 발생했다고 이란 해군 발표",
-  "en": "Iran claims tanker hit naval mine east of Strait of Hormuz and caught fire — IRGC Navy says 'violating tanker' struck mine near Khasab port",
-  "ar": "إيران تعلن اصطدام ناقلة بلغم بحري شرق مضيق هرمز واشتعالها — البحرية الإيرانية تقول إن 'ناقلة مخالفة' اصطدمت بلغم قرب ميناء خصب",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcThTSEtVdk9KdkI0OU1XenFXN0VZclA0U0N2Y1g4aHgwQkpGQ1lwbWM4LS00NzdEbkNFc2pQY0diVVVCd25ERXpMeURMRUxybUNxWXVJNXRvdXA5Q1ZCQ2N4UnpOTUVKMGI5VzNpOFlIYWdHdnhFRVN5MDMxbm9vWnJkdC1oZVF3OTBadmdLUGwxQkdJY3pHazJSUjVXUTdqZHdKc0NiY29JT1k1ZXM0QkpFZXc1RWZB?oc=5"
-   ],
-   [
-    "Mehr News",
-    "https://en.mehrnews.com/news/249990/Violating-oil-tanker-explodes-north-of-Khasab-port"
-   ],
-   [
-    "BBC",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ub2ZzY2dWc0R1enpPMnZLbjN3eXlROEp4MnI0UFNhUXkzLW9GWVNwenJjZ1BTWXNTZkN4WEhHTDQwbDRLbTNnRjVQeVFXeXpLSDJNVV9lNHlkMWtFZ3fSAWNBVV95cUxOLVJ3V0FKSV8xUllRRG1DTGlOWWctaHpfaWJlWjQ3NlFGVFNrLWxoUnJUTmNMU20xZkJ4M0x2eTJ2cC1TQUdjemtLdGdBQ2Y1MkpRU3ZsWWFqTEhzQnl3ZTJFY0k?oc=5"
-   ]
-  ],
-  "first_seen": "20261208-1530",
   "status": "pending"
  }
 ]
