@@ -42,6 +42,65 @@
   "status": "pending"
  },
  {
+  "d": "2026-12-21",
+  "ko": "사우디 자잔 항만 피격 — 후티 발사체 공격으로 근로자 1명 사망·2명 부상, 산업용 부두 피해",
+  "en": "Saudi Jazan port struck — Houthi projectile attack kills 1 worker, injures 2, damages industrial pier",
+  "ar": "استهداف ميناء جازان السعودي — هجوم حوثي بمقذوف يقتل عاملاً ويصيب 2 ويلحق أضراراً بالرصيف الصناعي",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Gulf Times",
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDFyTDllMFNiNmdLUFpxdThCbGREVzBCckpRdnQ2TkhhSkkzMXNHWXdlVnNxM2NkSzFONnNDTkVkN1JNXzBXWVFhbUNzRklvdzExSGpBZk5ka29KM2VfS0g4Tjl2cWxkR0hjODFDTWpKSGpsUUsyZ2xkNmhfak9jcFhHQktMTk9YN2hTRFJNNmpyLVpNODY1VFktOEpsTlkzdHh6MU96SWp6a0lrNU0xSlcyV0t3aFR1U2owS2Q3MXRlenNsVDNyV3pBdWFUNnJVSWNtY1VzMWpaSkZmbXdoWE1QMWtrOVE0V3RF?oc=5"
+   ],
+   [
+    "Bloomberg.com",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMDJxWlljYk5vZ2JHVGhwVXVvN0h6VkcyTkYzY084YXRFaFpoTjB0NWc5OFBGSk5RbnFqejdFMUxpZ3dmTFZ4MXBDTXR1M1NfXzEyZEpSN2N1Q190T2w3ODRDWTVpbXZQbnBfQ1Q4UVIxQXRrcDJwNjEyT3NlVkZCcmZQUW05MTRUQmVVRUlvVWxTY082Y1c4Yko2ZDBQUEZGVXhJMk5CZmdTdHNuc004YUN3dlozdw?oc=5"
+   ],
+   [
+    "뉴스1",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MVnFUQkxFVE11aHlPRGh1ZDI3UEpLdGRnZVpnd19OZ3Bsa0k5Q3dCSy1hdndpTjZZSW5TQTBNZXREd2dTNWRkd1Izd0hvU3RNaUZENU9DUXhSdHkzZ0pWZjhR?oc=5"
+   ]
+  ],
+  "first_seen": "20261221-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-21",
+  "ko": "호르무즈 해협서 선박 2척 추가 피격 — 이란, 미국 압박에도 '굴복하지 않겠다' 강경 기조 유지",
+  "en": "Two more ships attacked in Strait of Hormuz — Iran vows defiance despite US pressure",
+  "ar": "استهداف سفينتين إضافيتين في مضيق هرمز — إيران تؤكد تحديها رغم الضغط الأمريكي",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
+   ]
+  ],
+  "first_seen": "20261221-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-21",
+  "ko": "오만 소하르 인근서 유조선 발사체 피격 — 영국해사무역기구(UKMTO) 확인",
+  "en": "Tanker struck by projectile north of Oman's Sohar — confirmed by UKMTO",
+  "ar": "ناقلة نفط تتعرض لإصابة بمقذوف قرب صحار العُمانية — تؤكده هيئة التجارة البحرية البريطانية",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-struck-projectile-north-omans-sohar"
+   ]
+  ],
+  "first_seen": "20261221-1530",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-20",
   "ko": "호르무즈해협서유조선4척폭발 — 이란측'유조선4척폭발'주장, JTBC보도(미확인)",
   "en": "4 tankers reportedly explode in Strait of Hormuz — Iran claims 4 tankers exploded, per JTBC (unverified)",
@@ -177,6 +236,27 @@
    ]
   ],
   "first_seen": "20261221-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-20",
+  "ko": "이란 테헤란 인근서 차량 폭발로 전문가 등 2명 사망 — 이란 매체, 암살 가능성 제기(미확인)",
+  "en": "Vehicle explosion near Tehran kills 2 including expert — Iranian media suggest possible assassination (unverified)",
+  "ar": "انفجار سيارة قرب طهران يقتل خبيراً وسائقه — وسائل إعلام إيرانية ترجح اغتيالاً (غير مؤكد)",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss"
+   ],
+   [
+    "뉴시스",
+    "https://www.newsis.com/view/NISX20261221_0003918164"
+   ]
+  ],
+  "first_seen": "20261221-1530",
   "status": "pending"
  },
  {
@@ -1721,102 +1801,6 @@
    ]
   ],
   "first_seen": "20261209-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-09",
-  "ko": "후티 반군, 리야드 킹덤타워 공격 — 99층 랜딩마크 피격·13명 부상, 며칠 전 다른 마천루 피격에 이은 후속 공격",
-  "en": "Houthi rebels strike Riyadh's Kingdom Tower — 99-story landmark hit, 13 injured, follow-up attack days after another skyscraper strike",
-  "ar": "الحوثيون يستهدفون برج المملكة في الرياض — إصابة 13 شخصاً في هجوم على ناطحة سحاب من 99 طابقاً، يأتي بعد أيام من استهداف برج آخر",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Gulf Times",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxORjFkUnJxLVhNUU5hZUNobnNUUHN2dW1tazMwWE5kdWhYWUhBbmtlMXcwZDdQTWl6eV9UM1R2QlhpOHY2QXVob293bDl4aEMyZVdWNF9DMnV2S1pqbDZ0MmdGTVhWQXR0aTNjdFdsVGJOOHpkVkhaMGtBX2VjTGxQZFhIcS1tSmFUUUpVRFByekpvSzVxa2JtQ3lodEhhZ2J0TUhtNdIBqgFBVV95cUxPOUZnS0RVOWFNVXJ0NUpVUlpHM3ZWYmVNQ2lPaTdzRm9fUTRSMEROWjYzRGxQSzlCc1NTWmhnZ2lzQXNjWjB0VUFmb0cwbHlBQjZfcVRpd2N2Vzh2ZTNCYmwxWHRLZ3k0MW9QNkY1WWdlWUI4T3RSd0VVMENLdnlWbHVWM2h2UHN6SmV3QWJxM253b0pVY3NtTkJHTHBudjluMHczRVVQclRGQQ?oc=5"
-   ],
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss"
-   ],
-   [
-    "The Washington Post",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE?oc=5"
-   ]
-  ],
-  "first_seen": "20261209-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-09",
-  "ko": "카타르 LNG선 '움 슬랄호' 피격 — 튀르키예 외무부, '극히 중대한 적대 행위'로 규정하며 강력 규탄",
-  "en": "Qatari LNG carrier 'Umm Slal' attacked — Turkish Foreign Ministry calls it 'extremely grave hostile act'",
-  "ar": "استهداف ناقلة الغاز القطرية 'أم سلال' — الخارجية التركية تصفه بأنه 'عمل عدائي بالغ الخطورة'",
-  "q": true,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "The Peninsula Qatar",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaU8xQ0R1SWhFNUs4VzhlYXhGRVV3dFVsaF9Za1JOSExGR1daZjd1MG9kU1dqN0JfbHRoTHgxZUlpYjJySVdvZFFHcXp1Mk9lQnRJcjBrYmlSek1yUWp1Zm1OMGZGbHk5OHI4ZC1mWGs5LXNTbU9OUXhhb0VsdXpLbjEyTExpREZNUDNzV3BUQ1o5WWVZY0FhVGNWY3FTWjBRMWJ3ckU3ZUtwTHRZanhNajhyakk3ZFRLVVpmT3VKR19xbmoyWVh2WWVNMVA4NlY2Q3R1dDZUUFpTeUk5?oc=5"
-   ],
-   [
-    "Gulf Times",
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeG8xYkQ0VWNFY2RiM3Zrc0xPVmVGSXZaYlk3TE03RFdPakFxSHVCRUV3NWFpNlpMX1RybTUtWUdVOU8zLXN3eWRvT3RGWEkyeFhtTkt2Z215UkZ2ckw5UXdORGlLNlBxczJGa0JTZmR2RG00UVp1QXAxcGI2Y3VVTTdadnhNQ1hIUkFrYkVVV25MX0hFREVlazEtdHdCZ0VXUFBFTXQwU0l4Y3JTWTZ0d2FHU0RGb0VNQkdfUmZQY2ZRaXVsMEtmUXlHWWU3ZFJaMEM2OWV0YXZvZWvSAdsBQVVfeXFMTXhvMWJENFVjRWNkYjN2a3NMT1ZlRkl2WmJZN0xNN0RXT2pBcUh1QkVFdzVhaTZaTF9Ucm01LVlHVTlPMy1zd3lkb090RlhJMnhYbU5LdmdteVJGdnJMOVF3TkRpSzZQcXMyRmtCU2ZkdkRtNFFadUFwMXBiNmN1VU03WnZ4TUNYSFJBa2JFVVduTF9IRURFZWsxLXR3QmdFV1BQRU10MFNJeGNyU1k2dHdhR1NERm9FTUJHX1JmUGNmUWl1bDBLZlF5R1llN2RSWjBDNjlldGF2b2Vr?oc=5"
-   ]
-  ],
-  "first_seen": "20261209-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-09",
-  "ko": "미국, 이란 원유 수출 봉쇄망 돌파 시도 선박 타격 — 350억 달러 규모 대이란 원유 수출 차단 조치",
-  "en": "US strikes vessels attempting to breach Iran oil export blockade — $35 billion worth of Iranian oil exports blocked",
-  "ar": "الولايات المتحدة تستهدف سفناً تحاول اختراق حصار صادرات النفط الإيراني — حظر صادرات نفطية إيرانية بقيمة 35 مليار دولار",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "뉴스1",
-    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rbk5YbU5hTzlVNWw0dDZDdG9uajVKbzFIUW1VVlkxN3dyNThoODkzMjhLaTRFUVp4ZjMyMEtPMmxaTFZrNjZJcQ?oc=5"
-   ],
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss"
-   ],
-   [
-    "Al Arabiya English",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOR3RPYlotRzFXTFB2dUJVQUVzV2hNM2ludHRDcEhqRlN1bXBwWGxsbVFjb1ZXR1Q2cHpwLWF4dENoS0xkd09CZVJSNzQzOUxLRXBwTXMxcmNMMDZJVy1WNmJjTmZrZWhqUVc3VFZXQnN1VC1Wc1NrZkZQTTUzTXVYLUFvb2RoNWhaMzZYaG9ORFJEeFlfdEp3cy1GVG1HZnM5alhxcllyWXZ0SG5HdW8weEZGdUgtVzlBeUVaNEttaFJlNldRcEhBM3BNVGduWEpxY2NNQ1RIeWh1bTZn0gHiAUFVX3lxTFBudm1UZXVHcEZIN2hfN0Nab2JBWmtEUzJpbTF2QXdxaVEyUi1ydDVrU2I1TzRIeFFvTmVrWUJxY0VwWDB2MkxfaU10ODNDdTVGX05ScUliRkNKbHNHU1lVYU04aWsyS1RENkl4M19fTWIxLXpXeHdGS0hiRE5uXzBRQTRvZjF1LVhmYllpLTliRGVYcFo0a0cyaklnRldCYUp1TzhyZVdyYnVVN3lEWEs4ZHEtdDd5TFZIOHhhUVJycDFfMmZFTWJWNVJJYUV5MVdZR2dMOVBMb3ZmV0hsS3ExTUE?oc=5"
-   ]
-  ],
-  "first_seen": "20261209-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-09",
-  "ko": "호르무즈해협 동쪽서 유조선 2척 선박간 환적 중 폭발·화재 — IRGC해군, '위반 유조선' 2척이 원유 환적(STS) 작업 중 화염에 휩싸였다고 발표",
-  "en": "Two tankers explode during ship-to-ship oil transfer east of Strait of Hormuz — IRGC Navy says two 'violating' tankers caught fire during STS crude transfer operation",
-  "ar": "انفجار ناقلتي نفط أثناء نقل بحري شرقي مضيق هرمز — البحرية الإيرانية تعلن اشتعال النيران في ناقلتين 'مخالفتين' أثناء عملية نقل النفط من سفينة إلى أخرى",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Mehr News",
-    "https://en.mehrnews.com/news/250021/Two-tankers-explode-during-crude-oil-transfer-east-of-Hormuz"
-   ],
-   [
-    "IRNA",
-    "https://en.irna.ir/news/86345766/Two-tankers-explode-during-crude-oil-transfer-east-of-Hormuz"
-   ],
-   [
-    "Tasnim",
-    "https://news.google.com/rss/articles/CBMiogRBVV95cUxQVGk5U1pwb2ZVSm8tY29QMUhnRlVub3Q2Y2NmLW9GVTVpVWtYQlFtb3pEcU9SdEpOaWVneHh3QWZ0VmF4WnFpbnV1VFBsM0h2MWg4TXB5Q3dCMGlxTUZ3UmFQaUF5bEN6dmh4Z3hkMmF6MVVPaXNLWlNVQ1p3WG1qR285THo3NDRrWG1LcTdlY0I0NEJkQjMwZVJYd1ZUaDJ0endVSzhQYkpPRnZwZzU0Q0hscU1hazBpUUlXMlZsVlk2TU5Pb1kzdXZrWkVtMW40TmVpUHRIeWRSX1RZX1lYQTRTNmNwVVBPX3RNU0pFbmVQbjNkNTVnMUdSeG9TTDEtbmVoSTlyMExILU5Wc2p6ZEs1RTgyc01FaWRDOFZ0dlhMeUkxbVZRQ3VJeWZaQkU5VHp3SklJcmVnQnRWTHdJMEFub2pHbEtaZ2tKRm5hNndPX0hkdXowVUZ6cWI3SG92WkxFQ0N0bklaUlNhQVFmZGRwTlZBT2Q5SXEtRTROSGZrbDdsUlJWZkZMN01jWjk4TDNPWEI1aU9KZ0FVUkZSR1NrejNoZEUza0JtZktTb0xlOE54OFlpRTlHVnNkeS16SVdsSnV0d0F1TFpZa1ZuVTdYbnFLb3dfMmdVT2F5YjFsN1FmVHlBSXRQMU1XaWFTRnQwU1ppMGZHRDdTYzRXQXVJRjhQTEN1YTFMWVZ0TmxhQnNiRnRJelBYSmdHZkNXQmfSAacEQVVfeXFMUDJNcVFuWkp0aHBQRjdfalFYV2ZmMDNCdnhXNGQxSFB0MWZiNmxkMHVtS0tIYl9RdEpUdXRQYVJ5WDVWeUQxVVgxV3lSVHllMk53aTdQWGc5Z19BRjcxZ0tQUUJiUWJPN3lVMzNwTEFFbjNDN3pMLTctaVJzOTgwR2Y1RDVZR1AzTWNMSXUwOEZYVzY3Sm1sMzFFX3ZYNlhoaWREc2FvTTNlLVNyZzVDX3U1U0JwNXIyRTdoZC14VFNNbVZNV090bExJbFZ1aHlVYnVEeWcwaUVwdGxjTHZMT3hlLVFYYkhRYjJjaDVyTTBwenU2UHRBWnY2M0hXbWsxZmFWSXJCOV8tUERTZlV4eTNONzJ2bzV5VGJMZDRZYVdKUEtUXzM2eEJVWkdYQThqRVZRbGp2XzZibUpqRzFYYXpSUk5sdU9kbU1lcm9WSnd6TkdwR01IOWVqX0dBQ2loY01LNUlyQUJKOHM1RllfeThOLXNsb3JUYkx5Y1Y5bkVlWVVTYmJrYVBTMV8zUy1RdXhhR19aNk1RbUlvcGhqTjJsaDM4Yk5rWWx0dnRSekZnamcxVVI0TmNRVXFiT3JTX0xnZUhtT2RPMkdROGtVeFZqamlpOW1oVFNNa0ZNeTRuUnNjZ1dMb3Uydk9qY0xoTDdQVlNLMXVzbF85a014by1LVkxnQUo1V0c2OHNyUXhUZU84RnlSVHpHeGZGdnZ3Q2MwaTE1TFE?oc=5"
-   ]
-  ],
-  "first_seen": "20261210-0700",
   "status": "pending"
  }
 ]
