@@ -1,5 +1,30 @@
 [
  {
+  "d": "2026-12-22",
+  "ko": "이란 IRGC, 쿠웨이트 알리 알살렘 공군기지 패트리엇 체계 타격 주장 — 미 영공 침범 보복 명분, 쿠웨이트 전역 공습경보 발령",
+  "en": "Iran's IRGC claims strike on US Patriot missile system at Kuwait's Ali Al Salem airbase — in retaliation for US airspace violation, sirens sound across Kuwait",
+  "ar": "الحرس الثوري الإيراني يعلن استهداف منظومة باتريوت الأميركية في قاعدة علي السالم الجوية بالكويت — ردا على اختراق المجال الجوي الأميركي، وإطلاق صفارات الإنذار في الكويت",
+  "q": false,
+  "verified": false,
+  "confidence": "med",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss"
+   ],
+   [
+    "The Times of Israel",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdHhNbGxJTHk1N0VyWUo4WDMtRUZQa1pUcjI5X3VxSG5ZTG42LTFZR0ZlUFl4WGdHeWhmV2UxN2E2b2Ridy1YS2VYUGExMGlxQldZbGwtREM2b1FZWEJkeWQ5UzZfUk5Od2N4M1lMZWkxS0puVllnTTZQMUczOU9NSlE1OHI5czdsT1FSZlJJUFZtN0J5RHdCX1g0Mlh3VnoxaExJN2ZiVkpWYU1H0gGyAUFVX3lxTE1ublFKVUxnblpVVGxnXzVkTDJQUVhwQXdFR2hjRXJVV2xfQnVKUHZaSGZyT0l4UHZVcHFybHE3ZkpiYndya1d1ZjVDSk9SdjIzX1oybmtRVWJ4TTBuMmZkR1NSV2UtOTJRY3dmNnFyRkVUdEk4NjNMc1ZCNXA1ZnBfY0M4MDlwMGlCbWRwdlQxTFpaNG1RSl9ya2Ria0JHZjdYb281Wk9YUEhQRXJqM3VtR0E?oc=5"
+   ]
+  ],
+  "first_seen": "20261222-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-21",
   "ko": "헤즈볼라 지지자 베이루트 대규모 반정부 시위 중 총격으로 1명 사망 — 20만명 참가 집회 후 총격 발생, 나임 카셈은 '이스라엘에 1만명 사망·3만명 부상' 주장하며 저항 '한계 없다' 선언",
   "en": "One killed in shooting at huge Hezbollah pro-rally in Beirut — After rally drawing some 200,000 supporters, gunfire kills one; Hezbollah chief Naim Qassem claims 10,000 killed and 30,000 wounded by Israel and vows resistance has 'no limits'",
@@ -98,6 +123,81 @@
    ]
   ],
   "first_seen": "20261221-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-21",
+  "ko": "이라크 남부서 드론 공격으로 이란인 3~4명 사망 — 카타이브 헤즈볼라 지휘관 포함, 미군 소행 추정 속 이라크 정부 '암살' 규탄",
+  "en": "Drone strike in southern Iraq kills 3-4 Iranians including Kataib Hezbollah commander — Iraqi government condemns 'assassination', suspected US involvement",
+  "ar": "ضربة بطائرة مسيّرة جنوب العراق تقتل 3-4 إيرانيين بينهم قائد في كتائب حزب الله — الحكومة العراقية تدين 'الاغتيال' وسط شبهات تورط أميركي",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss"
+   ],
+   [
+    "The New York Times",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMOFZObFFuOVpDZ3ZZcG5aMzRzY1AzOHBPSWJwZU1lZmVvYnFOZmZTcm11eU9EM0dWdTJZcy14SDRCbXNYVWliNGh5ZVhGRHFUNGllVU50a2JwdF9yYVZLME9BMmtVczhoN2ViVFVRMjhRQ0FqbGFRZEtLcGFQelk?oc=5"
+   ]
+  ],
+  "first_seen": "20261222-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-21",
+  "ko": "후티 반군, 사우디 자잔항 해상부두 공격 — GCC 사무총장·카타르 등 걸프국 일제히 규탄 성명 발표",
+  "en": "Houthi rebels attack marine berth at Saudi Arabia's Jazan Port — GCC Secretary-General and Qatar issue condemnation statements",
+  "ar": "الحوثيون يستهدفون الرصيف البحري في ميناء جازان السعودي — الأمين العام لمجلس التعاون الخليجي وقطر يدينان الهجوم",
+  "q": true,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "The Peninsula Qatar",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNblRRS3Mxb2RGSzFOT2lQRVotcW1OQVQxdG5vOUNOeUdRb1drVTc3MUxVUHF1bDFFYXhlZC1XOFN5Zk9SZm5YWlJWZ1hlWmx4TEpaN3ViTFNvYWhYOS12QS1fQVNKV3NGZUc5cTRGeVRocVlLZjl6ODhPdW51WXlpX2FNWWdHNGdSeDR4cGZpOFREdUVCa1JMX0hqWDE0VVl3MldUNm5veGdQYjc0X3FqWkRsV0dXa0JLUnVwcTBveWltOUkwV0F0V3hhVQ?oc=5"
+   ],
+   [
+    "The Peninsula Qatar",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQY0c0eVRLRjQ3Rnk1ZUVkcUF6NUNyb25JSDNKX3FBakg1LWxJSmRRVU52Uk1kOWhnZ3pOUHVuVTkwSjRvUm5LTTZ0SGtURmtUZWhpc1A1b3IwNDUzcEsyZDBDaDlDbHNWd1VVN200R3Z4SnpoU0cyd08wWklmczBwREZ5WXFDTVNlQzF5QmZBZERjXzdBa0VxV2JHSG9YSHR6Ni14ODhnamdpNEQ3dHlNU1IzUnNEaXhKTHNiVi04cjY3RktUTzlFVWFMUF9sRGxfMlF5eUJn?oc=5"
+   ],
+   [
+    "Qatar Tribune",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTnRxWVprd2lpV0M1cUhmamJvRmdOamJaY3RETzBJTHNmUHJJRW56MjE5LTNJX0I0ZUNOc0pIU0JhajliN1lNMnptSk5mZDh3Sjl5SkhKc1BXNmY4RXgydFFrZjFvVVp1VnJHRGI1ZnV0OHoyQngtUERQZjdENktoM1oyRDRDRWl5cXFscWxRTkl6dUkxb3l2TGoxclVtRmlySXdKd1pscDY2cXZ0a21JODhjc29oR2ZxQnNKdWpXY2VReHIzTGFzTjFtUEZaN0xNaUxz?oc=5"
+   ]
+  ],
+  "first_seen": "20261222-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-21",
+  "ko": "이란군, 호르무즈 해협 동쪽서 미군 MQ-1 드론 하루 두 대 격추 주장 — 유조선은 기뢰 접촉으로 화재 발생",
+  "en": "Iran's Army claims downing of two US MQ-1 drones in one day east of Strait of Hormuz — oil tanker catches fire after hitting a mine",
+  "ar": "الجيش الإيراني يعلن إسقاط طائرتين أميركيتين من طراز MQ-1 في يوم واحد شرق مضيق هرمز — اندلاع حريق في ناقلة نفط بعد اصطدامها بلغم بحري",
+  "q": false,
+  "verified": false,
+  "confidence": "med",
+  "links": [
+   [
+    "BBC",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QdUZTSGxNbHlLbWRib0xIVzU1bVRvYXVlWjZFQ0RTd0tJWXRIdUtORFhRMkNobW1GaldNbG1PZzNBSTZvbWJHcmloRjAwUTUxNTBxeFN3T3VTd2ZWOWfSAWNBVV95cUxPUmNsTmFXYW8wV19sd09wQ1NFVXVwLW1iWnhxMHpacGp4TEFpMnB2eHZXTy1BU2NhVDFJRUdIdzN5OWl4RVB4TWoyUFdnN1JMWFNDQmNZY2R3Z1ZwVG5ST2JRR2M?oc=5"
+   ],
+   [
+    "PressTV",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVTlFcm5oY2M4ZUpzY2pEQ0RtNE52eVhHX2hxNGhkSnlMSXdYcGhKLTRaa0Z0cDRTSmZSaDc1OU16WkFreHpreVlzOVdEdmphWTNxV0psZ0xJXzBGMUgzd09OWU9hSUVoUTFwOXlOQWRGS0xjWTM5cUNtYmloMlRzbmtqUWVfT01SMExhZFVZMDBIbmRNbHI2MjdCSWdicFpfWVo5OUp3R0pwNGN2YjhFM1hUNWdXSXdEOS1XMGcxblpEN1E3T2ZhdQ?oc=5"
+   ],
+   [
+    "Tasnim",
+    "https://news.google.com/rss/articles/CBMiswRBVV95cUxOTEFyOW5Db3JfLXk4MWJ4bldmY0xlVElTR09fYV9PdkJ5NGtPWERSNVlJRmM4MWJTV1U4RGk2RndTYkJPczc0c1gyMV9YQkUxQkhEcUdOR1dENjh1cUYyQy1iNVZkU1hjd2NMUm5BcUpZZUF6aEM0TlNfR010YjlKLXlsUjVxNTU5aFIxMkhfMVhmaVNSWU83VG1WanJtZUVoWlJEYUpieklJVDZKSzhUT2UxbG1jbEgwMmV3MzVfakV3SVBZUGhwcnM3YlpycFdWYnk3V0dELWEzZElyYlQ0M3V4NmxhNUQtd2hGdXUxR0FsdldrVS1IZlR2alZzQTlsbXRfTC1zQ0xnV2JSMWUwSFNfUDItTlFOTUlnclRXV3ZVekF1VkRVYmJvZnRHX2JyWTE3bkd0MUJkRDh6VnpiQm90TndZSEtWeU16UXhwQ19aRkU1VXU1LUhtTTJmUlo0TTJsMXhVWm4zMVFRYXRBaWdXaXNXQzE5OExfMzdhNHlSM1diSDF3dFBaN0REQ0dqUDFVcTFPZU9wLXJFc2xCMG9hTEZrRTVqbG1CdzJyS1FQdF9ieEZOMkVXaFhCek9UcEdrbmM0X0ZSUWVIbHdxbWNWazB0ZnRjYzBtODhzR0dkVlpLUGx6ZGhpdWFJTGxETWhPVk5JLWtnQThiM2MySG82R3ZzZ2F0eGVRSUh4WlVicnVUSG9wRmpKaWZEM1RPa3F1NHdSemJqYVRteERYNzNZd9IBuARBVV95cUxOMDR6NzRfVms5Szhnd2M3LVRuc3ZjVzlzYjNiNnByTHZfVGpjSFc3WTZzUXRBNF95eDlqQl9BdkV3VDF2Q3pPbWl3a2tFblJndGZwMjBDTWRDaFlXV2tUWlNjNjM5VlI4Z09jdjV6UUlQTXJUVmNPV0V3T0pvT0ZsYVdqQ19ROFpvWFkzQmx3LWRwaVQ5c21vRHhBWUpVRkpscG5reEV6bHFGXzJJTnhyU3A5REcwYWpsajNkeG8zYUc3ZVVaOEROeWdNVzZSdE1Xd2RFT0xYTFRraTVZck9BRllIaV9acjdHd2lfLWExUC0xUVRNd2tUMFNpQkxuWjJQTTlzUXRHcnRyMDk1bG1oaWhkcWdJeE1HR0xoMkhKQzBrZS1zdTd3dWRDQW1lY1p6WDIyQTJhcXJXX0JxU0FZRTlsb1pGOFk5R3VNNDdqb04yYldZX2RIYS1kUzJ3b25sX1FfTlRMemNJNDdQTjRHYlBsWlRIdmJwb1BOMTFud0RwNnM0RHlKMllwNmRENlN1OVU0SE8zU01qWGxaUDkwV3dTclhheExhNXlFYmtpN0JKbnVEelpfMy1RaVNXRTNXMW9sbDVDYUozVU1JaFFSZUM5ZVJXdEFRSlFXYTlUYjNfc0oxY1VsQmtTZ25PVWQtTURza0FMV2hsbXVXLXFZeW1ISEx2b1NWd1N3bEM4b0xTcVZtZnJydTFwYkJTSDlqeS1qcXFUVFZBSUIwUTcwM1BNOS1SZkNM?oc=5"
+   ]
+  ],
+  "first_seen": "20261222-0700",
   "status": "pending"
  },
  {
@@ -1701,106 +1801,6 @@
    ]
   ],
   "first_seen": "20261210-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-10",
-  "ko": "미 중부사령관, 개전 13일 전 백악관에 이란전 후폭풍 경고했다는 문건 공개 — '명확한 목표·전후계획 없으면 더 나쁜 이란 정권 등장' 우려 제기",
-  "en": "Report reveals US CENTCOM commander warned White House of risks 13 days before Iran war began — cautioned that lack of clear goals/post-war plan could produce 'worse Iran'",
-  "ar": "تقرير يكشف أن قائد القيادة المركزية الأمريكية حذر البيت الأبيض من مخاطر قبل 13 يوماً من بدء حرب إيران — حذر من ظهور 'إيران أسوأ' دون أهداف وخطة لما بعد الحرب",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcUFZVWZ0bTZHaUdNUjlTUWdwWWVtUFFEMWlvaDhKNkR2cG1mSndKQzRfam9udUI3OElSb04tMl9Ybm5naFpiT1BYQVcxYzRaM2pMeFNibElGQVhZY1RyY21fSFd5b1Bqc1BUWHhaZlI5YmlHdHBxRWJhd09xWGdOY2xodC0ySTR5NWtRaUNiR3RJc0x1eVM3WVhKLWUtRUJIMW5Sc0JxbE9Bemlvb2d6OXZsMDR6M1ZsMzIyMkRUMjcxMUE?oc=5"
-   ],
-   [
-    "JTBC",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fODdXOVhrREM0NUxSQkVVem0zWU15V1pON045XzVrdDZCM2haWlNld3RsbzBzMzRzNzdiNlk4OER4X0JVQTVBMHVRbVV2UTZrdVE?oc=5"
-   ],
-   [
-    "뉴시스",
-    "https://www.newsis.com/view/NISX20261210_0003903612"
-   ]
-  ],
-  "first_seen": "20261210-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-10",
-  "ko": "네타냐후 실각, 아이젠코트 신임 총리 취임 — 19년 집권 끝내고 크네세트 신임투표 통과, 이스라엘 정권교체로 중동전 변곡점",
-  "en": "Netanyahu ousted, Eisenkot sworn in as new Israeli PM — ends 19-year rule after winning Knesset confidence vote, marking turning point for Middle East war",
-  "ar": "الإطاحة بنتنياهو وتنصيب آيزنكوت رئيساً جديداً لإسرائيل — إنهاء حكم استمر 19 عاماً بعد تصويت الثقة في الكنيست، نقطة تحول في حرب الشرق الأوسط",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/12/11/rise-of-eisenkot-israels-first-mizrahi-premier-not-an-obama-moment?traffic_source=rss"
-   ],
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss"
-   ],
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss"
-   ]
-  ],
-  "first_seen": "20261211-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-09",
-  "ko": "예멘 후티 반군, 리야드 킹덤타워 미사일 공격 — 13명 부상, 사우디 일주일새 3번째 랜드마크 피격",
-  "en": "Houthi missile strike hits Riyadh's Kingdom Tower — 13 injured, third attack on a Saudi landmark skyscraper in a week",
-  "ar": "هجوم صاروخي حوثي يضرب برج المملكة في الرياض — إصابة 13 شخصاً، ثالث هجوم على معلم سعودي بارز خلال أسبوع",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
-   ],
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss"
-   ],
-   [
-    "The National",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb3hOb3JwWkppOVFyZS1helVTOXlQTXQ3ZVpjRGJkMXFGRHNPRUpnRkY2NW9fSk5pTDJ1LVJjWmtucmhrS1lQSFNXTUNrSVpRSGp3R1hjaGRNc2luX2RwT1pTRHNvYUVHV2Zoa0p2dDdyV2h4RjFQTG5rUmNwdUItX1pJdzRFenJaTW52ZzBHR2FyTmhLd2xTbG1TQjl1R2xZRHNpbE5NQl94dUExUW16N3h5Q2hMQ09MV2ZJ?oc=5"
-   ]
-  ],
-  "first_seen": "20261209-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-09",
-  "ko": "후티 공격으로 사우디 카미스무쉐이트 알아흘리야 가스시설 운영 중단 — 사우디 에너지부 확인, UAE는 공격 규탄",
-  "en": "Saudi Arabia suspends operations at Khamis Mushait's Al Ahliya gas facility after Houthi attack — confirmed by Saudi Energy Ministry, UAE condemns strike",
-  "ar": "السعودية تعلق عمليات منشأة الأهلية للغاز في خميس مشيط بعد هجوم حوثي — وزارة الطاقة السعودية تؤكد الحادثة والإمارات تدين الهجوم",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Qatar news agency",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORklhal9fd3FleFZsNzRXdV80TXNCeFpsbEdkR2ViR0xBeVpRVmQxX0loR1lSR2JIZVItRXlqa3dUejRGcXlCM3NoLS1SdzBJQTRhWWFHRDBrS01wOVpsOEw4TlhaR1RORG1DNXltcFFuQ296ZV80b003Mk1UVy12RHV2UldqR1o1QkJkc240d2pCc3M1bU1MenZxYmM5OGtTamNSZ3BKUVZqOVU0RERuNE9aa0VsbFhDUVN1cmR6bzd2dU10TjhsSHFRcUlMRHd2cTNYaQ?oc=5"
-   ],
-   [
-    "Qatar Tribune",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSXNPbHRMbjc1Unh1OE13WXNRUFNnUUdidXpOOGRUckpkS1hfOExweFdadDBLZ3VBbDBFS19DMTRPclBTN3cxYVVMV1NGUnhxRDBnbm1LRkRxTUdiLTVFX1BaWG1CdWpMMkVSUS03Z2VPRFRrU013NV9PMVJ1TU4zOENlWS1LaU56cmdxRHVkdVlOYWVpTzNVQjNjU3JjOW5Ec3pBM0VYal9pbldJUGpyYTl2SnlhUQ?oc=5"
-   ],
-   [
-    "The National",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXZ1bVlXblF6bWo1cmpCWk8tV25fVWR4Yk81cDR3dlNJdWNsRG9ibHdkWU9hcHhWRUJEbXhUdTh2TzV2NzZHU2hnYUptanZTanBhdmh1U2t5b0gxcmpPYVR6WUNRNVQ0eTl4SmhHSFdmbnhtZGd2YkJpZklMeUkyZXdWSXZYLUs5M0dNNS05MFVURU0?oc=5"
-   ]
-  ],
-  "first_seen": "20261209-0700",
   "status": "pending"
  }
 ]
