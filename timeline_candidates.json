@@ -25,6 +25,98 @@
   "status": "pending"
  },
  {
+  "d": "2026-12-22",
+  "ko": "이란, 이라크 디카르주 차량 피격으로 자국민 3명(혁명수비대원 포함)·이라크인 1명 사망 — 미국 소행으로 지목하며 보복 예고",
+  "en": "Iran says vehicle strike in Iraq's Dhi Qar kills 3 Iranians (IRGC members) and 1 Iraqi — blames US, vows retaliation",
+  "ar": "إيران: مقتل 3 إيرانيين (من الحرس الثوري) وعراقي واحد في قصف مركبة بذي قار العراقية — تتهم واشنطن وتتوعد بالرد",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/revolutionary-guards-iraq-militia-commander-killed-iraq-attack-regional"
+   ],
+   [
+    "The National",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNEdsdmRRdE16ZldUU1FNaW5xX0dYNVNkSC1ETkpQNEZMQzJjQlE3MER4elhlcHhTOW83TFRydEhTVzRGalpfdlpVZkZnNkpwZjJqdlBmN25ielN4RU9MZHgxVVFiT1I5d01aUWZCLXFqalFTXzE0X05NQkV2a25mcExfV25MWFc2THplaFVZa0lDUzZlaVNLX1dDaFVkaElYbXdrdDN3Y2hLQWlOWXRKRDJrOA?oc=5"
+   ]
+  ],
+  "first_seen": "20261222-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-22",
+  "ko": "이란 IRGC, 쿠웨이트 알리 알살렘 공군기지 내 미군 패트리엇 미사일 방어체계를 지대지미사일로 타격했다고 발표 — 쿠웨이트 강력 규탄",
+  "en": "Iran's IRGC claims it struck a US Patriot missile defence system at Kuwait's Ali Al Salem air base with surface-to-surface missiles — Kuwait condemns attack",
+  "ar": "الحرس الثوري الإيراني يعلن استهداف منظومة باتريوت الأمريكية في قاعدة علي السالم الجوية بالكويت بصواريخ أرض-أرض — الكويت تدين الهجوم بشدة",
+  "q": false,
+  "verified": false,
+  "confidence": "med",
+  "links": [
+   [
+    "The Peninsula Qatar",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0dUajVxdFctNzhGMHAxMDJLN1I3ZnhDdEVzbUhoaGx4d1NlSXBoOEszSk5uMFQwYWx3eXI5SEZQQWFGbUE5c3pfQzdIamh3VS1lbGJnQ3lKaEdxaFcyaEFKYW1oY1BCNlRDai1YczRQLXZ1M3BRX1lSenZnbDhHSWVubkhDbWVYVUdqTjNtbFpDNlE?oc=5"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss"
+   ],
+   [
+    "서울신문",
+    "https://www.seoul.co.kr/news/newsView.php?id=20261223014002"
+   ]
+  ],
+  "first_seen": "20261222-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-22",
+  "ko": "이란 최고국가안보위 사무총장, 12/20~21 테헤란·이라크 디카르주에서 이란 국민 5명 피살에 대해 '고통스러운 보복' 경고",
+  "en": "Iran's Supreme National Security Council secretary warns of 'painful retaliation' after 5 Iranians killed in Tehran and Iraq's Dhi Qar on Dec 20-21",
+  "ar": "أمين المجلس الأعلى للأمن القومي الإيراني يحذر من 'رد مؤلم' بعد مقتل 5 إيرانيين في طهران وذي قار العراقية يومي 20-21 ديسمبر",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "뉴시스",
+    "https://www.newsis.com/view/NISX20261222_0003920063"
+   ],
+   [
+    "뉴시스",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqMGtOQ1dmeGc5X2RtZGZQalNWb0pxZEVId2xFT19KV0Z3b2VVemxsZ3RUQnlYNW9XZVRzRVp3TGpIdkR4MVZHUUsyT1lEU0FGOWZjelpIdUdfcHVJcHVnbg?oc=5"
+   ]
+  ],
+  "first_seen": "20261222-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-22",
+  "ko": "후티 반군, 사나 외곽 텐트촌에 대한 사우디 공습으로 최소 13명 사망·41명 부상 주장",
+  "en": "Houthis claim at least 13 killed, 41 wounded in Saudi strike on tent camp outside Sanaa",
+  "ar": "الحوثيون يزعمون مقتل 13 شخصاً وإصابة 41 آخرين في قصف سعودي على مخيم خيام قرب صنعاء",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-13-killed-saudi-strike-sanaa-outskirts"
+   ],
+   [
+    "PressTV",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU1RjN2ZSbFU2VklCTlVCanYtVkJDSXhMSmVVTmJrUGFHakdJempqMEVrd2EtanpWcW9HcHZaSm4yTWZFLW9UOEpRRlplTFZBeVhaVTFVd3lGanpfWHkyR19rdHljd2xUTkFBd25XRlJYZktwaGEwQlFYb2dlVkpVR052MGltWWwyR0oyMkVwOThEQUZGTXBHNTl4b25LVkk0ekFWTi1OS2w3ajBfcFlKVmdKSy0yMjhFUWJNLU9vMkN0Wnoyb0RKbjJn?oc=5"
+   ]
+  ],
+  "first_seen": "20261222-1530",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-21",
   "ko": "헤즈볼라 지지자 베이루트 대규모 반정부 시위 중 총격으로 1명 사망 — 20만명 참가 집회 후 총격 발생, 나임 카셈은 '이스라엘에 1만명 사망·3만명 부상' 주장하며 저항 '한계 없다' 선언",
   "en": "One killed in shooting at huge Hezbollah pro-rally in Beirut — After rally drawing some 200,000 supporters, gunfire kills one; Hezbollah chief Naim Qassem claims 10,000 killed and 30,000 wounded by Israel and vows resistance has 'no limits'",
@@ -1725,82 +1817,6 @@
    ]
   ],
   "first_seen": "20261212-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-11",
-  "ko": "미, 호르무즈서 이란에 '72시간 공격 중단' 제안했으나 이란이 거부",
-  "en": "US offers Iran a '72-hour halt to attacks' in Strait of Hormuz, but Iran rejects the proposal",
-  "ar": "الولايات المتحدة تعرض على إيران 'وقف الهجمات لمدة 72 ساعة' في مضيق هرمز، لكن إيران ترفض العرض",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "연합인포맥스",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wY0d1Q2syT2dteElSSExGWjdOZEpvVHF5YVE4WWNyWTduaEIxYk9kWHZXaDZ5MDV3Q29tREcyWmVVS2tab0tVeU1yc1JvcTI4ZGMweThHTTdoUUhNT3JiS2JvSWplU2xteFNtYURkZHRlQ19F?oc=5"
-   ]
-  ],
-  "first_seen": "20261212-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-11",
-  "ko": "UKMTO, 호르무즈해협 통항량 분쟁 이전 대비 80% 감소 지속 — 지난주 독립확인 선박 통항 161건에 그쳐",
-  "en": "UKMTO reports Strait of Hormuz traffic remains 80% below pre-conflict levels — only 161 independently corroborated transits last week",
-  "ar": "تقرير UKMTO: حركة الملاحة في مضيق هرمز لا تزال أقل بنسبة 80% عن مستويات ما قبل الصراع — 161 عبوراً مؤكداً فقط الأسبوع الماضي",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Tehran Times",
-    "https://www.tehrantimes.com/news/533048/UKMTO-Strait-of-Hormuz-traffic-remains-80-below-pre-conflict"
-   ]
-  ],
-  "first_seen": "20261212-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-11",
-  "ko": "미군, 쿠웨이트 美 군사시설 이란 드론 공격 사상자 규모 은폐 의혹 — 워싱턴포스트 보도, 내부조사서 방어체계 실패 확인",
-  "en": "US Army allegedly concealed full casualty toll from Iranian drone strike on Kuwait base — WaPo reports internal probe found defense systems failed",
-  "ar": "الجيش الأمريكي يخفي حصيلة الضحايا الكاملة لهجوم الطائرة المسيرة الإيرانية على قاعدة في الكويت — واشنطن بوست تكشف فشل أنظمة الدفاع في تحقيق داخلي",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Tehran Times",
-    "https://www.tehrantimes.com/news/533044/US-concealed-full-casualty-toll-of-Iranian-drone-strike-in-Kuwait"
-   ]
-  ],
-  "first_seen": "20261212-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-10",
-  "ko": "이스라엘 크네세트, 네타냐후 실각시키고 아이젠코트 신정부 신임투표 가결 — 네타냐후 축출, 전 참모총장 가디 아이젠코트가 8인 안보내각과 함께 총리 취임 예정",
-  "en": "Israeli Knesset votes to oust Netanyahu and install Gadi Eisenkot-led government — former IDF chief of staff takes over with 8-member security cabinet",
-  "ar": "الكنيست الإسرائيلي يصوت لإقالة نتنياهو وتنصيب حكومة بقيادة غادي آيزنكوت — رئيس الأركان السابق يتولى الحكم مع حكومة أمنية من 8 أعضاء",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUE0yLVhhY0JIU2RJalRGdXhDQ1dUZ25hdDM4LUxQcUJZaHBtaG9JTkpjQ2JMUzhvU0IxNjJVTFVYeEkzcS1WYzRlMnJJNDJzRktsWGFsRWNNRXFQcS1WSWJob21wTmhwSlVRZGhrTDFzbldWRms5NV9iSzdyRnhRVHBaZk5ORG5lU0poVHR4VlREaTjSAZgBQVVfeXFMTWN5NXg4cGNMQmJOZktaSU5pekZmdGg1YW1rcURhNkt0bF9raDVEUVJSRDVJUWRfS3Y4QUc0eHllTGwwT0NhZWp6dTZoZG1DUWNDTWUzWjB2V3F6bkduM1ViN0dXZzFmVkpoMHdNQ3Mzcm1waXVwbXRoZHBJYkYwOE5UbXowc29MMWdpdjN0a3Vvb1V1NVY2QnM?oc=5"
-   ],
-   [
-    "NPR",
-    "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
-   ],
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXo2aWNDem05Zi0wc1hKWE5RdnVrVTNnd3k3M0E5Z243R1RWeWhDcDBWY3RnQ09kcUY3UDZLdndrQkJBc2ZPRERpR2ZGRkxGd2VVSzJsNDUxWThZd09OQWNxQVR2dWwzeUVJNFhIVE9BUWM0eTdTUnkwc2p5QWhlYnpLNndDaTNyUGcxNEg3cWZOSUQzR2ExS2RtRE5yMDdQNEM1WWtZZk54Y29VV013RWhBNWdMTmo2TVdfSQ?oc=5"
-   ]
-  ],
-  "first_seen": "20261210-1530",
   "status": "pending"
  }
 ]
