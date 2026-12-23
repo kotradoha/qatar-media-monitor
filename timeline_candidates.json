@@ -1,5 +1,76 @@
 [
  {
+  "d": "2026-12-23",
+  "ko": "카타르 나킬라트 LNG선 '알샤말' 피격 — 호르무즈 인근서 미상 물체에 피격, 승조원 부상 없음·피해조사 중",
+  "en": "Qatar's Nakilat LNG carrier 'Al Shamal' hit by unidentified object near Hormuz — no crew injuries, damage assessment underway",
+  "ar": "استهداف ناقلة الغاز القطرية 'الشمال' التابعة لشركة ناكيلات قرب هرمز — لا إصابات بين الطاقم، والتقييم جارٍ",
+  "q": true,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Reuters",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd2hPVXpVV2Y3c2thYVBkelNHSU9KNFNWTWVKcGJ6bmJxSEFCbGVBRVdhU3RfdlE4RG5CTnlCZVV0eFBNSDN4b3p1c1ZmdXVMWW1lSWJCZ2M1YlpGaGI4UmltaEZnZF9PZmRpeG1odE5feXR0VzZIN3REYmdjSXVUSGhXUVJYTTVHdW9ySmZXeE9xcVRHSk15RzlvaEtUUGZQMjN3akJZVkZ3X1RUSGYzM1hLaGZfZVdm?oc=5"
+   ],
+   [
+    "Doha News",
+    "https://dohanews.co/nakilat-lng-carrier-al-shamal-hit-by-unidentified-object-in-arabian-gulf/"
+   ]
+  ],
+  "first_seen": "20261223-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-23",
+  "ko": "호르무즈해협서 위반 유조선 5척 추가 기뢰 피해 — 이란군, 카삽·무산담 인근서 유조선 5척(2척+3척)이 기뢰 충돌로 화재 발생했다고 주장",
+  "en": "Five more 'violating' tankers reportedly hit mines in Strait of Hormuz — Iranian military claims 5 tankers (2+3) caught fire near Khasab/Musandam after striking naval mines",
+  "ar": "إيران تزعم اصطدام 5 ناقلات نفط مخالفة إضافية بألغام قرب مضيق هرمز واشتعال النيران فيها قرب خصب ومسندم",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Anadolu Ajansı",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnA3d1E3QTdfMDV5OEdFcndBd0hMeS1nUnJPMHdTS0RuVkhMSUtlcy16TGZnM3BuTXROQTRod1hmNk5aS3h1Wm16RjVVTmhfWTlOVEVrRjZocnpYSnphbHNLRnJkZjQ2Rnh1MTBPRERWVWVRdXpfWUNQMENsQ3VpYlRCSUgzbUVKSG96QTdxV2VWeFlDLURXSm9DeXV4bmdOc1JHeHpRVi14N2RhU1ZvMzlrRnBsSzZRQmFFY0hoUEc5TUJNcVE?oc=5"
+   ],
+   [
+    "Tasnim",
+    "https://news.google.com/rss/articles/CBMivARBVV95cUxOWVZMS0xTZDNyTm9zeU9xZmlQeVBDNkZ6V2VPcG1xV0dvODBMdXFTek1vTjRzaFJPRlBUVnE0UjE4WDRpN2pMM2xjMlljX3k4aTlBYXZDNHVVYUNBczJORDBKdkNveklPOXhFUzlIenFZTTNuZ3BYZ0RFcm9hVDJud1ZpQlg0ejQ5RXdYZ2tNMTVlbDdOX1FkM2pZY0k5WkJGZDkzbWw5X2xfc0t6bFNtdC1rSUxrR1V4cW1LVjZOSXpuUWNTeTBPc3lUanVPV1g2TDVGNnZkamppRFp6anJOc0JkZUpoektYemxoRERtdG00d19MRVVDcUl3TE9hZUtwMUo1VzRyNGxnRDRXbE1MLWxZeDl5X21iZW5DdmROelJmTDJPaVMyRk5UbUJXUWlpdVA2WkxVQzVneTRXckpYRnV4a2hVQ2hmV1JYQ2Vyck1sMTRURmg4bzR1bUplVXhzMFZIWWlUenZkNmQzbFJ5QmRZYkpDN1U1WXdibkZYeG9iRFNERjI0SWN1Y293YjAyQWtsTWRpNFM3TVRpWnA1UmhBWjZ0bE4xdDBKUlVhTVpCT001WUVNUWJxaC1XbFpfcmxmb0tkeHJTa2dhOFhzdExsR1E0bFB1TFpIUHZXT0I3XzhGZ3lvVFdERG9TNFFOSU43RjljbENHN2lxTnN1Wm5HQXJJdTVvUW9pRWJreTVmWWNOaEZuaDF1WEpQWm82V2EyRHYwQ0NlUE04dUFkWF9hNHpITmR3MmctUNIBwgRBVV95cUxQenFsWlZLNFBjZ3VqaWM2ZEdWcGN4ZkthSHJMS0xPckN0WG5nV1VReWtzZ0ZNOWdNS2h1YnVJQXUtSG1WRzhjTi1jdlVJOG82WVBBVjU1SnREcllVNHBydmk5V2lRWXlZcjVJM1NfUGd2WVNfdWxfdWtLdzc4a0t5ZXpSenljY0xxbGp6ZDA1OHBSVXJNckFvZXdLX1JydU5URFJtamVwdkttZEFKZ0hxc251dzZIdGNZWVJsS0ZRV0hzbk9fODNXcVl4WEhCdnhybFREMTZjNHpUeDA0UnFuRGdsZFpjd1FBb2Jia05UQkU0YzFwMzdKUDcxNWRjb3RRbWxPdnhrYXhCa2xNdFJHRjFqcDJRLWotbzYzeG1KVzVwMEQtSDNMVGYyblZwLS1LaTJKb0pZdV9VZEJKUHFWSlhFUXVKVGdaRU50NWo3ZXJOak04aHpFeHRrXzlMS2dRTmdpUW9nSnEtMy0zYlF2MGl6Y0ZkQ2ZOdE05VG5CeHRaNVI0TU4yZDJaUERHTmJHUXh2ZGd4WE5KX1NyMHYtYi03UXhRZU5EQnFCSVNqaVpYS2RvcHk5QmFtOWxRUkE2TWFObHh4MDcyWEk1UXZKd0h0eHc2V2IzZVhwR3lDUVE2b0UyaTcwQVhmLU1vY1QtWjE5dUpTUlppWXlUWXp0ZzdMZXJKTk02Q1lqdzRDb3d4SjM5SEpEU3VzU2I4MzlpN0NiRHdjeFNkUUFnNXh4N3BkczZFZU1reXhWU1FyLTk2QQ?oc=5"
+   ],
+   [
+    "Tasnim",
+    "https://news.google.com/rss/articles/CBMi0ARBVV95cUxQVFRkVUx4UFhfY0NPWHA3LXY2b2tsWTlpeWRNcGUzTktPTTV5dVVZU01JTzlTbXNlNzl6c016SDhEQWJCek13Vk5FSXFKNnFOWS1NM3l0cTZDOHA3UlJYb0Y2T1BzTUxMX3g3Q2Z5SXFxY2Vja25YTmhwZWZCWWNpdXVkeFNBMHJSdzNPeWlPWWRPb2NoSjhxWlplc2RmZGV5VUMwOEtqRjRPekN3U3JmbC15bFczc18zbWZpVGd1QThrLS1UQUQtSVUtWWpOM0lXM3FHcFpvNVJlSGhycmZNeEstRXl6a1FHTTRvUWd5OWxCX2VZeUxCVHNPY3dGRHZPcXhESHljNzNEbHltSkd0dm5PcUoyYllJMWJQeFFtcmUzRVJRNDJqVEE0OU0zRV85Z2FpQUNTQlF2dUtpc3dYNkNkUllxNjd6MnVzdGdvWXptSHMyU1ptX3NxVUkzN09VbmxLcFJoQkFpTUszTDNKaFY1WHYwQjlndkZXalVPSmVXdm5tME5PaEFKS2piNGdsa00xbVNnZ3ZqWk5XVnpPSUFJOUZfZl9YX2tHS0YweUNWREJLWjZjUjl6eW9WaXRBRUI5aTI0MjJRM0xWZFRIZ2RNa0JMc2dBa2JvUnlYTEVTTU9MVEptNVFLcXNtcVFWWHN0dnBTRlhPTjExcVBJS3dYRTFOWGR4bUh1WXY5U1pzU29BYmxBdkNTNnZvc2Y2bUlfczdkVmpxSDl2ak5jVElKcTA1b09UcUNVNHllTXdPSy1VeHdpRmc0bjVGNWVN0gHWBEFVX3lxTE1nWHJqVk5RYlhNU1FnRnc0ZGQzVDc1OVNWc01Db0JrWWNrYnFEeUJ0UzlzU0hBRm5leVdjdjFkbjFvS1lVSTQwLWNOc3VFdXpUOUJCZml5eElEZW1RSUQ4VGdfUkdZSmU4aUlaYUI2OE9tNTNnRWFyWlVibmg3YTNKazRCVms2QVNsd24xOF9MY0E2YlVKZmE4MzhnVVBURnAxUTc2UGZ3aEtGbnpYVkZoWGRPUmljZV9keVZKaTVRWDJkazJtMXdjQ3hJemRmTGhRVEJ4ZkVpMXRVOFE3RXh2aFhQaDNEek9sUFRuNjZlUG8yS0lodWIyTzZld0RMcUpWNlV6UVZUMEF3MVNENzJtaU9LaWlDdm1pNmNxUVdMbURVVW1RemF6UFk3UnRLRlFSNG5Za0ZYbDc0OUpLRTJ4X3lueUxVMGFPU3VPcGNLWkhaWXo0aC1Lcm40dmhtaGczSVI1WFRsNjlxbndOWlBQRmY2VzVfaE02NjlLV0xUeEZ0ai1pYzJiTmFMRmlvNUdrbk5MNTU2SlBMXzFTbXoxSHFxWlJwWGZlbXNBRjBpaXAwaE52ZUNtR2laUUlDUjdEWkthMkM3a0FMSEJCaE5Cb01KRHkwSWZ0b3FJYkl5N3FEQUVVMGxTY1NmVVFiMDB3QUs1RWI1enJNN2NMYTZIUkJjMTRRbWpfZ2pxeWpqN0cyLUtuY09Fc3BIdnBMRmtnaUhuS201MEV6LXlxZThvb01PUUt4MHk4eGpOTnUtbm1UdG96Y3hJMVZxb01IWXNBeWFmRUE?oc=5"
+   ]
+  ],
+  "first_seen": "20261223-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-23",
+  "ko": "트럼프-아이젠코트 첫 정상회담 — '이란 추가 공격 당장 계획 없음' 발표, 이스라엘 군사원조 종료 방침 재확인 및 이란 핵저지 실무그룹 신설 합의",
+  "en": "Trump-Eisenkot first summit — Trump says 'no immediate plan' for further Iran strikes, reaffirms end of US military aid to Israel, agrees to new joint working group against Iranian nukes",
+  "ar": "قمة ترامب وأيزنكوت الأولى — ترامب يعلن عدم وجود خطة فورية لضربات جديدة على إيران، ويؤكد إنهاء المساعدات العسكرية لإسرائيل، والاتفاق على مجموعة عمل مشتركة لمنع تسلح إيران نوويا",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss"
+   ],
+   [
+    "Gulf Times",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUVrWk5MNEZzU2JyLXVud2RkV1NFajJUY0FDYWZOMHpxXzB6ekNwMVc2RnhoUjdLVVAyeG42bHhycTYxcV92WEwxN0hEeEx5el9lZGNONFRmQ1gtTlh5VnVZRF9wYlZGM3FHekdrUzY1SndWLTNLR3djT3k0ZWx2N2hPVTZyOHIxNGNTS0JhLUNhMVpfd1lyWUhfYzhQcUtsazg2U0xPOTVHUUZBMVpiU0FRQzE3WllCM05JRUFzV3VhZEly0gHKAUFVX3lxTE92cEZuMjhhOFhNQy1vQmI4RDhESm1PUlE1ekdFZmlJc09tUEoyY0NQWTRBSjhwdDdTTHVYXzlWSjgtSjNuLXZvZmU5bUJwNk9aLXFDd0dmNjdGYTBfWTg2cDNGYVpiYVc0ekdOelJkTElRYVdTNzFocVl5UHRqcDdKb0pyZ09zRWdIcDM4bThqSXQzVnRiXzFralBkX1ZMMnpSN2hBYUE1N2gxaGRHSG9DOXFMcHFRSktXNjhVekhnNTNvOVdUV2hHSFE?oc=5"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss"
+   ]
+  ],
+  "first_seen": "20261223-1530",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-22",
   "ko": "이란 IRGC, 쿠웨이트 알리 알살렘 공군기지 패트리엇 체계 타격 주장 — 미 영공 침범 보복 명분, 쿠웨이트 전역 공습경보 발령",
   "en": "Iran's IRGC claims strike on US Patriot missile system at Kuwait's Ali Al Salem airbase — in retaliation for US airspace violation, sirens sound across Kuwait",
@@ -1726,77 +1797,6 @@
    ]
   ],
   "first_seen": "20261213-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-12",
-  "ko": "예멘 아덴 해안경비대 본부 드론 공격으로 4명 사망 — 당국 발표, 후티는 선박 나포 보복이라 주장",
-  "en": "Drone attack on coastguard HQ in Yemen's Aden kills four — authorities say, Houthis claim retaliation for ship seizure",
-  "ar": "هجوم بطائرة مسيّرة على مقر خفر السواحل في عدن باليمن يقتل أربعة أشخاص — وفق السلطات، ويزعم الحوثيون أنه رد على احتجاز سفينة",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWVLZXVxaENfck1xT0Y4ck94c0hjY1c5RjF4eHg5bWVNRWJ4dG9FVzdmQnJiS0Q1ZzFhMUo4WnItWXk3ZEFDNzVCejVaa3Bpd2tYa2VJdFZRMVNzcFVfUnkwazA1NWM5YlVfMnpwSnJhbU0xbTF5UFVPSUEwdjJ1dGtaUUZ5SW13MEUtMnNGZjI0NUxBYnl4THd5M1RHVkFPOVVtRjZFOWNoT3hpQkROWWw5Z9IBuAFBVV95cUxQemt3TlE0MEdmeExJU2V0LWpJcWI0OFBpYl9YS1JIMHJwOFhYNHJDRENZRGFndmFDanZpRmJzeTRLa2VvckJ6VUw4TERVdHpnNUQ3R3ZHSXgwbnpmYzZIV1dLMGtGWjRaWlljZ3Q4cUVJZHpJWEhtQjM4Ulh6SHlFZFd3MWdOQzRoRWMySDdpbTh0bVRYQmxoWTZyR280TVc5TmE5SkhUSDNUbVdGR0lGS2JrTktYV2g2?oc=5"
-   ],
-   [
-    "YTN",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PU0c3UU45WVd5LThSUXNQVjh4Nm5oMUhBODVBVEpQbllIQy1YYjQ0eS0yYkFNZVR1bi1Zd3YyMm1PTjdMN3dEa2hKNWZHNEhZT0pVV1pyVm40djYxemJKN3ItQkwxUGhuZFJZZV9lcDVCb05jTWc?oc=5"
-   ]
-  ],
-  "first_seen": "20261213-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-12",
-  "ko": "이란 irgc, 부셰르 상공에서 미군 mq-9 드론 59번째 격추 주장",
-  "en": "Iran's IRGC claims shooting down 59th US MQ-9 drone over Bushehr",
-  "ar": "الحرس الثوري الإيراني يزعم إسقاط الطائرة المسيّرة الأمريكية MQ-9 رقم 59 فوق بوشهر",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-us-mq-9-drone-flying-over-bushehr-shot-down"
-   ],
-   [
-    "Mehr News",
-    "https://en.mehrnews.com/news/250070/Iran-air-defense-hunts-59th-US-MQ-9-drone-over-Bushehr"
-   ],
-   [
-    "Tasnim",
-    "https://news.google.com/rss/articles/CBMijgRBVV95cUxQNzExRDNJVDVEZFdUMG9ES0paLTZTX0ZsMHAwYXdJeGRPS01GNGhPLWtpQ3FwTzZudExBVmpvZHQ1R0tQanU2MWpnN09UOWJPeWd5ZmVjUDBveERCT05GMDdkRnBnX253NTQ4Q0Z4Q2xMdlctU2MydnNVazMzNi1ubjBZOEZGbnVRaGtGS2hXZ0xyd2xXZGtMME1ubDhBOHR3WjJrUXMtZ2k5V29Gd3FjcVZaVHFLTjktdGFxb1N6aVIwV3ZWY1JucjBBYThrTVlKQmRIQkRCWnBmd0U2dWVoX1B1RVQzaXZyZkJkbDNfUzEyeG9XYXpwY1RTbnRyZFFrRnJLNXY0ZmdmVHllVC1va2JuZVJMdDRCR1RkZlhDZWlmWXhoTVNPNlIyVnpmNDZRTzVrUnpTRjRBWXB2NElMeDdxT3BrWll0NE10b2Fyd2QxLUcxanFHSmZCSXI4eVByeThIU1djeWJMVTNmdXMzUVpObm9WVGEyV3h5RlpXLUFPeWwweUQwNGhGdXBGUVBrODJvZ0N2MW5icjRMd2x4YnJBVDNNQno4SlFvN3h1djlXckFYREJIc252WW5FdVduUGstLVdaaGNJbVdQbERaQUFRdW5LY1lXRXdiVlZjNHdkX1VpNTIxMmJhYU5mdUQxVU9uRXZlcXlkRThXVGRQWHV1YnJsWmRJNEVCekRn0gGOBEFVX3lxTFA3MTFEM0lUNURkV1Qwb0RLSlotNlNfRmwwcDBhd0l4ZE9LTUY0aE8ta2lDcXBPNm50TEFWam9kdDVHS1BqdTYxamc3T1Q5Yk95Z3lmZWNQMG94REJPTkYwN2RGcGdfbnc1NDhDRnhDbEx2Vy1TYzJ2c1VrMzM2LW5uMFk4RkZudVFoa0ZLaFdnTHJ3bFdka0wwTW5sOEE4dHdaMmtRcy1naTlXb0Z3cWNxVlpUcUtOOS10YXFvU3ppUjBXdlZjUm5yMEFhOGtNWUpCZEhCREJacGZ3RTZ1ZWhfUHVFVDNpdnJmQmRsM19TMTJ4b1dhenBjVFNudHJkUWtGcks1djRmZ2ZUeWVULW9rYm5lUkx0NEJHVGRmWENlaWZZeGhNU082UjJWemY0NlFPNWtSelNGNEFZcHY0SUx4N3FPcGtaWXQ0TXRvYXJ3ZDEtRzFqcUdKZkJJcjh5UHJ5OEhTV2N5YkxVM2Z1czNRWk5ub1ZUYTJXeHlGWlctQU95bDB5RDA0aEZ1cEZRUGs4Mm9nQ3YxbmJyNEx3bHhickFUM01CejhKUW83eHV2OVdyQVhEQkhzbnZZbkV1V25Qay0tV1poY0ltV1BsRFpBQVF1bktjWVdFd2JWVmM0d2RfVWk1MjEyYmFhTmZ1RDFVT25FdmVxeWRFOFdUZFBYdXVicmxaZEk0RUJ6RGc?oc=5"
-   ]
-  ],
-  "first_seen": "20261213-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-11",
-  "ko": "이란, 호르무즈해협서 이스라엘 관련 선박 2년간 통항 전면 금지 발표 — 2027년초부터 출발지·도착지·소유·용선 관련 선박 대상",
-  "en": "Iran announces 2-year ban on Israel-linked ships transiting Strait of Hormuz — effective early 2027, covering origin, destination, ownership or charter ties to Israel",
-  "ar": "إيران تعلن حظراً لمدة عامين على عبور السفن المرتبطة بإسرائيل في مضيق هرمز — اعتباراً من أوائل 2027، يشمل المنشأ والوجهة والملكية أو التأجير",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss"
-   ],
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMijwRBVV95cUxPb0Q2QzZqQWUyUzNIRTdrRG5ici0wbjY4TXB6QVZFdkNPZHFZMXRyRUZfSTZNS3lHMlppUFdzSW1hdzJDRTU0My01aHozZFlQSU5uUVBwSUFVN3JJUkJ0V3ctVlhVUHFTN3ZqWjl1RWd1NE1fMTRXeEQySDVwY0piNWd0aG1YM0FYanJodm94OGJTWHFla2dFa3NfbmdZTE5KQzBkRFVwMERod2JIOXl0b2ZidE56LXNlZTFVNExfanpEVVl4WS1laWRFZTlZeENzeFJlWEhTNmM1dWNrOXBOQy03TnhyclB2ckJUenpxUERsSDhhWnkwMGNhU0JnY3otZktoRzJBY2ZqVHJ0Zktaa19aNGZNMFVyTFZ6cUZqOERueGJsWXZ6VmtYXzJnYkZSSkN2b09JUUZwQzNXY1hld3huRzhjelZCR2hsSlJBbHpGek9pMEc2QWhlb00xcTN5eXo1cGdVbkVHeVpCVGlKXzY2cXNYRm1wY2lnTmdkbS1ETkRja1NqeWYwbkFRZjZWZEc2bTRnSE94U01BZWpBY01LaVk1eWprdWh2eUp6VWlicnl1M0tIV1NQLTV6N0pSLXJiM3A3RmxTa0dOT2VSZURXTnRNZkdQQjZrUTJVS3g2UkViY203MmU2dHczbFRMVkgxdFFYVlRXWFBodm5BdWxkOUFqMWxwbXR0cUItOA?oc=5"
-   ],
-   [
-    "뉴시스",
-    "https://www.newsis.com/view/NISX20261211_0003906120"
-   ]
-  ],
-  "first_seen": "20261211-1530",
   "status": "pending"
  }
 ]
