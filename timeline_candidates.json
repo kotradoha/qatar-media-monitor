@@ -71,6 +71,81 @@
   "status": "pending"
  },
  {
+  "d": "2026-12-23",
+  "ko": "카타르 LNG선 '알샤말' 피격 — 이란이 카타르에너지 공동소유 LNG운반선 '알샤말'호를 걸프 해상에서 타격, 카타르가 '최강 어조'로 규탄하며 자위권 행사 천명",
+  "en": "Iranian strike hits Qatari LNG carrier 'Al Shamal' — Iran targets LNG tanker jointly owned by Qatar Gas Transport Co. in the Gulf; Qatar condemns 'in the strongest terms' and asserts right to protect its security",
+  "ar": "إيران تستهدف ناقلة الغاز القطرية 'الشمال' — إيران تهاجم ناقلة الغاز المملوكة جزئياً لشركة قطر لنقل الغاز في الخليج؛ قطر تدين الهجوم بأشد العبارات وتؤكد حقها في حماية أمنها",
+  "q": true,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker"
+   ],
+   [
+    "Qatar Tribune",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlc0ek43Uzd4cUJiajJhUkdFVWk0VXM2MmQ5RlZEbHNaT0NBaDFjTjVqNjZoWUpHenpITHNGLWQ0ajE3ajBCci02TkQ4dUhhaU1VM2IxOXZwLW1ZdjBUVUZHeDVnX3hwUHByLXpNTnZjUmV0Qk1LUndoVkxKQk1iUTJzNG5OaHJ2QmUxVHgyaWtvNDBiamhJRzdDUllkeXJ1NHd1dnZJVVBITDZoS2c?oc=5"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-tanker"
+   ]
+  ],
+  "first_seen": "20261224-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-23",
+  "ko": "호르무즈 해협서 유조선 4척 기뢰 피격·화재 — IRGC해군이 위반 선박 겨냥 기뢰로 유조선 4척에 불이 붙었다고 발표, 사우디 주도 연합군은 리야드 겨냥 후티 드론 4기 요격",
+  "en": "Four oil tankers set ablaze by sea mines in Strait of Hormuz — IRGC Navy says mines hit four 'violating' tankers; Saudi-led coalition intercepts four Houthi drones aimed at Riyadh",
+  "ar": "أربع ناقلات نفط تشتعل بألغام بحرية في مضيق هرمز — البحرية التابعة للحرس الثوري الإيراني تعلن اشتعال أربع ناقلات 'مخالفة' بألغام بحرية، والتحالف بقيادة السعودية يعترض أربع طائرات مسيّرة حوثية استهدفت الرياض",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/four-drones-intercepted-and-destroyed-over-riyadh-saudi-led-coalition"
+   ],
+   [
+    "IRNA",
+    "https://en.irna.ir/news/86357761/Two-more-oil-tankers-catch-fire-after-hitting-sea-mines-in-Strait"
+   ]
+  ],
+  "first_seen": "20261224-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-23",
+  "ko": "NYT, 美 해상봉쇄 반년 만에 이란 원유수출 사실상 '제로' 보도 — 2025년 일평균 170만배럴이던 수출이 붕괴, 월 최대 3억달러 수준 소량 수출만 지속",
+  "en": "NYT reports Iran's oil exports near 'zero' after six months of US naval blockade — exports collapse from ~1.7 million bpd in 2025 to minimal sales worth up to $300M/month",
+  "ar": "نيويورك تايمز: صادرات النفط الإيرانية تقترب من 'الصفر' بعد ستة أشهر من الحصار البحري الأمريكي — تراجع من نحو 1.7 مليون برميل يومياً في 2025 إلى مبيعات محدودة بقيمة تصل إلى 300 مليون دولار شهرياً",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "YTN",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xV0haZDdwU2NRVXBEbXJqUU5KZ2NEWHhtRW9aNUQ4Qkh1aURkeFlSbGNWOGhrNHBpRXhhUVZKdENjbzhiU3hPLVAxdTZrRk5QMHhObmlrdWRsT2FSR0E?oc=5"
+   ],
+   [
+    "뉴시스",
+    "https://www.newsis.com/view/NISX20261224_0003922618"
+   ],
+   [
+    "조선일보",
+    "https://www.chosun.com/international/international_general/2026/12/24/GZTDEMLFMY3DQYZZGU2DENRVG4/"
+   ]
+  ],
+  "first_seen": "20261224-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-22",
   "ko": "이란 IRGC, 쿠웨이트 알리 알살렘 공군기지 패트리엇 체계 타격 주장 — 미 영공 침범 보복 명분, 쿠웨이트 전역 공습경보 발령",
   "en": "Iran's IRGC claims strike on US Patriot missile system at Kuwait's Ali Al Salem airbase — in retaliation for US airspace violation, sirens sound across Kuwait",
@@ -1726,77 +1801,6 @@
    ]
   ],
   "first_seen": "20261214-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-13",
-  "ko": "아랍·이슬람권 8개국, 이스라엘 가자 공습 규탄 공동성명 발표 — 샤름 엘셰이크 정전합의 준수 촉구",
-  "en": "Eight Arab and Islamic countries issue joint statement condemning Israeli airstrike in Gaza, urging adherence to Sharm el-Sheikh ceasefire deal",
-  "ar": "ثماني دول عربية وإسلامية تصدر بياناً مشتركاً يدين الغارة الإسرائيلية في غزة وتدعو لاحترام اتفاق شرم الشيخ لوقف إطلاق النار",
-  "q": true,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Qatar Tribune",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGp3WHlTeDNoNXhwUkd5eFFQVEFJOGgxT0tCc2NnNGxQOUFxclJsVS1aaXRNZTkyd3M0V3d3SUZXeExSei1QYUtRVWVBblB1aVhpY0JTdWFDUWw3bnptbXZkMEdSTnQtd1E3cjhwZHpadzk2YmwzdmxPRU9Eb3hMazZJZFU5cmhzbmE5MzZ1b3NCV1cyU3k1MkIzOVhSaDBN?oc=5"
-   ],
-   [
-    "뉴시스",
-    "https://www.newsis.com/view/NISX20261214_0003907037"
-   ],
-   [
-    "Qatar Tribune",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1Z4bEtrRGFtSWZmS2xsX3RGeVI4Ry1pRXd4OWZxYXJrOG9nVTBXTjViSEo5SldQa3I0QTJuU3RHRUYzb0JQdjJyd2NjZTJMNnJEdzFCSVd2eFhneHlXUjBOVC01enRrWHMyNy1tekkybnJRbXpwd2JkTzZtX1BVWnY4em1lWEJTS2ZJUjdtZk9mSG4zSFBsWjFxblZxVmRtUy15eXdubG85VWhPSWswMU92Q3FIZXdZa3liZk5uYlU?oc=5"
-   ]
-  ],
-  "first_seen": "20261214-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-13",
-  "ko": "이란군, 호르무즈해협 동부 상공서 미군 MQ-9 드론 격추 — 자국산 방공체계 사용 주장",
-  "en": "Iran's army shoots down US MQ-9 drone over eastern Strait of Hormuz using indigenous air defense systems, Iran claims",
-  "ar": "الجيش الإيراني يسقط طائرة أمريكية مسيّرة من طراز MQ-9 فوق شرق مضيق هرمز باستخدام أنظمة دفاع جوي محلية، بحسب الادعاء الإيراني",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Mehr News",
-    "https://en.mehrnews.com/news/250103/Iran-army-destroys-U-S-MQ-9-drone-near-Strait-of-Hormuz"
-   ],
-   [
-    "PressTV",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQREc0cWZBUTg1VGZKMkpoMEtac0I2QlBiWkhXd29paHdkZ1dfR1RsSnh2T3E5ZEMtZ2t2TERiVHhhRHR5MkNlWXUxcWxQZkxyNXhwd1RGU3c5NkF3aERLR0pqTnI2S2I2Q1A4Tjl2N1VrVXRKeDg2a2pMT2lGYUJOdEw3X0E5MnJlMXhaM01penQ2YmgtNV9jVlRkYzVtQVBxU2pBeHFsTlFKX2hBREtBQy15eGZzUTA?oc=5"
-   ]
-  ],
-  "first_seen": "20261214-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-12",
-  "ko": "후티 반군, 사우디 석유 파이프라인·리야드 금융지구·제다항 등 5곳 동시 타격 주장 — 예멘 감옥 폭격에 대한 보복 명분",
-  "en": "Houthis claim five simultaneous strikes on Saudi oil pipeline, Riyadh financial district, Jeddah port — cited as retaliation for Yemen prison bombing",
-  "ar": "الحوثيون يعلنون تنفيذ خمس ضربات متزامنة على خط أنابيب النفط السعودي ومنطقة مالية في الرياض وميناء جدة — ردًا على قصف سجن في اليمن",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVVZkS3N6eVRoOEVnSU9WMVB6MGQ4TkQyUHNCV3dKSGg4QkN0YzFqWGdyc214Zlo4WjJxNVJtSUZUT084WVltalJBNUhBS3loRmdSajNWS0tFeUl6cW1FMnNVa3NjNURsdGg0cVBlQlliRzN4a0ZjbWRYUmZ2aHZ5UmNDU3lJRmZIZE85OFhWam1MaDJJUzV0TkxXOVUzT0J3SXc4Mi1KWWRuY3dyTnNiaUg4aGNOb3dTRS1tZ1htbzZsby1ZcV81WmhaSnQwNURrVWxn?oc=5"
-   ],
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmFCVkc4NXNFSzZXcjdpYjR1T0xJNG5IS1dxYjB2aHM1TDZFcHFLaGhoY1BteFpkTG43dE1yZV85ajFRWkZGWlRjcWRzYlYxMTk0SW1vcVZOTlhoWGJlUEZuRjJNX056em40TEpzOW5RdkxwcE5qeEo3TWFKdFFSUV83MnF0SEkwd05SSHkxaFplQmRyeDRXandwSDFnb2wyWVFnRmZXSFFLR19ycHBCSXYydENqbVZSOHlDUjQ2WQ?oc=5"
-   ],
-   [
-    "The Times of Israel",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnFqMEJOY0tpeXNYTmdFalJXdWJUcG0xWXNqNHZMd2hRUWI2Ri0wUmNoTnJqaGtFa1RpOFV2X0o5VWNhUVdTcUhGVkJMcm1lYWJJZi1uWFB0X19yMV9JNy1lQWF3ZDFqVnhjZlV6QTV5eC1yRWRyWHBESFh0dU53MUxnNEhoWmhSWlNteVhRSGdpWVJsWFhnMXRWNTlfQ29jVmxTaC1JT0FoUzg5RHo5MW5n0gG3AUFVX3lxTFBKeThkdHBuV3BFaGZsY1RZOFdXTWk5ZzNoMEZjSXJsSnFacWg2TEtXUHFKYUFPVzByNVNMWndvenlFaGlkc09Zb19GcFpydUtYWUhqdWRFVHhyUWw1NWNiUF9VNHV6cmxFeGhndUNVQUE1VEVPdHltbnEwOWx0LXFTemRyeFMwRk5ST0tfWmtNaXZTd0dxRTFpeXNTVVhmZndoYmxQYzNBZFlLSi14aHc1WldOeXJVQQ?oc=5"
-   ]
-  ],
-  "first_seen": "20261213-0700",
   "status": "pending"
  }
 ]
