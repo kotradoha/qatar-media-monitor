@@ -75,6 +75,81 @@
   "status": "pending"
  },
  {
+  "d": "2026-12-24",
+  "ko": "호르무즈해협서 기뢰 접촉 유조선 연쇄 피격 — 이란 '48시간내 유조선 14척 기뢰 충돌' 주장, 미국은 '거짓'이라 반박",
+  "en": "Chain of tanker mine strikes near Strait of Hormuz — Iran claims 14 tankers hit mines in 48 hours, US calls reports false",
+  "ar": "سلسلة انفجارات ناقلات بسبب ألغام قرب مضيق هرمز — إيران تزعم اصطدام 14 ناقلة بالألغام خلال 48 ساعة، وواشنطن تنفي الادعاء",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
+   ],
+   [
+    "Anadolu Ajansı",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbnFLSkFzOUt0MUstWDVQRjFSRnowX2s2UUVxU2ZhTjE5b3hsN0ZXUzlRQ2lhTDdPczVSWmZFSm15bGJMVzl4ZkZuT3JSSGRkVDNFYW0wbllvdFN6SlY5TmlYYm5zalBnNmJsVTk3b0xJVkZfVG9hZEV0d2J0UTNEM1ZBVzktLVM4elBBcUt4Q1NxNEl1U2FDQUlUeS1JNUlReU5VVWwzQjhfSkVuc09velVkTUNFc2FaOXJEd1h5UGpzbE9uaWkxTXlrcTBEOWJWaWJV?oc=5"
+   ],
+   [
+    "Tasnim",
+    "https://news.google.com/rss/articles/CBMipgNBVV95cUxPUGRiVHNTYl9CRVdBU0RVMEN0RkxxeHJMbWhWZE5NY1JaLUxkdWRQdjd3VFJYS0ZvNmpfVFMtOXZnU3pOcWdXVHZwT1JRR25QWmxCOUhmZExTMHljMFg1TUJ0bnp0YUlOTGtPU1hRR1BtWnlYMHNub2MzbDVBeVFHbTktR1l0NEpKTGJvbm5KSTlSTWtkVTlqTGFvbmVNWmI5UVVxLUlNS2tuQ0VZR0p3bXU4azYxcjc4cVpQY0hCMzNXTFRIOUdrbmJ1WlpLOXpYMXk5MDNFbWFrc0d2aXVEWW1UdVh1YWN4ZzdYYTB2MWYzYWotUmliSU9xOGFCbXdDNDRIT0dRWFVHZ29wcms4OS1IR3VGQkJoNjBpS0JpeER6b196bkMwVk0tOFJxb05KWURpSnlFbGVHbEM3bmNVRy1uVEVuckZpbkpDamplM0g5bGlFenZ4cm00RnQ2X1Znbk9JX3FBbGJ5UXVyMHNSSmVfa1h6aHlBYzlSNS1CTHBEOC1PTThMVkdKVENZYWY2VnNyYTlGeThWb3BuYnBBbE9KN1FVZ9IBqwNBVV95cUxOMHdRVUppU0w0aE84WXJfakRuT2V6V3d6MEMtd2dQQWdfVWZWUlRBZWExNGVCRlRaODdPczVfTmxyZzZBMUVXTzhVMHAyS2dQVGlNVmp3SVBFUWdPVkdnSUhyN0NScVR6ZnJCZ1daYTExWExXZUF3TDVicDl3dFh5Njh0MUtOcHRiZk9SUUNzdGRkRlQtOHl6TWRzYi1RVUV4dHpjcnktaUtrZG1aMWhhWF9MdHRjMmtleEhCS1FMVTRPcWxqSDBXODdtcTNiZDJqa1RkR1ZjekxzWUFtcUpZc3k0b3dOSDMtRExsT1p4X1QwTUtwM2dZVkJHLWZmUkV5Y0Jzb2lnYU1kZDVWZjYydmhOTm1nck5RMUdhQnhzSW4xZFktT3lfQ3k5WkRoNXBZVklEaUdNU1B4aGRIXzBnSzZNblZISlJrRUNnVzRQMXd4NV93SFBkR09MWncwUFUxbWctLWpqV1hXX2Eya1pPWVVYczE3YV9STHlGbEs1NnItRTlDVnlMblZWMUNKVjZGZ3dGUVlfaklMd0lGUmN1UkRXUXkyQWNMRDQ4?oc=5"
+   ]
+  ],
+  "first_seen": "20261225-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-24",
+  "ko": "이라크 카타이브 헤즈볼라 거점 차량 폭발로 최소 5명 사망 — 정부군 공습설은 이라크측이 부인",
+  "en": "Vehicle explosion at Kataeb Hezbollah stronghold in Iraq kills at least 5 — Iraqi government denies carrying out strike",
+  "ar": "انفجار مركبات في معقل كتائب حزب الله في العراق يودي بحياة 5 على الأقل — الحكومة العراقية تنفي شنّ غارة",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss"
+   ],
+   [
+    "The Times of Israel",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWW5JT3pCT3BZSkYwUVdldXJmZTBrOTNEMjhxODZrQkNTcURrOF9HY0Y5QllMeTQtRnVraE9MeU1qYzM2aURsRjNwejBPVWJMOFVGcVNzeVhiUWVNekx5c0JjUl9ZN2E2YVBIRTBydmo0MjV1SWk3SjNEZVd5ejFudnVORXdmenVwMGFabF9hcTlXSUYzdW1ZZGk1UnY0MERJcGhvbEhfdC1HaHM2WDBfV0VsWWM?oc=5"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-security-source-denies-reported-strike-kataeb-hezbollah-groups-stronghold"
+   ]
+  ],
+  "first_seen": "20261225-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-24",
+  "ko": "이란, 호르무즈·페르시아만 상공서 미군 드론(MQ-9, MQM-170 등) 다수 격추 주장 — 미국측 공식 확인 없음",
+  "en": "Iran claims downing of multiple US drones (MQ-9, MQM-170) over Hormuz/Persian Gulf — no US confirmation",
+  "ar": "إيران تزعم إسقاط عدة طائرات مسيّرة أميركية (MQ-9 وMQM-170) فوق هرمز والخليج الفارسي — لا تأكيد أميركي رسمي",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Anadolu Ajansı",
+    "https://news.google.com/rss/articles/CBMikwNBVV95cUxQbExtLVViWkVnaUNTYnFmYnhIMVJ1RzJjUDR4LW9NaFNPSkNvMXhBSUVTYl9yZ0M3d2NLcFNBR0ZtUUdtWE5XSVE3UUw1MDJIcG1wNUduUmMtMXEzcVZxOVFGU3VocEFic2hQU0sxSEYxd1BUZ1JGR0JwODFsYVlhNE9rcGtmMUJQWWJMLVhEYlpieENoN25jXzVGN3dQSUtTR3EwUGt2QkVJRHU4ZmxOWlVmSkJQeW5PaDFTRDFLUWJ0UFFVYXNfSEp6aUk1UEdJZWVOTEVub2k0MWNvOUx2U3RldklWTEg1dXZQZmNIWnRicVhKbHBEWFNwMjh0QWExNHJYQkVzSC0yTldVQ3VrMFFtTm1Sd1lIRXdXV2dZY0NqdFoxcDU0N0psWGtwT1U4dzUyY0txMkE4NlNpcnBrSGJYemRMVVJDUElfaVJ0QUJxWi04Z1B6dWIzalR1Mk5rNFZua3VkbnV5a21oWTZxdHNxcXNmR1JHZVRnVC1TSF9CZWp0Wl9sczFCb2JFcVlJLUt3?oc=5"
+   ],
+   [
+    "Anadolu Ajansı",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0ZhbDAwNzFKZkZ3WmI3SmkzcUNoeEdidEpyTU11OS1GNjdnenZ0UVl2WExDRXVtVVZCdkd4cW9VQTFVdWxUb2NnVjAtNWtkTC1jeGpnWElQbG5HX2RsQ2Z1T2o0TnhtcllncFN1XzBqYUR2ckZ5LXAteHFfc0IyM2p5c2syb092N1JOX0Npb05kSmZIdFhzT0QzQmk1YnF6eHozUlRJVnIwdUZ1bHUtYg?oc=5"
+   ],
+   [
+    "IRNA",
+    "https://en.irna.ir/news/86358441/Iran-Army-shoots-down-US-MQM-170-drone-over-Strait-of-Hormuz"
+   ]
+  ],
+  "first_seen": "20261225-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-23",
   "ko": "카타르 나킬라트 LNG선 '알샤말' 피격 — 호르무즈 인근서 미상 물체에 피격, 승조원 부상 없음·피해조사 중",
   "en": "Qatar's Nakilat LNG carrier 'Al Shamal' hit by unidentified object near Hormuz — no crew injuries, damage assessment underway",
@@ -218,6 +293,27 @@
    ]
   ],
   "first_seen": "20261224-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-23",
+  "ko": "카타르 내 가스탱커 피격 — 예멘 외교부, '불법적인 이란의 공격'이라고 비난(화요일 발생, 이란은 책임 미확인)",
+  "en": "Gas tanker attacked in Qatar — Yemen's foreign ministry condemns 'illicit Iranian attack' (occurred Tuesday, Iranian responsibility unconfirmed)",
+  "ar": "استهداف ناقلة غاز في قطر — وزارة خارجية اليمن تدين 'هجوماً إيرانياً غير شرعي' (وقع يوم الثلاثاء، ومسؤولية إيران غير مؤكدة)",
+  "q": true,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Qatar Tribune",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUV9DNHo1MTQ1SmxvTlRZaW1faUhEZ3BKMUVtN3pFWjZReVhDMy0zOTkyaG5WMkxaOFBSVFlWTFhldnJ3YVV2TGV6bER2VEp5Z1VYdnh2dmNqeUNSdVUtU3NYcjVJRFU5NkxSNDhBTkJFWjh6VXJxb3ZYbU9WX2w0Yzg2bDNrU2w4WUtaOTlNV0t5VWhu0gGaAUFVX3lxTE4tMVBvOHlqSnE2Tkh5eHBvM2d3YW1XVTB1dkozSzhodF9KRklfT3A0NnVGeVNIUU9WZm1CVk1wdTRQMldLLWRHMjdQVm4zVnFTelhhaENkWUVKM2lUbklUanFkd0g0Sm82ZUwtQTdUeG80YkVYRXZKNHJUMWE0OXlMUTJWa1d0M2FGZ29lWkVmV3E0SG1XNHZoVWc?oc=5"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-foreign-ministry-condemns-attack-qatari-tanker"
+   ]
+  ],
+  "first_seen": "20261225-0700",
   "status": "pending"
  },
  {
@@ -1729,86 +1825,6 @@
    ]
   ],
   "first_seen": "20261215-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-14",
-  "ko": "이란 안보수장 레자이, \"미군 공격 발진지 어디든 타격\" 위협 — 해상봉쇄 돌파 명령도 하달",
-  "en": "Iran security chief Rezaei threatens to strike any country used for US attacks — orders navy to break maritime blockade",
-  "ar": "مسؤول الأمن الإيراني رضائي يهدد بضرب أي دولة تُستخدم لشن هجمات أمريكية — ويأمر البحرية بكسر الحصار البحري",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss"
-   ],
-   [
-    "Mehr News",
-    "https://en.mehrnews.com/news/250129/US-must-accept-Iran-s-seven-conditions-before-any-talks"
-   ],
-   [
-    "PressTV",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPME9hWi1MV1V2OC1ZSnNvdzdndHFTR2JsUXl0SjRnMnNHTEF6R0duY1hsOElWRmpVbktEdU9sdkU2aUhBNXpHX0QxeUtuOVBVVDE0VklkYTNxSjNUZEhZS05MNFQ5UkEyRWxaMFpQN1RkbDdSbEZWdE9OcndzamxDRzh3UlZybnlTQlpPbTFidFVwc3FyYUlWUWk2TzlvejVQMmxXVWVQNHJRaUtlNV9JOWRpeGNUZFVuSG5TREE0bk1USGhNY3c4SFFxUk42YXdT?oc=5"
-   ]
-  ],
-  "first_seen": "20261215-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-14",
-  "ko": "UAE 선박 오만 인근서 피격, 인도인 선원 다수 실종 — 호르무즈 인근 해상 공격 확산",
-  "en": "UAE boat attacked near Oman, Indian sailors reported missing — maritime attacks spread near Hormuz",
-  "ar": "هجوم على قارب إماراتي قرب عمان وفقدان بحارة هنود — توسع الهجمات البحرية قرب هرمز",
-  "q": false,
-  "verified": true,
-  "confidence": "med",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmVXNmZNYUEzUHNDb2xtY3VoVEpwSHIyTjNFX0tmOUtkdmlsZFF3UFJtUDU0Vl9DR0libTJnUjl2SjJ2NU5QYl9lRDRiMEtpOWV0UzJCZEN3TW5uRGRab0xjNk16UkRUb2JDVzR1YkZEbzFZa1Jrdk05ZWhscExuNmlqTWdKV19nZk4xQlF0TWtyTUVFclU2c2R3MS1oNDNaZ21WX0hkS2lEOWI1Tl8td1BwY9IBuAFBVV95cUxQVVBTb3c0dzNLU0sxT0p5X3ptZWgxeTJVaGhOQlM5YWdwcW5RN1lieEppV1V6aDRCd2JsWlFLM01UMHRLNlMtaXdEeWZmZDFmREQ4Y1hvVng2WmMzbHZ4UEdSdDFvXzBUdDQ1UGMtY1FsTUVzcm1xYUFaMlFBWnhVNk5hZFE4NHFMRWxscUJDcHk3dU9SSmlRbzlOY21nUXFjYkUyX21GT050V005LUZrQ0hMWmxVSXBp?oc=5"
-   ]
-  ],
-  "first_seen": "20261215-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-13",
-  "ko": "네타냐후 전 총리 퇴진·아이젠코트 신정부 출범 영향으로 국제유가 4개월만 최저 수준 급락—브렌트유 선물 전 거래일 대비 6.0% 하락, 중동 긴장완화 기대감 확산",
-  "en": "Oil prices hit 4-month low after Netanyahu's ouster and Eisenkot's new government take office — Brent futures fall 6.0% from previous close amid hopes of easing Middle East tensions",
-  "ar": "أسعار النفط تهبط إلى أدنى مستوى في 4 أشهر بعد رحيل نتنياهو وتولي حكومة أيزنكوت — عقود خام برنت الآجلة تنخفض 6.0% مقارنة بالجلسة السابقة وسط آمال بتخفيف التوترات في الشرق الأوسط",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "동아일보",
-    "https://www.donga.com/news/Economy/article/all/20261213/135189994/1"
-   ],
-   [
-    "데일리연합",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ubHM5V0NNVF9VWHJDOEhjQ2tWSXo0b2ZQdHlrQ1FVX1dBbkNqbklpOEctUktmSDZFZERac3BVTmJjOXZjaXFwaUN3N3lzM3p1S0dkMnhHVXVkWm8?oc=5"
-   ]
-  ],
-  "first_seen": "20261213-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-13",
-  "ko": "이란, 이스라엘 항만 기항 선박에 대해 호르무즈 해협 통항 봉쇄 조치 발표",
-  "en": "Iran announces blockade of Strait of Hormuz transit for vessels that called at Israeli ports",
-  "ar": "إيران تعلن حظر عبور مضيق هرمز للسفن التي ترسو في الموانئ الإسرائيلية",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "해양한국",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9leDdGN2x0SEFMV0w5LXdZQVVjbnRfY0tWdWNGY1pHVDJkTkY4ZkR6M3gxa2IwTzhkaTg0Mi0tYU0zNjBJQXA3eFpoYll0ZE9QTUp6NXpReTNDTWR5MjVLXzNkQkgzbldETjR3ZWxxaXBTVGhMQ3BvY01R?oc=5"
-   ]
-  ],
-  "first_seen": "20261213-1530",
   "status": "pending"
  }
 ]
