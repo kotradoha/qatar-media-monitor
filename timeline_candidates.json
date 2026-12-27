@@ -109,6 +109,81 @@
   "status": "pending"
  },
  {
+  "d": "2026-12-26",
+  "ko": "이스라엘, 레바논 베이루트 인근서 헤즈볼라 최고참모장 빌랄 아부 이사 표적 공습 — 레바논 휴전 '취약' 위기 고조, 베이루트공항 항공편 36편 취소·공항 접근로 봉쇄 농성",
+  "en": "Israel strikes Hezbollah chief of staff Bilal Abu Issa near Beirut — threatens fragile Lebanon truce; national carrier cancels 36 flights as Hezbollah supporters blockade Beirut airport",
+  "ar": "إسرائيل تستهدف رئيس أركان حزب الله بلال أبو عيسى قرب بيروت — يهدد الهدنة الهشة في لبنان؛ إلغاء 36 رحلة مع حصار مؤيدي حزب الله لمطار بيروت",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
+   ]
+  ],
+  "first_seen": "20261227-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-26",
+  "ko": "사우디 리야드에 미사일 낙하 파편으로 여성 2명 사망 — 10월 이후 리야드 첫 분쟁 관련 사망, 예멘 전투 격화 속 발생; 카타르·쿠웨이트·GCC 공동 규탄 성명 발표",
+  "en": "Missile debris kills two women in Riyadh, first conflict-related deaths there since October amid intensifying Yemen fighting — Qatar, Kuwait and GCC condemn the attack",
+  "ar": "حطام صاروخ يقتل امرأتين في الرياض، أول وفيات مرتبطة بالصراع هناك منذ أكتوبر وسط تصاعد القتال في اليمن — قطر والكويت ومجلس التعاون الخليجي يدينون الهجوم",
+  "q": true,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+   ],
+   [
+    "Middle East Eye",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/gulf-states-condemn-riyadh-missile-attack-killed-two-women"
+   ],
+   [
+    "Gulf Times",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemlIM3F3ekY2ckdmMW45dnpmNTBCMVdrRVVNNnZoelV6bl9rWGlQUFIwYlA1MnJ4c3I0LXhIdUxwRXY5WVAwTEtSdWk3MFkzVVF2SVhDdDFoZDBRTHpnWmNuZ09UQzhxQzNnQzBkcWp0bnZ3SkJ1T0J1b0J1WnlCdDZ6WTYwZE13SHF5eUtCNjcwUjdVQndaMlNB0gGfAUFVX3lxTFAwOThaQzZORWZ6ZWduQTdYVjdCQ3FvTHR6RGdLSE9DSDJVU1R5ZGJYam9ib3NPSDBaMlZlMUhTbV93N0oyMWs1ckVfeUFHTldGQWIwaTAyUVpXZXlrY3JuVHdqc0lQVDNvc3NQUDVkYURfcXIwRGtaRHNfWGt4SlJJZWVFWC1IMFFOYy1xUFlrbDdvbUFFZ2g5ZTNGcnNRSQ?oc=5"
+   ]
+  ],
+  "first_seen": "20261227-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-26",
+  "ko": "이스라엘 신정부 출범 초기 대규모 반정부 시위 폭력사태로 격화 — 경찰 31명 부상·시위대 29명 체포, 아이젠코트 총리 '선동' 경고",
+  "en": "Large anti-government protests in Israel turn violent in new government's early days — 31 police injured, 29 protesters arrested, PM Eisenkot warns against incitement",
+  "ar": "احتجاجات حاشدة ضد الحكومة الإسرائيلية الجديدة تتحول إلى عنف — إصابة 31 شرطياً واعتقال 29 متظاهراً، ورئيس الوزراء آيزنكوت يحذر من التحريض",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+   ],
+   [
+    "CNN",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHVvSHhxdnVvZ05BMFp1M2FSQVQ1Rzk3TnlyS19SM0xfTmVxZlJ1cm9sU25aV2VaTG12V25KaTh3OTFLR2cxVE9sSTZidTN1NXRkLUU1cGRRYmprYVBWTWtPNzdsUkxDeVpua1ZCY0FzWHlfUHdWZXBZay1VM1N3VUI2NjV0cmZHZDNLMzhB?oc=5"
+   ]
+  ],
+  "first_seen": "20261227-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-25",
   "ko": "호르무즈해협서 유조선 2~3척 기뢰 충돌 폭발·화재 — 이란군, 가남섬 북방 해역서 규정위반 항행 유조선들이 해상기뢰에 부딪혀 폭발했다고 발표, 인도인 선원 2명 실종·3명 부상",
   "en": "tankers explode after hitting naval mines in Strait of Hormuz — Iran's IRGC Navy says tankers violated warnings near Ghanam Island; 2 Indian sailors missing, 3 injured",
@@ -1750,73 +1825,6 @@
    ]
   ],
   "first_seen": "20261217-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-16",
-  "ko": "이란 IRGC, 호르무즈 해협 관리 '새 국면' 선언 — 나흘간 유조선 등 선박 최소 9척 피격, UAE 푸자이라 정박지 선박도 낙하 파편 피해",
-  "en": "Iran's IRGC declares 'new phase' in Hormuz Strait operations — at least 9 vessels hit in four days, ships at UAE's Fujairah anchorage also struck by falling debris",
-  "ar": "الحرس الثوري الإيراني يعلن 'مرحلة جديدة' في إدارة مضيق هرمز — إصابة 9 سفن على الأقل خلال أربعة أيام، وتضرر سفن راسية قبالة الفجيرة الإماراتية بحطام متساقط",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "WSJ",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5"
-   ],
-   [
-    "Bloomberg",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODlwQ2d0dnpMWWV4U2dKZndlNHM0SWg4WnAxOXp2U1hrSFpONDdhaWxKTmR2dHlobmZ4bklJcktZRHJxM2h5YWVnUmw4R3VNOUdvd01SZFlEd3hXcVpxZGxjbVZuYWZuVml2ZGRHZ3JzYmluSGVrbWdreXVsVVROWUFwUk9LMlY0bWJBLVNIaHJwUmtQNGFSOHZaUWVteHlCc3BfamMzQ1A?oc=5"
-   ],
-   [
-    "PressTV",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS24xVlVRbldmZWpFdFlfQWczTENLUjJOa3FNMWFkV3BseEM3aXZXQ1VWVXJWOW1OSGlDUUxqUE42M0cwZ0FWWHpNRmljU1JFTmlrVVdZdEtHS0poSlQ5dU1lYUpmUWZ5dGk3ZkxkeTJyYnVWVDRYZUctU0dnbGNNZ09ZSXBQcF9rQktyS1l3cEtIa2JfcFpfbmx1Z3Vrc0ttTFZHLTZn?oc=5"
-   ]
-  ],
-  "first_seen": "20261217-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-15",
-  "ko": "카타르, 인도 페트로넷向 LNG 공급 3분의 1 감축 — \"생산시설 피해\" 사유 명시",
-  "en": "Qatar cuts LNG supply to India's Petronet by a third — citing damage to production facilities",
-  "ar": "قطر تخفض إمدادات الغاز المسال لشركة بيترونيت الهندية بمقدار الثلث — مشيرة إلى أضرار في منشآت الإنتاج",
-  "q": true,
-  "verified": true,
-  "confidence": "med",
-  "links": [
-   [
-    "이데일리",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTW1FLUNhUTVadGlUYTVvblFoYnQwT3ZVREJSQ09fVWo2a0J0b0RiX1pLc3NtdFIwbExBLVJiNmJXd2s3b01JbUpZY2g2OXZHQS1MTFU0UFhxMFo1R2o0TkFneEJQZ200cDY0SERmQVo5ZHdPY2FEajhobEFaVll3SA?oc=5"
-   ]
-  ],
-  "first_seen": "20261215-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-15",
-  "ko": "호르무즈해협서 카타르 나킬라트 LNG선 '알카르사' 피격 — 정체불명 발사체 피격·화재 발생, 승선원 전원 무사",
-  "en": "Qatari Nakilat LNG tanker 'Al Kharsaah' hit in Strait of Hormuz — struck by unidentified projectile, fire broke out, all crew safe",
-  "ar": "ناقلة الغاز القطرية 'الخرسعة' التابعة لشركة ناكيلات تتعرض لإصابة في مضيق هرمز — أصيبت بجسم مجهول واندلع حريق، وجميع أفراد الطاقم بخير",
-  "q": true,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Chosunbiz",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWE3TnU2aXIyclBrcGQ3a3BpYkFhdkRJYWhGQ21BbnQ3QjVZcVFmLUJaT2k5eXdQR1hFeHZPZGZEV05DT0xQR1d3UktGaVFSN1VySHZHQzdzeHB1MXpQM3RDakVFd0kyQ0dmYS1raVV5SGJwQ0RRUmVVN094MTFld2FSaXHSAZgBQVVfeXFMT3k1cGNMN2hJQUtUN29qdkR2M2dRalZDRWwtekVodGh6OXp3Q0d3VFFBYVIybU9tcEJJYlBhaGFZaFM4TnBHNnhSQlVNd3FKVERKLUFvRzRhUHAxbFNKZTl2WU1SZXJ1aEtqbnZZUkszWDBfVTBYRnhEamtfTnQ2LWFiSDl2eV9CM1V1cmpTcU9ETkVqNXJFZGI?oc=5"
-   ],
-   [
-    "CNN Arabic",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOenhlanhzYWF6SFRLZFJGQ1NOVk1NejdMb3d0TGI0MEYzWUFac2JuQ05scVdLQ0FBcEhLQThQdGY0Z21CQU93VmN4WHBQenJCeDVOLXd2VG9rSW1tZUFvTFhGNTJZUDdfNUVPOXVBZFRNV3JVRFZROUZqaVJqNnR2QkZVQVdqQlBRaUtkN19MSlBsekRnYk54VlozaTlCQW81YUFOOEpvYw?oc=5"
-   ],
-   [
-    "뉴스1",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BTVlUcTc0TGVyOHQ3Z2hqdDQ3MWZRSVd1RG5wcHhLV2llaF9tYkRaaHdfQWlQT2NrZ2o1X1pJdVpGYndoM2JIVXZ5dTU5Q2VwTk9uSlJ2OTA5dzduTm1QazBB?oc=5"
-   ]
-  ],
-  "first_seen": "20261215-1530",
   "status": "pending"
  }
 ]
