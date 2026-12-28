@@ -1,5 +1,47 @@
 [
  {
+  "d": "2026-12-28",
+  "ko": "미국 백악관(밴스·베센트), 이란 지도부에 직접 협상 제안 서한 발송 — 이란 측 무응답, 이란은 핵 활동 축소 거부·오히려 확대 발표",
+  "en": "US (Vance, Bessent) send letter proposing direct talks to Iranian leadership — no response from Tehran; Iran declares it will not scale back nuclear activity, instead expanding it",
+  "ar": "الولايات المتحدة (فانس وبيسنت) ترسل رسالة تقترح محادثات مباشرة مع القيادة الإيرانية — لا رد من طهران؛ وإيران تعلن عدم خفض نشاطها النووي بل توسيعه",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "The Times of Israel",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSkQ3Q0ZIY3M3ZlVyNjloTFpCOHdlWFFsOTZmR0lsLUwtbk5hT18tSmFScWdqV1V5TFlUQmZxcDJWMlZfMWpzLTQ0b3JtQmM4RU40dEhYSllENUtvc3ktc0IzbktwMzJ0bEFFeFBoTUo5Um5IRmNick1iSkJBR1lXb1VLS2pMLTF2TEUweXFfdWxxR2xYeU5yQVE5b041UzhQZ0xEbGR1VWhTb1JvTkQzemExcXVXYzTSAbwBQVVfeXFMUDlza2ZWQjZWU0N4dGpVZElBZ0RDdllQSlNuSWJ2emFWVlp2TFd3QjlvTzZzOXBUdkdpTjQwRFMtem82b3pRSnBCUTg5Z203ejFRUE5KVnJkWFhSN3EtYXFIaE9rTjBGTC1KN3ZKdTBVbndhZzRpNlIxczRxQl9KSS0zOHVzaGdPODNsV0owRHFGZzNneHhhQ0xhTzBWMHpVZWlPSjllWHRTeThCRkk0TXp5LVZaeEpHeXR5R0c?oc=5"
+   ],
+   [
+    "The New York Times",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNWVEemlESUhLcmJXLVBPQUVyMXdaVW1XeHRNek1tTDRtQlM3WVhGal9vVk1td1MweTVQZWhUSlVkODlxbFczdWRiRVNjQ1VNRXhfemR6c0cyMFNoaGcwR1N5Q2lFM3NOemZXZ2FZaUlCTTdwLWdhTTVQMkQyaTJaemJBaw?oc=5"
+   ],
+   [
+    "Mehr News",
+    "https://en.mehrnews.com/news/250410/Trump-team-not-ready-for-serious-negotiations"
+   ]
+  ],
+  "first_seen": "20261228-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-28",
+  "ko": "사우디, 예멘 공습으로 최소 11명 사망 — 후티-사우디 교전 격화 속 민간인 피해 보도",
+  "en": "At least 11 killed in Saudi strike in Yemen — reported amid intensifying Houthi-Saudi clashes",
+  "ar": "مقتل 11 شخصًا على الأقل في غارة سعودية على اليمن — وسط تصاعد الاشتباكات بين الحوثيين والسعودية",
+  "q": false,
+  "verified": true,
+  "confidence": "med",
+  "links": [
+   [
+    "The National",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUXk5aWNMWllhOC02U1ZkVmo4bWZZcFM2LUJFNlJ1UHFMY3JNQW5TQmt6R3ZpbUlTM1daaEV3cjdEbms2Tkdhd19STEtGWTU4a25WWTAwOUotQTFMUjNfVW1PTGRyT0tQNm5JNWlobWQ0eGY3UzNKMVV5RnlocDkzQUdGRW1qc1VjX0prTDZlSnU2S3pjZHVN?oc=5"
+   ]
+  ],
+  "first_seen": "20261228-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-27",
   "ko": "이스라엘군, 헤즈볼라 군사령관 사살 하루 만에 레바논 동부 베카밸리 연쇄 공습 단행 — 추가 보복 예고",
   "en": "IDF carries out wave of strikes in eastern Lebanon's Bekaa Valley a day after killing Hezbollah commander — vows further retaliation",
@@ -72,6 +114,81 @@
    ]
   ],
   "first_seen": "20261227-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-27",
+  "ko": "이스라엘, 레바논 베이루트 인근서 헤즈볼라 군사령관 모하마드 알리 샤라프 공습 사살 — 이틀 연속 동부 레바논 공습 확대, 트럼프 사전 승인 확인",
+  "en": "Israel kills Hezbollah military commander Mohammad Ali Sharaf in strike near Beirut — strikes expand to eastern Lebanon for second straight day, Trump confirms prior approval",
+  "ar": "إسرائيل تقتل القائد العسكري لحزب الله محمد علي شرف في غارة قرب بيروت — توسع الضربات إلى شرق لبنان لليوم الثاني على التوالي، وتأكيد ترامب موافقته المسبقة",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Tehran Times",
+    "https://www.tehrantimes.com/news/533542/Lebanon-mourns-Mohammad-Ali-Sharaf-as-Israel-s-regional-aggression"
+   ],
+   [
+    "Reuters",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5"
+   ],
+   [
+    "CNN",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTVRWRlZZdlk4djhvazJMYWF1WjlUTU42ZHJ1Z21DcURETGhsWHVjYVpNOERoNnBTSkdLc1hkTEhfcDZPZVJoSmJOQVFtQV9PNzgtUFpEeDdzNHE4a3dmYWx5bTZJZmVkLU9VMnlrLV94RXBnaHhRMFZzdFdnUXNKZ1U3UmMwYm9PRWpZSDdNMzZuNFE1ODNLWUlzOHVWUnhzRElFelNiY1hjQ2hFLWlPa0o0QnZ6aEVTVURDRXFXQVctemZHN3lsUC1lUzMtTXl0Z0Rvby1XUjNZaVdxTU52c2M3cGd0QUE?oc=5"
+   ]
+  ],
+  "first_seen": "20261228-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-27",
+  "ko": "이란, 호르무즈 해협서 기뢰 충돌로 유조선 4척 화재·폭발 발생 주장 — '위반' 선박이라 주장, 선원 사망·기름 유출 확산 보도",
+  "en": "Iran claims 4 oil tankers catch fire/explode after hitting mines in Strait of Hormuz — says vessels were 'violating', reports of sailor deaths and oil spills spreading",
+  "ar": "إيران تدّعي اشتعال واحتراق 4 ناقلات نفط بعد اصطدامها بألغام في مضيق هرمز — تزعم أنها سفن 'مخالفة'، وتقارير عن مقتل بحارة وانتشار تسرب نفطي",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "The Peninsula Qatar",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSnRPc202YnlGVEIwRVVxanRTM1hFakk0YzZQWnI1MTZRMFZUN21OcVJSNjhuNXEtV0R2cXVmaVdiaEh0YWlzR2RBa2NpRVJIRVdERlk0Vm1rdkFSaVFYUkJzY1BHcWkxY3JiTjdxbG1pTmd5VWFsMXppSmhuTkU2X2hIX25yOWNqWFZaNGwxcnk5WjNxODh0S256S0Z5Tjd5UzVmUmd6ekZtcXlNaDlxY01oMl9lZWNncXZHeVRLTXJQSDBYZ2c?oc=5"
+   ],
+   [
+    "Al Jazeera",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa2VaODFOR3VfNnl0SUtJRTRGRjNZakVwUEIwRGxyWm91MEtwT2dHNklqcnd2aFVBdFRBLXFGTmFnSXNGa2dEdGtGaFBLZEN4aU5wOXFmZVBZOXBBczlSTUwzRjdIc3hLRi1lNE5yd0M4RG1Ld1g3MHQ3X0xYcWNTLTRJeExuU0UxbndYckhhRFkwQXNaWldtY3F3alNIS2NuMGdwYTJsQzI4V3FVUzIxOFNGSVXSAboBQVVfeXFMUDNGdDBmWXJFZGdwNlp4S3ctQWJsNmdPdmt1N0kzemtlUldGRmN5eno3cmE3TTQ1b093S21wdVBsTlkwMHh4UTVQa1BDMGE3bENaR2tPUjhhZkJmck5LLWQxd25nVDg5ay1lLUlJLTUxV3BwWnl5RVBBcFowb1pQSkJPNldBVE41WjZhbFZfMkJWUGFEaWdEakxuM3JnaEhuQWYyNE9WNi1MckxQVVZJMUhOQ0RSbVlPSDhB?oc=5"
+   ],
+   [
+    "Tehran Times",
+    "https://www.tehrantimes.com/news/533555/Oil-tankers-reportedly-catch-fire-in-separate-incidents-near"
+   ]
+  ],
+  "first_seen": "20261228-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-27",
+  "ko": "후티 반군, 예멘 타이즈 시장 공습으로 18명 사망 후 사우디 전략 시설 타격 — 젯다 전력변압기 피격, 리야드 전력망 위기",
+  "en": "Houthis strike Saudi strategic sites after airstrike kills 18 at Taiz market — Jeddah power transformer hit, Riyadh grid in crisis",
+  "ar": "الحوثيون يضربون مواقع سعودية استراتيجية بعد مقتل 18 في غارة على سوق تعز — استهداف محول كهرباء في جدة وأزمة في شبكة الرياض الكهربائية",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "The Peninsula Qatar",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdG1uaS04VzVvQU5tNVhpT2syU0toX0pPbDFtYWxULXBXbTIyQnFkSm1SRzBxcEVrR2VwbENZN2RiLXU3NnRWUlVGUF9YMWhqWkdnSFhrM0N1em1EdGRzLWJ5ZnhqaDV6MlQya0p1bURWcm5pMHFWWkVkMlNNRGk1Vm52VU9iNWFFMTFVQ0RnOE45VjFQYmFjRUYtd2N6cmtVX21vMUZJcVZnNmdYMGJ3akpGNUtHeF9E?oc=5"
+   ],
+   [
+    "PressTV",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ0ZSUXF6ZUc1aVJ6SWs1ZWktZnVNbUYxTGZBNmVIU0lYLThUelU4ODhfQWlGUFhSaF9JY2txQVJ6MEI4VzFtdjBHMUNhb3cwMDB2SFMwNUUta3JJV3ZkWjhSa2Jyc1EwdnFvTDBzc19rTFpXWlVLYkh5MER4el9SYjhnSUhkcldfbjE5ekFEQnZQZFlNVjVaNDRSczhhT3lPR3c4cENPZGdhSFp3VjRNM0tiNV9fX1QycUYwYVNralFZdmFkSzA4?oc=5"
+   ],
+   [
+    "Tehran Times",
+    "https://www.tehrantimes.com/news/533540/Yemeni-forces-overrun-Taiz-strongholds-as-Riyadh-power-plants"
+   ]
+  ],
+  "first_seen": "20261228-0700",
   "status": "pending"
  },
  {
@@ -1728,115 +1845,6 @@
    ]
   ],
   "first_seen": "20261217-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-17",
-  "ko": "이란 호르무즈 해협 인근서 유조선 기뢰 피격·화재 발생 — 이란군 '위반 선박이 금지구역 진입 후 기뢰 충돌' 주장",
-  "en": "Tanker hits naval mine and catches fire near Strait of Hormuz — Iranian military claims 'violating vessel entered restricted zone and struck mine'",
-  "ar": "ناقلة نفط تصطدم بلغم بحري وتشتعل فيها النيران قرب مضيق هرمز — الجيش الإيراني يزعم أن 'السفينة المخالفة دخلت منطقة محظورة واصطدمت بلغم'",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Tasnim",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYVRzaWdvc21BY1hfRFJhTGJoRkMxSDZIZlhSUTNSZ0dsMzVxbWZQc0tGeTVJYW5NNEZXS3hVM2UxTzRseGdCS2pFVXpnQkN6dE9ZMXVXLWdvVzBuWmVoa3NfcUx3ZFhRaGxlNVJKTzJKaTJwM3ZWRUhJbFZnRUdHWFA0eDB0dzhNYjdfZGhPczZGd1Z6Ty1ndGJOY01DbDdCVWR3Q1MwX0hmalQ0NmMxOTlsNE9La1lvV1pj0gHAAUFVX3lxTE90VC1oMnNWNGNrTTRkMTlwcGo0eXczY0k0YWlCUzgyQUljZDFKY0JrSEJuenMyUEFWbXA0aWY4MWx2THFNeC11MC1fOThiSVh2Xzl2MkxJMlhXZUVJZ1ljXzVoOU0wYTdHNmxtOFhEWFF0MTN0ZzU3MGpuWEMxRC1nSHljcmV3RmhwRVN4UTFOcFVFRHMyYmt5aHRFQWRsWDFkUG80UU1GT0hwc1gydTF1VDBYbDNkazU0OVBtc1Z0dw?oc=5"
-   ],
-   [
-    "IRNA",
-    "https://en.irna.ir/news/86352563/Tanker-catches-fire-after-hitting-naval-mine-east-of-Strait-of"
-   ],
-   [
-    "Mehr News",
-    "https://en.mehrnews.com/news/250184/Oil-tanker-hits-mine-catches-fire-east-of-Hormuz"
-   ]
-  ],
-  "first_seen": "20261217-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-17",
-  "ko": "시리아 주둔 유엔평화유지군(UNDOF)에 이스라엘군 포격 — 네팔군 4명 사망, 국제적 조사 요구 확산",
-  "en": "Israeli forces shell UN peacekeepers (UNDOF) in Syria — 4 Nepalese soldiers killed, mounting international calls for investigation",
-  "ar": "القوات الإسرائيلية تقصف قوات حفظ السلام الأممية (أندوف) في سوريا — مقتل 4 جنود نيباليين ومطالبات دولية متزايدة بالتحقيق",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Gulf Times",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTDVTMXA4akFQalB1bndrX1VMWVBQUXdmLXVRRTl3Ym1Ta1lxTTFYQ1hTU0xWM09LTTFGMFBCQ3EtckZGTS1IMlRudFV3aWhSaThmSjllY1NoTkVWN2J3dTdOY3F1OGROc0xXMXZlRW1jVjVycGNTSkliVWlSbnNOOURZQ0NmY01tcGtOYW5faFJUM1ZOeXdBNnY3bGtOUzZoWTVzN0Q5d1lPMUxmU2laV2xkQ0NGcGJGUmZZVXdJZDFQMW1adllPNUtteHTSAdIBQVVfeXFMTWF4dUdaSkpxcVBvLTVEY0VvUHREZGNwR0Z4aGROT3FrelRNaE5ZcHdxUG13Q052ODNMS0tzTFhwdVQzR2RDWTVFbENxbVBlNE4zRnlXZWwwNV8xa3FzLVRjYW5PNmx0bmRleVBQZ0FtRjY4QzBjWUdaMHhFVnlxVUJUcko5TUNqN3dSd05lOGhMOHRTNjdsZko3VWRILU9ld0Nwbl9IMHhsT0N6VVF4YXlMbk5vWG1RcGl5TDlxQjR3UTNHSDA0eHlvcmRqZFV2czhn?oc=5"
-   ],
-   [
-    "Reuters",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZYZm5FOVlCNkxCMnMxcnZfWHF3bEpJTnYtWm0tbkN3bFRyUkUtTXZIb0pnRFdEM2pzbklsRlNaYWFkZUl6b243MnpGTmlzeV9QODhuVENLTm5KdWcydHhRZkhIMUlYZFZsVHA5eWJtX1I2VUdVa3hwbWJHOHpSMndQa0dUTllXOFIwQ1dkU193Qk03bUlkZzQ3c0NGQWdjbEQwVWpFemgxYl90U1VCUnpEeUR6WW9hcWpLYjZ6d2Zydw?oc=5"
-   ],
-   [
-    "경향신문",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wVW1lY0tETTEwVXU5WGhKY3p5bUJPZWUyakREeGFJVFZlYXB2bTlGWHNrSExtaThpMkhtZzlxVEN1REFPZWdSLV9KLWdYUUtGZXBhT0pwbkcyZDVXbVZV0gFfQVVfeXFMT2RYU3c1QlJMWjllMkNfSUVEZ0szeXlnOERBc0h3eWh4X0JYcEUyT2lzLUZrNk9mc2pxVjRzSk9Dd3lzUXdxRFBxMGtISzBDQ2hqV2Y1LVl2MWw1ZTZFcUU?oc=5"
-   ]
-  ],
-  "first_seen": "20261217-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-17",
-  "ko": "이란군, 호르무즈 해협 상공서 미군 정찰드론 격추 주장 — 자체 개발 전자전 기술로 MQ-9 격추했다고 발표",
-  "en": "Iran claims downing of US spy drone over Strait of Hormuz — says domestically developed electronic warfare tech brought down MQ-9",
-  "ar": "إيران تزعم إسقاط طائرة تجسس أمريكية فوق مضيق هرمز — تقول إنها استخدمت تقنية حرب إلكترونية محلية لإسقاط طائرة MQ-9",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-downed-us-spy-drone-strait-hormuz"
-   ]
-  ],
-  "first_seen": "20261217-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-17",
-  "ko": "이란군, 케슘섬 인근서 미군 MQM-170 드론 추가 격추 주장",
-  "en": "Iran claims additional downing of US MQM-170 drone near Qeshm Island",
-  "ar": "إيران تزعم إسقاط طائرة أمريكية إضافية من طراز MQM-170 قرب جزيرة قشم",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Mehr News",
-    "https://en.mehrnews.com/news/250186/Iran-downs-U-S-MQM-170-drone-near-Qeshm-Island"
-   ]
-  ],
-  "first_seen": "20261217-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-17",
-  "ko": "호르무즈 해협서 하루 유조선 8척 피격 — 개전 이래 단일 최다 기록, 기뢰 충돌로 2척 화재·침로 변경 발생",
-  "en": "Eight oil tankers hit in Hormuz in single day — record daily toll since war began, two vessels caught fire after mine strikes",
-  "ar": "استهداف 8 ناقلات نفط في هرمز خلال يوم واحد — أعلى حصيلة يومية منذ بدء الحرب، واشتعال النيران في ناقلتين بعد اصطدامهما بألغام بحرية",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY0NvTGJjT1NkcWRQYXRvV3hsd3I3VVFJRGhVVUlVM3VSS3RRUnk1OGR1ajNYRl9LY2sycFdTeE1QaHNqdy1OZFR3TmtpckFibFZyT3pqdXRBWG82b2N5akhKeVlRZzRIbThZeXhnR1lRSmFFTXVSMHRfVUcyNkRjMnpXbmliejkxZHhtWDkycDQ2SlRpUk5MQVVwWncyZ08tV1BxbjhuMEhoLTR0YW80bThScUZpdmQ0U1Vv?oc=5"
-   ],
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss"
-   ],
-   [
-    "Al Jazeera",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5"
-   ]
-  ],
-  "first_seen": "20261218-0700",
   "status": "pending"
  }
 ]
