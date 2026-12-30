@@ -1,5 +1,93 @@
 [
  {
+  "d": "2026-12-30",
+  "ko": "호르무즈 해협서 유조선 5척 화재 — 2건의 폭발로 발생, 이란 매체 보도(미확인)",
+  "en": "5 oil tankers catch fire in Strait of Hormuz after two explosions — reported by Iranian media (unverified)",
+  "ar": "اندلاع حريق في 5 ناقلات نفط في مضيق هرمز إثر انفجارين — بحسب وسائل إعلام إيرانية (غير مؤكد)",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "Anadolu Ajansı",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLVdPVnNNNE5NRjZtOGViSUU3cjdFZFBlSXU2MElqcXoxUWtaMkdJWThFWURaTkZmejZrTDlSYmp4a2o0dVVvMEN5QkV1ZjU5MGhkdmJDUzlFTHBGVjl5N0V4cTlxemRsa1FFa3FjSkU3TFhQMzYwX29vbE1VNFlvZUx5QXYtSGFXM3BXUnVpSzFULUpCLXFORUhxVVlHU3dqYmlmQkJn?oc=5"
+   ],
+   [
+    "Anadolu Ajansı",
+    "https://news.google.com/rss/articles/CBMi9gNBVV95cUxOVjVnYkpZTlZFRUk1Zm93cS12WUdMRWRuNlJWS0p0eUNUTlNHOEhHVXVVa3NCdWQxcDdwdXVmb0stSWVaUks3a0FWNExMZlJsbVlWMEtmUURKUHBKT19xYXVVNmlLaElHaV9ONGxEYXdySWZ6STlRc1RpMm5SOTk4VDViSVNpU3BQcVpIaXB4QXMzYUZwbV9vYkJNMVpndy1UOHR6cUtSWWt4SHRLVzk2cmoxNklRRmYxeXlseVNFeGMyeUd4ZDA5QVlvaDBmeUVBckl3SUtEQnlzSk5uUFRWdExaeHpqeXJxemtqTjBRYm9HX3JQVGQ0SDlySTV2d2ZKV01hVUJXNmkxMUpQdDBYM0hzRDIxSjhUM1VaSldkcDY1VThMeWZnaUFnTzJBQWdXZUN3NWh2dUxKSkJnNk5MZUNKYnZpNXpidFZMTV9iZ0pEcVBYMjBSQkRvZzlBOXdHU2xQVDFnZ3lvVTM3MlFWbUswRmZYcGZrSVZYWlBUR0x2VUx2R0pUWlN5M1JpUVB4VjlETUpfaV9qakF2MlhfZ3ZmMHMxTnlDa2xGVHpyTXZnRVdBRDBraGl4VlFFMjBmSmN0dWhSZjBlR29ORDdTREhvZG9tSzZDOVE1MnFweTg2SFhSTGlIWUZQcmdIckhwOU1Qbm1n?oc=5"
+   ]
+  ],
+  "first_seen": "20261230-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-30",
+  "ko": "사우디 지잔 정유시설 인근서 유조선 미상 발사체 피격 — UKMTO 확인, UAE 해역서도 선박 화재 발생",
+  "en": "Tanker struck by unknown projectile near Saudi Jizan refinery — confirmed by UKMTO; another vessel ablaze off UAE coast",
+  "ar": "ناقلة نفط تتعرض لإصابة بمقذوف مجهول قرب مصفاة جيزان السعودية — تأكيد من UKMTO، واشتعال سفينة أخرى قبالة سواحل الإمارات",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "The Peninsula Qatar",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1FYaEFRQVhXZWRZcXBUaTFXOUNJd3QwWi15c25RQzlGWEMyVXpJdjd5c2M2VnJyUFUzNlI3YjRQamwwU0M3d1NFQzB5dWkzVm1aLTVTUnZJYTJFNzhXcDEzZ09iVnNSUy1nRDVtVHRrTVVFV0dNbjh5Q0lEZVRMWmd6SVNucXIyM2ZlalpIV1BNUENFclMzcjM2VUE3STVBeWZRaFdjM0NaTC1ISjV2X1B3TmdJZ2RLdU1RNWdUMA?oc=5"
+   ],
+   [
+    "AP News",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5"
+   ]
+  ],
+  "first_seen": "20261230-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-30",
+  "ko": "카타르, 가스운반선 '알샤말' 이란 공격 재규탄 — 사우디·쿠웨이트와 연대 선언, 이란 거듭된 공격에 지역 확전 경고",
+  "en": "Qatar renews condemnation of Iranian attack on gas carrier 'Al Shamal' — declares solidarity with Saudi Arabia and Kuwait, warns of regional escalation",
+  "ar": "قطر تجدد إدانتها للاعتداء الإيراني على ناقلة الغاز 'الشمال' — وتعلن تضامنها مع السعودية والكويت، وتحذر من تصعيد إقليمي",
+  "q": true,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "CNN Arabic",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWjJldnhndmVrcnRxb3NkblhybVZFLXVMY0pmTmo0czVUYWFfMnI3eGNsYkR4Vk15RjRldWhxWENKOXRPSVhZZGR1Y0Z4WmlZU0NjMW5GMndaVkZoTWhfbFp0X001MFgzZm1heVB0TGRhLVRzNjVtV3ZHWmRMMHBjaGpkTTd2S3phQ1lEbzlNbF9LZUdtUGRKcVZjZGlOVTJBbzhKNUo3T25IN3JHbElSc1RTOA?oc=5"
+   ],
+   [
+    "Anadolu Ajansı",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWkyc1Z3eUFUWURVRXA5a3VVNGFNRTNYM01tOFFyZXp0b1NXLTVaQThPd3kwblBzcnIxT0p3a1FlUWoxMEJpcEhfSkFENUsxbU1sVnV6YzlWS2licHB4eUtzQVJmMnFsbnNaQklscjdJRHp4QTg0RFB0c0hRejNxX2Q0YjAtMW9uQ0o0OGVnZThkTjI4bzZ6MExVNGU5UWxSVmUyYjgxb1VLd2hzckE?oc=5"
+   ],
+   [
+    "بوابة الوفد الإلكترونية",
+    "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA5dEg4NTRPSjN1c0ZOdHhDNmUtZUdZdm05ZnFEZF9fUU9KY19XWWV3ME4wT3FKamprOERFbU1Kem9JZzdNNEE?oc=5"
+   ]
+  ],
+  "first_seen": "20261230-1530",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-29",
+  "ko": "이란, 한국 청해부대 호르무즈 방향 작전구역 확대에 경고 — '책임 지게 될 것' 반발",
+  "en": "Iran warns South Korea over expansion of Cheonghae naval unit's operations toward Hormuz — says Seoul 'will face consequences'",
+  "ar": "إيران تحذر كوريا الجنوبية من توسيع عمليات وحدة تشونغهاي البحرية نحو هرمز — وتقول إن سيول 'ستتحمل العواقب'",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss"
+   ],
+   [
+    "경향신문",
+    "https://www.khan.co.kr/article/202612302111015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+   ]
+  ],
+  "first_seen": "20261230-1530",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-28",
   "ko": "미국 백악관(밴스·베센트), 이란 지도부에 직접 협상 제안 서한 발송 — 이란 측 무응답, 이란은 핵 활동 축소 거부·오히려 확대 발표",
   "en": "US (Vance, Bessent) send letter proposing direct talks to Iranian leadership — no response from Tehran; Iran declares it will not scale back nuclear activity, instead expanding it",
@@ -1749,98 +1837,6 @@
    ]
   ],
   "first_seen": "20261221-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-19",
-  "ko": "호르무즈해협 피해 집계 갱신 — 개전 이후 선박 200척 이상 피격, 선원 27명 사망(Middle East Eye 집계)",
-  "en": "Hormuz toll updated — over 200 ships hit and 27 seafarers killed since Iran war began, according to Middle East Eye tally",
-  "ar": "تحديث حصيلة هرمز — أكثر من 200 سفينة تعرضت للهجوم ومقتل 27 بحاراً منذ بدء الحرب مع إيران وفق إحصاء ميدل إيست آي",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/least-200-ships-hit-hormuz-27-seafarers-killed-iran-war-started-report"
-   ]
-  ],
-  "first_seen": "20261219-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-19",
-  "ko": "호르무즈 해협서 유조선 2척 기뢰 충돌 폭발·화재 — IRGC 발표, 오만 알가남섬 북쪽·호르무즈 동쪽 해역에서 각 1척 피해, 국내외 매체는 기뢰 충돌 근거 희박하며 실제 드론·미사일 공격 가능성 제기",
-  "en": "Two oil tankers catch fire after alleged mine collisions in Strait of Hormuz — IRGC claims blasts near Oman's Al Ghanam Island and eastern Hormuz; multiple outlets say evidence for mines is thin, suspect drone/missile strikes instead",
-  "ar": "انفجار واحتراق ناقلتي نفط بعد اصطدام مزعوم بألغام في مضيق هرمز — الحرس الثوري الإيراني يعلن انفجارين قرب جزيرة الغنام العمانية وشرق هرمز، بينما تشكك وسائل إعلام متعددة في رواية الألغام وتشير إلى احتمال هجمات بطائرات مسيرة وصواريخ",
-  "q": false,
-  "verified": false,
-  "confidence": "med",
-  "links": [
-   [
-    "CNN Arabic",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbnNhLS1iM01aS3JPODNnbjcwUVlMc0JGSmgyalJQYlRmYnM2NkJEekJIU0s5cVZUWVdHZHh6aC1wRkJ6WVM4azBSSzllUDZ1ZXNBbEJZb1k1ZTFtck9sTDRoZkpvbU9PSDZabkM1SXI3WU1mRi1xRUlSZ19XelBwN2MwSV9IdWsxdDlmemttYlBCcl9PX0NXZW8zTnBGWFN4b2Nvb0ZIVmdfaEZKMndhdTFrc01sOWJhbEE?oc=5"
-   ],
-   [
-    "Anadolu Ajansı",
-    "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPWUFqMzdLV3NJRWx6a3BYajlFdF80aE1KaE9TS3V4ZjJoSjd3aTY2bV9VX0h5dUh3Zmc2dHVfVVdLRHEwdTZKZEpSeFVyeHI0bE1zdFY3OWxsamNvY2VKQjJucV9CaThCeGlIODVCZFZlY3QtZlozMzRkNHVhY1EySUlJZ245XzlvQlFXRFNBMmdnWnhiRFk3R3ZINjVia0NOY0VtYm9WYkdLWnJCczVBZVRKVFVuZTNZakRTYkdES0RkLWgtS1pIci1jZTBNSjd2LTV1ZWw4a1VFZ0x3ckh3V0s3TWgzRGpuN25LTDdWS2FqcUpIYzR2VzFGS3lTR0I5Y1JWQmQ4ZlB6Rk1kV0JESWFyelg4TWo3RVdNWEVERmx6MWJFQWFoaWNSekpnejdVQmdCRkUzSjJ5VE5hVU96eHlUb1lXSG5iUGRPQWZXRFczQ0hyRjFnUDZqbllMREwyT29qemN6YXU0clBfaE96TDh3TlU0bmpINVBpQVNuaVBYT0RqakpGUDV1eXBQYXBMN2xrZzRFUnJFMlJzaWZ6V1Q4dWgyaUpjNnUzeWNWb3RJSS16UUhKWnQxLVJjT1B4U09rcndZMVJVRnZVUWlVTjZVb3JFaXNU?oc=5"
-   ],
-   [
-    "Tasnim",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMzJaZGdQbGQwNVhweTRwU2ZxbVhpQkgxczJoWmw0eW5odjVyRzVjUGlQNDhCb3hxZTZ2WUhoa0dYbkhTeDVEcVpoZjZjYl9MMjN1SEpzY1lIdjVOUzVCcUJycDZ0bzJLc1NvVEl3elBYeThKcXZmdkxHOVhKSFZBS3lKV2RvZFltMXdpWTZWT1plVlNhNE4wRDh4Z9IBoAFBVV95cUxPV3ROQ2g1MkVORG5yMUl1Z0JnM2Y0c09SMzFmVm11Z0hVWVJEMklsLW56ZHhGVmx6QVotc3paQnZ0bl9iNXBRT2xONHJEcG1FVmQ5YjVQbVpHblBRc1lOU3Q5cndXbVgzbE9JM0ZRVEoxOExoQlBKbnRhcXhuWDR0NXpyNmdNOWRsSGJOQlFNVDVsVUpyb2c3MnA5SlRkR09j?oc=5"
-   ]
-  ],
-  "first_seen": "20261219-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-19",
-  "ko": "이란, 호르무즈 해협 너머로 공격 범위 확대 — 미사일·드론 공격 지역 확장에 따라 호르무즈 통과 원유 물동량 증가세 둔화 및 국제유가 주간 5% 상승",
-  "en": "Iran expands attack range beyond Strait of Hormuz — missile/drone strikes spread further, slowing recent recovery in Hormuz oil shipping volumes; oil prices post 5% weekly gain",
-  "ar": "إيران توسّع نطاق هجماتها إلى ما وراء مضيق هرمز — انتشار ضربات الصواريخ والطائرات المسيرة يبطئ انتعاش حركة الشحن النفطي عبر هرمز، وارتفاع أسعار النفط 5% أسبوعياً",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "The National",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbmpCZEZrY1FXZV9qdUZFa2NkVU1VVGc2VVpjenh1STVPNmlxT2hrTkhxN2VpaFp0c2FmYl9LbEZKblVMUlAtbGhvYlRKYUVObkFQWWtWb2ZaNlBZVWI4UV9qeVp0SWs0bWRkR0x5aW9rSU9vZWRwMGZCYTZxcnNzYmxLYlZqQUVGaUpvdmRKZEkxYnZPaThNakdzT1BvQV9pX2hRVDZ3U0F0b2ZnYUVNVlAyVmRtQTdrbmczTW9hdnVKbWFOSFFKSHY5Yw?oc=5"
-   ],
-   [
-    "머니투데이",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvMWVNNkYtcmd2QUxiZlJwNGtaSk1QREhwRlN5Rm5sbWRDWVVZTEdlMGs2LVJULS1PX25CbDk1MnhQSnBsaThITFpBNTFKTDdmVElIdy1vZ2VfMWFSTC1TY0x1bVNKZ3p60gFuQVVfeXFMTVV4a3dVdnZaWk9KUFp5bGVrVkcyWWRTWU5xb2VzZ3RkN3R4ZDN5N0JSdWdfS0l1Q3VjNkxYWVJJR2JfOWM5X0JjdVYyRkNrVGllektybWVQbTdncWJPYlk1MVg3ZXpjVnRDR3NPYVE?oc=5"
-   ],
-   [
-    "뉴시스",
-    "https://www.newsis.com/view/NISX20261219_0003916039"
-   ]
-  ],
-  "first_seen": "20261219-1530",
-  "status": "pending"
- },
- {
-  "d": "2026-12-19",
-  "ko": "호르무즈해협서유조선4척연쇄폭발 — IRGC, 19일 오전·저녁 두 차례 걸쳐 원유 환적·비인가 항로 선박서 폭발·화재 발생 발표(이란 측 주장)",
-  "en": "Four tankers explode in Strait of Hormuz — IRGC says blasts and fires hit vessels during ship-to-ship oil transfers and unauthorized route violations in two waves on Dec 19 (Iranian claim)",
-  "ar": "انفجار 4 ناقلات نفط في مضيق هرمز — الحرس الثوري الإيراني يعلن وقوع انفجارات وحرائق في سفن أثناء نقل النفط من سفينة لأخرى ومخالفة مسارات غير مصرح بها على دفعتين صباح ومساء 19 ديسمبر (بحسب الرواية الإيرانية)",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Middle East Eye",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions"
-   ],
-   [
-    "조선일보",
-    "https://www.chosun.com/international/international_general/2026/12/20/HAZDANBZMMYDIODBGVSWGNRTMU/"
-   ],
-   [
-    "Chosunbiz",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWZmVUliR1k1MlFFcHZoeUJiVk9KM0YtUElDVjhUa044R0I1NDhFU2VqelVvYWdxNmlvWHdGaXJ2bEFDN0tiTHpUT1cxcTBZUVdjYmVQQVlQUG5qS0xiM0JuTTJnUUhFNEQyb2Q0WEZ1S2NSQUdJcGJFeHVIbDl3MGJFVUFEbmZS0gGcAUFVX3lxTE9pZ0pfYjRlQVg0OGRISHRYY0tPRVc2LTdFblZiakhTODVjSThVa2N0VF9zWFJ5WXFRNXRQNVVNVkxDWUNua0xtSG40amhKUnIwaFVWUkpVV2tsWWFOc3o2aTd4bkhZcjNia3V3NlFWVkV0TkJNVVp4by1wXzM5bnRrdE1IT0dzbXh1MlNTeGVsYUFpanZSU0dyYS1LYg?oc=5"
-   ]
-  ],
-  "first_seen": "20261220-0700",
   "status": "pending"
  }
 ]
