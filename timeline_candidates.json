@@ -180,6 +180,106 @@
   "status": "pending"
  },
  {
+  "d": "2026-12-31",
+  "ko": "카타르 아미르, 美 이란 재공습 검토설에 트럼프와 통화해 외교적 해법 촉구 — 오만도 긴급 중재 나서",
+  "en": "Qatar's Emir calls Trump urging diplomacy amid US reports of weighing renewed Iran strikes; Oman also joins urgent mediation",
+  "ar": "أمير قطر يتصل بترامب داعياً إلى إعطاء الأولوية للحوار وسط تقارير أمريكية عن دراسة ضرب إيران مجدداً، وعمان تنضم للوساطة العاجلة",
+  "q": true,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "CNN Arabic",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeXVZQjJjNER4N0hMWFRldlpRVmZGV2tQM3NrcWJieE9xc05jSUk0c0VjczBpTnRwQlk4M3dxU2NnM3JuLVlqY1I2a2JwUzB6MDBPOUtJRW1LYkpOU214ZzczdHd4cUpRS0hmZ3ZQY08wSmcxeVVvQjJiZGNId3dkXzRpYjNMTVAzdzlmS2NrT3hJdVIweXhmMXhQeUd3dGhBN3BJdzdSY01WTzRJS3ZsU1h4SDYyYWw1NFVyRmoyeEY0Wi1RTHdyeEpXRVJER1E?oc=5"
+   ],
+   [
+    "연합뉴스TV",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XcDdTVldxY002cEg2VXJLa3F6MWxRdjJwQWV6MVBZWm4xSVBvYzR1MDlfdUh2OVAxYnA1N0NlajNVN2htYUJUaENGMVNwX3VrV3hXMEVGUFcwbWs4bkhaaTZ3MnNTSkE?oc=5"
+   ],
+   [
+    "뉴시스",
+    "https://www.newsis.com/view/NISX20270101_0003932096"
+   ]
+  ],
+  "first_seen": "20270101-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-31",
+  "ko": "트럼프 \"이란 공습 임박한 것 없다\"면서도 군사행동 여지 남겨 — 이란은 \"전면전 준비됐다\"고 반발",
+  "en": "Trump says 'nothing imminent' on Iran strikes but leaves door open for military action; Iran says it is 'ready for renewed war'",
+  "ar": "ترامب يقول إنه لا توجد ضربات وشيكة على إيران لكنه يترك الباب مفتوحاً أمام العمل العسكري، وإيران ترد بأنها 'جاهزة لحرب متجددة'",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Al Jazeera",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3htcVFMQ2o4R2lDRlFhUHVjOExYd1Uzell0VEpXTFpvZV9zWTRXVTVzVDA0NXFxR2E1dVpDemFhQWNyZE5XRHdGZ2QxdjF3SFhta0NwUTg2TzZDY1kzQlFWZlN6QVF6cTVPQVc5eDdla2E0bU1SMUladXVTSVBfclM1Z3ZwOG9LYU1WTUY4UHIyM0lHLUZLSUctOVB6UFZiTzI2U1JWeGhyTzRxZ2dzOHRhSdIBuAFBVV95cUxPVWJjZXhBTF9ORXhMQlVJVHk3aHhfVGN0WE13T1ZQWVd0RE5hMDlmM2ljU20zd1Z5VlZqTmg0S1h0T3VwY0ZDYjRGZXBGT1BvLWpwT3NXNVdrblZJOF9zcEVkaWp3S24yY0JJUVZEQ1llQWdLeTFlUUtSdHZ5ZUtkT3VLWDNGSGFMOTgzS1pleWVYMi1GU0E5bTRFTG1xWDViR2h0RC1QeFlzTlczeVlRTlA3dzdUOXBh?oc=5"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+   ],
+   [
+    "Al Jazeera",
+    "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
+   ]
+  ],
+  "first_seen": "20270101-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-31",
+  "ko": "호르무즈해협서 불법 환적·기뢰 충돌로 유조선 최소 6척 추가 화재·폭발 — 이란군·IRGC 발표",
+  "en": "At least 6 more tankers catch fire/explode in Strait of Hormuz from illegal transfers and mine strikes, Iran Army/IRGC say",
+  "ar": "ست ناقلات نفط إضافية على الأقل تشتعل فيها النيران أو تنفجر في مضيق هرمز جراء تحويلات غير قانونية واصطدام بألغام، بحسب الجيش الإيراني والحرس الثوري",
+  "q": false,
+  "verified": false,
+  "confidence": "low",
+  "links": [
+   [
+    "IRNA",
+    "https://en.irna.ir/news/86364921/Six-more-violating-tankers-suffer-explosions-catch-fire-in-Strait"
+   ],
+   [
+    "Tasnim",
+    "https://news.google.com/rss/articles/CBMimgRBVV95cUxNOWRneWF0aFlVS0dHQ3FBbkljVnlUVm9BaUlvTEN6Q2szX1YxLWxMeEVTVGRYSFZSTGZERC14QllQVkRORGx1RXFzOVNqVUZiSE9vM2prU1hVZkRVSEZyeF9TODVwcjlFMEdQZUNZQ2gyLVNNaGEwZ3FOcXZfSFlJOXExX0hrcWFKSlI4M245T3JTNlhpX1ZDakNNb1owbXpVY0IxQUR5MUhQYWtrRDBvT2x3X05qVTdNX0VrR2Q5aDdvZFE4SURONnFLVGZiY1FfQTgzdEhhVXVOZWN2djN1VmFRRVF2WnNxTm85QzdHdHdVMUxPQ2dNbThsY2g3SDZ6X2Y3RUxQRHZjNWs5NG01eE40S2dMVFBGMnIxME9paWJqTW8ybjRnNWFWdXFocnh2dk5fdml2NHh3MU1sX1NQY0F2WVg3Ujh6akZtVVRvWE1OQXRUemhNZUh4bndVQ29TOURjd1BCTWJ6cDd6MHRkVjZmb0FfYnNBV3FJR2NwZ3EzUTc5RGNwTHgtSnl2ekxueXpBbDJ4N1ZIQ3Vvd3Vsbmh3eDVBNXJUTDdLZXJXTDAyZ3lnbUlTZk9zLXh5b1B2djVnU3FCNDA0U3NiYUU5ZVNYZGwtQl8xYTBhS0dVbEtFU21DR3c0VW1uZllTN1JwVW1tMUc4YjlyQms3eUR1cTlMUTZMZUJBSzY3bWFpam0xWXJ0cDh2M0V30gGfBEFVX3lxTFBPY2VEaTBxaWgzVkw5VmJEZlRDZWEwVjNVQTR6dHZ1Sl9YQnFQUHFrSXk0YjMwUjhvVU9JRmRzb2tMUHJPZGZ2YjUzSWg2MUxhNy1Qc243dEhZcHZPZ1BMNml5ZHU4b1pwNFB0ZDhLaGJUWjhDRE9FaWdsZ2FTYzc4RzlOZEhheWZ1YzNhTUxoenY2NHpVSzA4UFJlYkpiZ2x1UUJmZGhINjI2UUxBamp2VFFJUzBfR0c0UlAxdTYtRXl4YTBLN1N4WkVKdlRyTGRpcFZqLWxobjVvM1c2RmxZLW1LRHJFWGgybDNYUmgteHpXX3Jld2ItRmNVY3lELW5Wc25YVkJiWlNLNnhNZmh5NjE2NW8tYmNXZXYxV0llMzUwTnhYVktxMkRiUnlzMDFvb2JGcS1FSk1jNEVQZklGTlI0NHVPamxIb1lzYmJJbFl2MUV5N2VVVll5dXRiYjBQNUF3bmg2Q0YwSFVpWXg0Z2RrOFRzLWlOekpfNDUxSkd0NjZYNnR6RWNjbFdFckN2cmFHUnN6a1M4ODQ4Um91c0IwYTMtUXFoN2pnd1FnLWFNc0x3UWpqOVQybU9PV0ZZZlZOcFozZjF6WWJVa1h6R1Voa0NFd1JaMlduY3JwNWZLZ1NJa2pXRUV4WWszVWxmYWZXY3VzejJrQVhHaVVRNE9DQmZvUTBIcTZrSDdxRFFvb2VTb1gwVmM4Uk53aw?oc=5"
+   ],
+   [
+    "Tasnim",
+    "https://news.google.com/rss/articles/CBMi1wVBVV95cUxNU3lSNUo2UDBxenNvLWF2YXdMRnZuelpqemZvaEtDUnVGLTRvT1o5NkZ4MkhQb0JKQndIOWZNVzV0b2c2TVdqOHBkYS1VeVFWVnVleFNtZzdCWVREa1NxZGowQzVfY3VGQ3d2OGMxbV9FbzBJTzF0bHQ3Z3NwV2JBVFlITGNPQ1J3a25oY2xMSlNlaFY4dUNjMUhBUXc3Z01LY01FbmpJVDFiS1dPeXNKTVNoOTRSdXEwZy04M2JKMWplbUg0OFZoTVI0QUgzSTJIUzZhdW00cVYwUUdXaDdLUjljOG80MHA5YmVWOURjR2VlVnlCaHl0dk0xRDhjNTRZRzRZVFJxeTZqY3RBdmZhM2o2RmtNRmhYckNOcEo0NnNEVlFLQ0R4eUxWRkZRM01HVm9vYkVBTm83cEFYdnJFMXJaSHdZdVlPWmRYUTBzdmZ6MFRBMW9HU1VnWEhfT1gzSkhvZHEzR3JlYkp5ejRxNDdXTGhRZWNhXzAydEdXeFVxc2FQaVdtR3FEZVoxcGI3RkpCQWk0SHF1VWZPbkN1TlhBM0w5VURtYUY5d1VGS0VKRlRucHVNbkRQSS1YOHF5Vzlkak5nX2xqWFc1NHp2cVpWRzdYdzgxMkJvUGhXaEI2UWFJdjFtVzJwT3lRM2ZqZldPNGR6SWh0bkp4d1Y3aEVEczFlbU1PN2JkTXp4QXh6Zk4xVG5qaGkyeGRsQlVJZWhWc3dQVWYySlpPWlB6WVBuRFRqck1lYzRwUXdBajM2WDJaZ01SVDJPUU5WZlFHUmtFOWNKT3N2T0Z6bTd1Z2FDbW1NdFNPMGtqYWZLdEFia01PRjNzWWNxcWxLaU90ak9ubWFiTkNsbmVFU3pxU2Y1UU10LWVDa3JaTldmcHpRTkdUYzRJSGktRzV1UFpoWXFRclEyMDllTXdmMUQ5UENYMWV6Y29veUZhaGJsQ2NLQnk3TEEw0gHcBUFVX3lxTE5SUDR5RXpIbDlvTS1NRDhVaDcwSDBMNFd4TUVXWHNqejY2UVVsZmJ4SFFMcExuYUR6cXBtYld5U0hoZlpxa0ZRZnRyam0tWllicHpKeVY0X1owUC02Zzl2bjJKX1NpNDlObVZHVTlPMlBHRGNMN3VaVjlEdjJ2UDV5RGhlMHJQZU9YTnRwTlk1UXYyWHU4ejNPdXNjcXBOTXkyNG5yZjFGMGdXLUV5Q1BfTm5zejZkTmhyUGhpVXliY2N5bTNCMnE2RVdIb2ZFamZGQ2hVSmJTUVd3ajRMYkxJQ29jMXd0MGlxazZTLUNaWGRHcXRFQ0R4emcwdU1VSmNEZ1BwaTdHZE1ybjJIbjl1bW5GeE9kaTdseUhiZnNIQk84WHZvM2dFUkVBUUUyZERRRFpFQ2VqRTJ2SV9VdjVNZUxZc0tIM2t0ZU9kLWppM2Mza002OXFOck9wT05KdWpGOGdVczZpU1Z2ZnRUOHJvNWY1VWpnLWxIRldPMVNXcXI3NGFtX1JvVGs2SXhFN2YwRDZOcEdFcnRpaUFZZkU3WGpETDJreER4QWR0RFk0T2RiWldBWFhpQ3NBWEMzdUxhMEZSZHcyLUxjSzRMSHFOM3NUREpNQnlZbEZfdmZLRFZYQ0dpRERSTlFWRXJlUlNPY3hFZlpsSUlsbWtlUXN5d0tRMlJUTmM2YVcxOVA0LVIxVUdyb0ZLYmUzeW00SjN2S09FOVlsMURJNFg2UzN4bGxLWExFYjA2UDJCWjBZek9IYlFacDFHSjhPT0k0UjJFb0xZZkpYbmNKZW1vS0FON1hCQ1kwSzZrcUxlSmtLVTdDUEhpSkR1aHBoSThBUUd0dWg1aGRpRTRXUnJ3MHlGaGwtZGZ3XzRfcVkyY0phX09NRHlPZ05KdTZsU1p1eElPSjQ2VF9PakRtYWVIVmJuYnV4Nm9jbFJ4SmpFZF92X2dWTTlCVHFScDMtSw?oc=5"
+   ]
+  ],
+  "first_seen": "20270101-0700",
+  "status": "pending"
+ },
+ {
+  "d": "2026-12-31",
+  "ko": "브렌트유 1년간 48% 폭등 마감—트럼프 이란 재공습 검토 보도에 급등 재개(3월물 배럴당 90.33달러)",
+  "en": "Brent crude ends year up 48%, surging again to $90.33/bbl on reports Trump weighing new Iran strikes",
+  "ar": "خام برنت ينهي العام مرتفعاً 48%، ويقفز مجدداً إلى 90.33 دولاراً للبرميل وسط تقارير عن دراسة ترامب لضربات جديدة على إيران",
+  "q": false,
+  "verified": true,
+  "confidence": "high",
+  "links": [
+   [
+    "Bloomberg.com",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXFpWXl4TU5YVFplSVNhTEFYTEZURWsyMHBwRlVxeHJaS2ZwTzRqSGlNczg1OUF1NDlzUVJUbS1ocDZYdWZSRGZ1b2RJV201ZElGTV9xQnJzRGNPc1BYcE5ybm1fQTRNeXFoZHJUSnNSX2pZaExXbjdJRWN5N3pxdk1xX2FlMDRpTU00bVlZckFlOGMxcU1Zb3hXejJwSF9DZzlSS25IQnc1NkIyVHc?oc=5"
+   ],
+   [
+    "WSJ",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0tpZExQeTFsTkw3WUhvOWcxT1N5RXVFa2pXQUx6bjVTZHJ3b19hcGdMOVdUcURSVVFVY1VCNWtzQl8tRDE0ZjhTT2pieEYzMHZQZXdEb1BHMmV6UFRFYWdIZXFqM1I1M3I2SDE3NXZwUS1kRTdzUmdfUGs4WkdRa1BrLTRWYUpzWE1FMHBzUHdkcVFGZVJIREllQnpUcks0VGhXUUtQTklwQQ?oc=5"
+   ],
+   [
+    "The New York Times",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5"
+   ]
+  ],
+  "first_seen": "20270101-0700",
+  "status": "pending"
+ },
+ {
   "d": "2026-12-30",
   "ko": "호르무즈 해협서 유조선 5척 화재 — 2건의 폭발로 발생, 이란 매체 보도(미확인)",
   "en": "5 oil tankers catch fire in Strait of Hormuz after two explosions — reported by Iranian media (unverified)",
@@ -1749,98 +1849,6 @@
    ]
   ],
   "first_seen": "20261223-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-22",
-  "ko": "트럼프, 이스라엘 신임 총리 아이젠코트와 첫 정상회담—'이란 즉각 공습계획 없다'면서도 '불항복시 내달 새 결정' 경고",
-  "en": "Trump holds first summit with Israel's new PM Eisenkot — says 'no immediate plan' to strike Iran but warns of 'new decision next month' if Iran doesn't surrender",
-  "ar": "ترامب يعقد أول قمة مع رئيس الوزراء الإسرائيلي الجديد آيزنكوت — يقول لا توجد خطة فورية لضرب إيران لكنه يحذر من قرار جديد الشهر المقبل إذا لم تستسلم إيران",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss"
-   ],
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
-   ],
-   [
-    "CNBC",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE81Nm0yZTBVU09EUE45bGlKLS1vX1REQi1wVDJGTjJRckhzLVE0cndmWGpkanpDUW9wdzM5Q2VrbzZyOGpUQ19FZFhJWkozR1RyTmllZC1OMG1acEp3NlhFNkZLQWNkU2ZzamVWcFAwUS1XRHVuR3k2Q2tn0gF_QVVfeXFMTXNXRzdDY1dfSjJ2MklwalRGcl9FdmkyemRiN3pNNXZIX0M0SFVPTnZqR0hqOXFPTzF2a1ZxSTN3MTU3UG5mOEhNcmxPWTRjbGZNeWJTTlhIR2ZqSk11X2Y0aXdSazZtTHd0cHc5U2tDN2VFaTNSUjVKbDNkTkN6MA?oc=5"
-   ]
-  ],
-  "first_seen": "20261223-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-21",
-  "ko": "헤즈볼라 지지자 베이루트 대규모 반정부 시위 중 총격으로 1명 사망 — 20만명 참가 집회 후 총격 발생, 나임 카셈은 '이스라엘에 1만명 사망·3만명 부상' 주장하며 저항 '한계 없다' 선언",
-  "en": "One killed in shooting at huge Hezbollah pro-rally in Beirut — After rally drawing some 200,000 supporters, gunfire kills one; Hezbollah chief Naim Qassem claims 10,000 killed and 30,000 wounded by Israel and vows resistance has 'no limits'",
-  "ar": "مقتل شخص في إطلاق نار خلال تجمع حاشد لأنصار حزب الله في بيروت — بعد تجمع ضم نحو 200 ألف مؤيد، أسفر إطلاق نار عن مقتل شخص؛ ويزعم زعيم حزب الله نعيم قاسم مقتل 10 آلاف وإصابة 30 ألفا على يد إسرائيل ويتوعد بأن المقاومة 'بلا حدود'",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss"
-   ],
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss"
-   ],
-   [
-    "Al Jazeera",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss"
-   ]
-  ],
-  "first_seen": "20261221-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-21",
-  "ko": "테헤란 인근 폭발로 2명 사망 — 암살 의혹 제기",
-  "en": "Explosion near Tehran kills two in suspected assassination",
-  "ar": "انفجار قرب طهران يقتل شخصين في اغتيال مشتبه به",
-  "q": false,
-  "verified": false,
-  "confidence": "low",
-  "links": [
-   [
-    "Al Jazeera",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalM0OXNHMzNhQVoxRFNRaGttd19WUE9FYmpuTTBIdGxPb2VVZkJKREp6QTVlQ2pEZ2trTllXNWZBcEF4Q2xZaERRUEQ1UHJxWV9kWVNTRzZWWFVSbFdmbDlmT01TY2dOX2hhZ1RwUUZmSGI4dGcyTUdFQndpTjdUYVBsdnI5Yk9lbkJCZFJLWS0yTnBRcko4YXNVdnBKdTktbWfSAacBQVVfeXFMT1ZYNlFyLUxEdXhkTXVUVVIyendYUlU4NnBpN1NYY0preUJWVmloNkk0M0tzR1RuWjdrZlZFWlZQQ25LU2RpUExZTXBzRjJkeUdhZmFiRTR5N09WSEF1WGlnWnhpbHpHVnFxNlNyUWhIZlJwQVBRQ0FOcXA3YXhDbmJmM3pIZzBTTVl3VVlSOWtwVnZKYkVSVWhrRVVScmdPXy1VWEFvY3c?oc=5"
-   ]
-  ],
-  "first_seen": "20261221-0700",
-  "status": "pending"
- },
- {
-  "d": "2026-12-21",
-  "ko": "사우디 자잔 항만 피격 — 후티 발사체 공격으로 근로자 1명 사망·2명 부상, 산업용 부두 피해",
-  "en": "Saudi Jazan port struck — Houthi projectile attack kills 1 worker, injures 2, damages industrial pier",
-  "ar": "استهداف ميناء جازان السعودي — هجوم حوثي بمقذوف يقتل عاملاً ويصيب 2 ويلحق أضراراً بالرصيف الصناعي",
-  "q": false,
-  "verified": true,
-  "confidence": "high",
-  "links": [
-   [
-    "Gulf Times",
-    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcDFyTDllMFNiNmdLUFpxdThCbGREVzBCckpRdnQ2TkhhSkkzMXNHWXdlVnNxM2NkSzFONnNDTkVkN1JNXzBXWVFhbUNzRklvdzExSGpBZk5ka29KM2VfS0g4Tjl2cWxkR0hjODFDTWpKSGpsUUsyZ2xkNmhfak9jcFhHQktMTk9YN2hTRFJNNmpyLVpNODY1VFktOEpsTlkzdHh6MU96SWp6a0lrNU0xSlcyV0t3aFR1U2owS2Q3MXRlenNsVDNyV3pBdWFUNnJVSWNtY1VzMWpaSkZmbXdoWE1QMWtrOVE0V3RF?oc=5"
-   ],
-   [
-    "Bloomberg.com",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMDJxWlljYk5vZ2JHVGhwVXVvN0h6VkcyTkYzY084YXRFaFpoTjB0NWc5OFBGSk5RbnFqejdFMUxpZ3dmTFZ4MXBDTXR1M1NfXzEyZEpSN2N1Q190T2w3ODRDWTVpbXZQbnBfQ1Q4UVIxQXRrcDJwNjEyT3NlVkZCcmZQUW05MTRUQmVVRUlvVWxTY082Y1c4Yko2ZDBQUEZGVXhJMk5CZmdTdHNuc004YUN3dlozdw?oc=5"
-   ],
-   [
-    "뉴스1",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MVnFUQkxFVE11aHlPRGh1ZDI3UEpLdGRnZVpnd19OZ3Bsa0k5Q3dCSy1hdndpTjZZSW5TQTBNZXREd2dTNWRkd1Izd0hvU3RNaUZENU9DUXhSdHkzZ0pWZjhR?oc=5"
-   ]
-  ],
-  "first_seen": "20261221-1530",
   "status": "pending"
  }
 ]
