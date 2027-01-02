@@ -3338,7 +3338,7 @@ def merge_timeline_candidates(new_cands, run_label):
         existing.append(c2)
         added += 1
     existing.sort(key=lambda e: e.get("d", ""), reverse=True)
-    existing = existing[:80]
+    # 상한 없음(사용자 요청): 중요한 사건이 건수 제한에 밀려 빠지지 않도록 후보를 전부 보존한다.
     try:
         with open(CANDS_FILE, "w", encoding="utf-8") as fh:
             json.dump(existing, fh, ensure_ascii=False, indent=1)
